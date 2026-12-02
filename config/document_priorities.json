@@ -23,7 +23,13 @@
       "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf",
       "https://bandi.regione.piemonte.it/system/files/6%20%E2%80%93%20Allegato%20DGR%20con%20%E2%80%9CApprovazione%20criteri%20di%20riparto%E2%80%9D.pdf"
     ],
-    "note": "Avviso operativo, sezioni 1, 2, 5, 6 e 10, e allegato criteri DGR; entrambi consultati. La deliberazione principale non è stata recuperata durante questa revisione."
+    "note": "Avviso operativo, sezioni 1, 2, 5, 6 e 10, e allegato criteri DGR; entrambi consultati. La deliberazione principale non è stata recuperata durante questa revisione. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf",
+      "https://bandi.regione.piemonte.it/system/files/6%20%E2%80%93%20Allegato%20DGR%20con%20%E2%80%9CApprovazione%20criteri%20di%20riparto%E2%80%9D.pdf",
+      "https://bandi.regione.piemonte.it/system/files/5%20-%20D.G.R.%20n.%2022-3305%20del%2016%20novembre%202026.pdf"
+    ]
   },
   {
     "page": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-medtech/",
@@ -33,7 +39,13 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Linee-guida-Medtech_FAQ.pdf"
     ],
-    "note": "Linee guida Medtech pp. 5-6 e FAQ p. 1 consultate; confermato il partenariato minimo tra atenei distinti. Regolamento istituzionale generale verificato all'art. 1; resta applicabile agli ulteriori beneficiari. Differenze testuali non chiuse automaticamente."
+    "note": "Linee guida Medtech pp. 5-6 e FAQ p. 1 consultate; confermato il partenariato minimo tra atenei distinti. Regolamento istituzionale generale verificato all'art. 1; resta applicabile agli ulteriori beneficiari. Differenze testuali non chiuse automaticamente. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Linee-guida-Medtech_FAQ.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Regolamento-AI_09-05.pdf"
+    ]
   },
   {
     "page": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
@@ -143,7 +155,12 @@
       "https://bandi.regione.piemonte.it/system/files/Bando%20Aiuti%20allo%20SdV_int.%20ottobre%202024.pdf",
       "https://bandi.regione.piemonte.it/system/files/FAQ_11_12_2024.pdf"
     ],
-    "note": "Pagina ufficiale: bando aggiornato e FAQ; restano applicabili rettifiche del 2025-2026 su scadenza e dotazione, non sostituite dal testo 2024."
+    "note": "Pagina ufficiale: bando aggiornato e FAQ; restano applicabili rettifiche del 2025-2026 su scadenza e dotazione, non sostituite dal testo 2024. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.regione.piemonte.it/system/files/DD%20n.%20326%20del%2018.10.2024_0.pdf",
+      "https://bandi.regione.piemonte.it/system/files/D.D.%2010%20settembre%202026%2C%20n.%20452_0.pdf"
+    ]
   },
   {
     "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-142016-art-20-contributi-iniziative-comunicazione-promo-pubblicita-nellambito-manifestazioni",
@@ -243,7 +260,12 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP-Bando-uso-responsabile-e-sicuro-dellAI-nelleconomia-sociale.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_FAQ_vF.pdf"
     ],
-    "note": "Ordine da allegati ufficiali: testo della call prima della FAQ, non il documento separato per la formazione. Diagnosi precedente conservata."
+    "note": "Ordine da allegati ufficiali: testo della call prima della FAQ, non il documento separato per la formazione. Diagnosi precedente conservata. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP-Bando-uso-responsabile-e-sicuro-dellAI-nelleconomia-sociale.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_FAQ_vF.pdf"
+    ]
   },
   {
     "page": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
@@ -438,11 +460,31 @@
     "preferred": [
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
     ],
-    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento.",
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento. Riesame 3 dicembre: registrate soltanto le coppie già osservate e motivate con fingerprint esatto; tutte le altre restano aperte.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4800/DD-7343-2026_Determina_Avviso_Contributi_2027.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf": "ad6f7a2383059e484f587a128e36f33192200ebf7b945e7649c44b7a036e1738",
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4800/DD-7343-2026_Determina_Avviso_Contributi_2027.pdf": "bd1abe9bc9563320e6f09d75ad1aca12fa4c2bd7957cc0cf8d3aaef6bef0fbc6"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'atto di approvazione riproduce il medesimo criterio n. 3 dell'avviso operativo; il secondo estratto è il prefisso del primo, interrotto per impaginazione."
+      },
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf": "c058c7d4966327eb37526aae623f842d0ca07e96b2ec9716fe089fc341ba9680",
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4800/DD-7343-2026_Determina_Avviso_Contributi_2027.pdf": "1510df92ac429f43de5661e1d0bf3e60fa2f245fbb4e3ef28778a81903df2a79"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Entrambi prescrivono la stessa lettera di adesione del dirigente scolastico; il primo estratto prosegue con il contatto della III Commissione, che non è un requisito."
+      }
     ]
   },
   {
@@ -453,12 +495,32 @@
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
     ],
-    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento.",
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento. Riesame 3 dicembre: registrate soltanto le coppie già osservate e motivate con fingerprint esatto; tutte le altre restano aperte.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf": "fcfcb0748691d4f7dc8aeb572170adbad4951b6978a8d1029c609fd9601ee108",
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf": "b6afcdbe5ae92668b93f5ad529e78b6dcac1d9bb2d98ff6fc327bb4eed01afa4"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'avviso elenca gli ambiti delle commissioni; la deliberazione richiama la disciplina delle linee guida annuali, l'art. 7 del Regolamento e la quota di stanziamento. Sono livelli complementari, non un contrasto sulle finalità ammissibili."
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf": "fcfcb0748691d4f7dc8aeb572170adbad4951b6978a8d1029c609fd9601ee108",
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf": "d462f152d72575d910bfabde3be90f337f5bd675aa513978ce2498e7f80003b6"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'avviso elenca gli ambiti delle commissioni, le linee guida sviluppano il singolo ambito sociale: elenco generale e obiettivo settoriale complementari, non esclusione della cultura."
+      }
     ]
   },
   {
@@ -469,11 +531,31 @@
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf"
     ],
-    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento.",
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento. Riesame 3 dicembre: registrate soltanto le coppie già osservate e motivate con fingerprint esatto; tutte le altre restano aperte.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf": "8efa9bb4f53e77eff33af93546c0ec3b7ebd0723e5cb9d01f8220b525af417d0",
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf": "457bf4d7e6857d0af2156dc301f5f40993a72543a09b719ba0876701ea256163"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il primo passaggio descrive il punteggio dei criteri progettuali; il secondo espone l'obiettivo generale di inclusione e coesione territoriale. Non sono due formulazioni concorrenti del medesimo requisito."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf": "012efe060da9a6820e2968cb3489dfd9ffc41edef9948eca8f4b27be3d1e2671",
+          "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf": "0629bc62ba4d049aab894f12464872afb0de2370968bbf15f12efb269820fe15"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il primo passaggio valuta il numero e tipo dei fruitori del progetto; il secondo riguarda specificamente le attività sociali di domiciliarità leggera. Nessuno dei due definisce in modo alternativo i soggetti giuridici richiedenti."
+      }
     ]
   },
   {
@@ -484,7 +566,14 @@
       "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf"
+    ]
   },
   {
     "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
@@ -494,7 +583,13 @@
       "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
       "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf"
+    ]
   },
   {
     "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
@@ -504,7 +599,14 @@
       "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf",
+      "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf"
+    ]
   },
   {
     "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
@@ -514,7 +616,13 @@
       "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf"
+    ]
   },
   {
     "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
@@ -524,7 +632,13 @@
       "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf"
+    ]
   },
   {
     "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
@@ -534,7 +648,12 @@
       "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
+    ]
   },
   {
     "page": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
@@ -564,6 +683,21 @@
     "comparison_documents": [
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf"
+    ]
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-06-alleanze-ad-alta-intensita-educativa/",
+    "public_id": 188,
+    "reviewed_at": "2026-12-03",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-Guida_06_AIE_21-APRILE.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/FAQ-Linee-Guida-06-Alleanze-ad-Alta-Intensita-Educativa.pdf"
+    ],
+    "note": "Ordine derivato dalle coppie già diagnosticate, non nuova attestazione documentale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-Guida_06_AIE_21-APRILE.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/FAQ-Linee-Guida-06-Alleanze-ad-Alta-Intensita-Educativa.pdf"
     ]
   }
 ]
