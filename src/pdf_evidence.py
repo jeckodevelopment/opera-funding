@@ -135,6 +135,20 @@ def comparison_document_order(documents, policy, previous):
         _,pair=min(candidates,key=lambda candidate:candidate[0])
         ranks={u:i for i,u in enumerate(pair)}
         return sorted(documents,key=lambda d:ranks.get(d.get("url") if isinstance(d,dict) else None,2))
+    # Revisit a specifically reviewed outcome document with an outstanding
+    # diagnostic once outstanding reviewed/uncaptured pairs have been served.
+    # The ordinary PDF limit and current text signature checks still apply.
+    outcomes=policy.get("outcome_signatures",{})
+    for diagnostic in (previous or {}).get("assessment_document_diagnostics") or []:
+        if not isinstance(diagnostic,dict):
+            continue
+        url=diagnostic.get("url")
+        if (url in attached and outcomes.get(url)
+                and diagnostic.get("status") not in
+                ("evidenze_estratte","esito_accessorio_verificato")):
+            primary=next((u for u in policy.get("preferred",[]) if u in attached and u!=url),None)
+            ranks={u:i for i,u in enumerate([u for u in (primary,url) if u])}
+            return sorted(documents,key=lambda d:ranks.get(d.get("url") if isinstance(d,dict) else None,2))
     return documents
 
 
