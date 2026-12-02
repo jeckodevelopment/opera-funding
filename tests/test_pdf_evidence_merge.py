@@ -214,5 +214,54 @@ class PdfEvidenceMergeTests(unittest.TestCase):
         self.assertEqual(merged[key],[reverse,other])
 
 
+
+    def test_scoped_passage_review_requires_exact_current_pair_and_field(self):
+        from pdf_evidence import passage_fingerprint, merge_document_observations
+        base="https://example.org/"
+        primary,other=base+"notice.pdf",base+"resolution.pdf"
+        first={"programme_objectives_excerpt":"Finalità generali del programma", "requirements_excerpt":"Due partner"}
+        second={"programme_objectives_excerpt":"Priorità culturali territoriali", "requirements_excerpt":"Tre partner"}
+        field="programme_objectives_excerpt"
+        decision={"field":field,"passages":{primary:passage_fingerprint(first[field]),
+                  other:passage_fingerprint(second[field])},"reviewed_at":"2026-12-02",
+                  "reason":"Documenti complementari e specifici."}
+        policy={"preferred":[primary,other],"capture_comparison_passages":True,
+                "reviewed_passage_pairs":[decision]}
+        documents=[{"url":primary},{"url":other}]
+        def inspect(values):
+            session=Mock()
+            session.get.side_effect=[response(primary),response(other)]
+            with patch("pdf_evidence.document_priorities",return_value={base.rstrip("/"):policy}), patch(
+                    "pdf_evidence.pdf_extract_evidence",side_effect=values):
+                return official_pdf_evidence(documents,base,session,lambda u,s:True)
+        facts=inspect([first,second])
+        key="assessment_document_discrepancies"
+        self.assertEqual([x["field"] for x in facts[key]],["requirements_excerpt"])
+        self.assertEqual(facts[key][0]["first_excerpt"],"Due partner")
+        self.assertEqual(facts["assessment_document_diagnostics"][1]["reviewed_passage_comparisons"],[decision])
+        old={key:[{"field":field,"first_source":primary,"other_source":other,
+                   "status":"testi_diversi_da_verificare"}]}
+        self.assertNotIn(field,[x["field"] for x in merge_document_observations(old,facts)[key]])
+        changed=dict(second,programme_objectives_excerpt="Priorità culturali territoriali, solo imprese")
+        facts=inspect([first,changed])
+        self.assertIn(field,[x["field"] for x in facts[key]])
+        self.assertIn(field,[x["field"] for x in merge_document_observations(old,facts)[key]])
+        self.assertEqual(facts[key][0]["other_fingerprint"],passage_fingerprint(changed[field]))
+
+    def test_missing_comparison_is_prioritized_within_existing_document_limit(self):
+        from pdf_evidence import comparison_document_order
+        a,b,c="https://example.org/a.pdf","https://example.org/b.pdf","https://example.org/c.pdf"
+        documents=[{"url":a},{"url":b},{"url":c}]
+        policy={"capture_comparison_passages":True,"comparison_documents":[a,b,c]}
+        previous={"assessment_document_discrepancies":[
+            {"first_source":a,"other_source":b,"first_excerpt":"a","other_excerpt":"b"},
+            {"first_source":a,"other_source":c}]}
+        self.assertEqual([d["url"] for d in comparison_document_order(documents,policy,previous)],
+                         [a,c,b])
+        self.assertEqual(comparison_document_order(documents,{},previous),documents)
+        previous["assessment_document_discrepancies"][1]["other_source"]="https://example.org/not-attached.pdf"
+        self.assertEqual(comparison_document_order(documents,policy,previous),documents)
+
+
 if __name__ == "__main__":
     unittest.main()
