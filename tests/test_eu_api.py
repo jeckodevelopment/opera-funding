@@ -95,4 +95,31 @@ class APITests(unittest.TestCase):
   session=Mock()
   session.post.return_value.json.return_value={"unexpected":[]}
   with self.assertRaises(ValueError):fetch_creative_europe(session,SOURCE,NOW)
+
+class LiveTopicStatusTests(unittest.TestCase):
+ def test_forthcoming_code_is_not_open(self):
+  record={"metadata":{**RECORD["metadata"],"status":["31094501"],"openingDate":["2026-12-01"]}}
+  row=api_result_to_opportunity(record,SOURCE,NOW)
+  self.assertFalse(row["source_open_confirmed"])
+  self.assertEqual(row["official_status_checked_at"],NOW)
+ def test_open_code_respects_start_and_end(self):
+  record={"metadata":{**RECORD["metadata"],"status":["31094502"]}}
+  self.assertTrue(api_result_to_opportunity(record,SOURCE,NOW)["source_open_confirmed"])
+  record["metadata"]["openingDate"]=["2026-12-01"]
+  self.assertFalse(api_result_to_opportunity(record,SOURCE,NOW)["source_open_confirmed"])
+ def test_topic_refresh_overrides_stale_status_only_with_recognized_dates(self):
+  from eu_api import fetch_topic_evidence
+  topic=RECORD["metadata"]["topicAbbreviation"][0]
+  item={"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/"+topic,"source_id":"eufunding","source_open_confirmed":False}
+  session=Mock()
+  session.post.return_value.json.return_value={"results":[RECORD]}
+  result=fetch_topic_evidence(item,session,NOW)
+  self.assertTrue(result["source_open_confirmed"])
+  self.assertEqual(result["official_status_checked_at"],NOW)
+  record={"metadata":{**RECORD["metadata"],"status":["31094503"]}}
+  session.post.return_value.json.return_value={"results":[record]}
+  result=fetch_topic_evidence(item,session,NOW)
+  self.assertTrue(result["closure_confirmed"])
+  self.assertFalse(result["source_open_confirmed"])
+
 if __name__=="__main__":unittest.main()

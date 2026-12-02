@@ -16,7 +16,9 @@ CREATIVE_EUROPE="43251814"
 STATUSES=("31094501","31094502","31094503")
 TOPIC=re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{5,160}$")
 DATE=re.compile(r"^(20\d{2}-\d{2}-\d{2})")
-OPEN_LABELS=("open","open for submission","31094501","31094502")
+OPEN_LABELS=("open","open for submission","31094502")
+CLOSED_LABELS=("closed","31094503")
+FORTHCOMING_LABELS=("forthcoming","31094501")
 
 def first(meta,*names):
     for name in names:
@@ -61,7 +63,7 @@ def api_result_to_opportunity(record,source,now):
     opening=iso(first(meta,"openingDate","startDate","publicationDate"))
     deadline=iso(first(meta,"deadlineDate","submissionDeadline","nextDeadline","deadline"))
     published_status=(first(meta,"status","topicStatus") or "").lower()
-    is_open=published_status in OPEN_LABELS and bool(deadline and deadline>=now[:10])
+    is_open=published_status in OPEN_LABELS and bool(deadline and deadline>=now[:10] and (not opening or opening<=now[:10]))
     classification=classify(title,title)
     result={
         "id":url.lower(),"title":title,**classification,
@@ -74,6 +76,8 @@ def api_result_to_opportunity(record,source,now):
         "source_open_confirmed":is_open,
         "status":"aperto (metadati ufficiali UE)" if is_open else "non verificato",
         "status_evidence":url if published_status else None,
+        "closure_confirmed":published_status in CLOSED_LABELS,
+        "official_status_checked_at":now if deadline and published_status in OPEN_LABELS+CLOSED_LABELS+FORTHCOMING_LABELS else None,
         "status_basis":"Metadati del portale ufficiale Funding & Tenders",
         "deadline":deadline,"deadline_source":url if deadline else None,
         "opening_date":opening,"opening_evidence":url if opening else None,
@@ -128,6 +132,20 @@ def fetch_topic_evidence(item,session,now):
         item["detail_basis"]="Topic non restituito dalla ricerca ufficiale UE"
         return item
     meta=match["metadata"]
+    # Update state only from recognized status and coherent dates.
+    published_status=(first(meta,"status","topicStatus") or "").lower()
+    deadline=iso(first(meta,"deadlineDate","submissionDeadline","nextDeadline","deadline"))
+    opening=iso(first(meta,"openingDate","startDate","publicationDate"))
+    if published_status in OPEN_LABELS+CLOSED_LABELS+FORTHCOMING_LABELS and deadline and (not opening or opening<=deadline):
+        is_open=published_status in OPEN_LABELS and deadline>=now[:10] and (not opening or opening<=now[:10])
+        item.update(deadline=deadline,deadline_source=url,status_evidence=url,
+                    source_open_confirmed=bool(is_open),
+                    closure_confirmed=published_status in CLOSED_LABELS or deadline<now[:10],
+                    official_status_checked_at=now,
+                    status="aperto (metadati ufficiali UE)" if is_open else
+                           "chiuso" if published_status in CLOSED_LABELS or deadline<now[:10] else "non verificato")
+        if opening:
+            item.update(opening_date=opening,opening_evidence=url)
     evidence=metadata_evidence(meta)
     for field,value in evidence.items():
         if not item.get(field):

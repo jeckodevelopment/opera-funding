@@ -712,59 +712,59 @@
     "public_id": 34,
     "source_id": "eucreative",
     "url": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5",
-    "evidence_url": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5",
+    "evidence_url": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
     "assessment_label": "BASSA AFFINITÀ",
-    "assessment_reason": "La call CULT finanzia traduzione, pubblicazione, distribuzione e promozione transnazionale di almeno cinque opere letterarie europee presso operatori del settore editoriale. La semplice riproduzione di libretti d'opera o la divulgazione del patrimonio lirico senza una catena editoriale, un piano di traduzione e distribuzione di opere letterarie non corrisponde al programma di finanziamento Opera+. Un progetto editoriale internazionale distinto richiederebbe partner e capacità specifiche.",
-    "programme_objectives_excerpt": "Circolazione transnazionale e diversità della letteratura europea, promozione di opere letterarie e professionalizzazione della filiera della traduzione e dell'editoria.",
-    "funded_activities_excerpt": "Traduzione, pubblicazione, distribuzione e promozione di almeno 5 opere letterarie europee all'interno di una strategia editoriale e distributiva.",
-    "beneficiaries_excerpt": "Enti giuridici ammissibili nei paesi Creative Europe che operano nel settore della pubblicazione e del libro, singoli o consorzi.",
-    "requirements_excerpt": "CREA-CULT-2027-LIT: attività nel settore editoriale, almeno cinque opere letterarie europee da tradurre/pubblicare/promuovere, cofinanziamento europeo massimo 60% e documentazione della filiera editoriale.",
+    "assessment_reason": "Finanzia progetti editoriali transnazionali, non semplicemente un corso lirico: occorre un progetto editoriale distinto e capacità dimostrata nella filiera del libro.",
+    "programme_objectives_excerpt": "Circolazione della letteratura europea e diversità linguistica, promozione della lettura e condizioni eque per traduttori.",
+    "funded_activities_excerpt": "Traduzione, pubblicazione, distribuzione e promozione di opere letterarie europee ammissibili.",
+    "beneficiaries_excerpt": "Organizzazioni della filiera editoriale e del libro nei Paesi ammissibili, individualmente o in gruppi di due o più partner.",
+    "requirements_excerpt": "Almeno cinque opere letterarie ammissibili; strategia editoriale e piano distributivo. Autori cittadini o residenti in Paesi ammissibili o appartenenti al patrimonio letterario europeo. Termine 27 gennaio 2027 alle 17 CET.",
     "assessment_gaps": [
-      "Verificare il documento della call 2027 prima di considerare un progetto editoriale completamente distinto dall'e-learning.",
-      "La produzione di PDF divulgativi dei libretti non dimostra attività editoriale di traduzione e distribuzione internazionale di almeno cinque opere."
+      "Verificare condizioni integrali, requisiti nazionali ove applicabili e documentazione dell'ente; l'affinità non certifica l'ammissibilità."
     ],
-    "reviewed_at": "2026-11-19",
+    "reviewed_at": "2026-12-02",
     "reviewed_requirements": [
       {
         "category": "capacita_operativa",
-        "excerpt": "Progetto editoriale di traduzione, pubblicazione, distribuzione e promozione di opere letterarie europee in traduzione, non semplici dispense formative.",
-        "source": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5"
-      },
-      {
-        "category": "natura_giuridica",
-        "excerpt": "Capacità operativa documentabile nel settore editoriale e della filiera del libro.",
-        "source": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5"
+        "excerpt": "Attività nel settore editoriale e del libro; almeno cinque opere e strategia distributiva.",
+        "source": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion"
       }
-    ]
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
+      "funded_activities_excerpt": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
+      "beneficiaries_excerpt": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
+      "requirements_excerpt": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion"
+    }
   },
   {
     "public_id": 114,
     "source_id": "eufunding",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
-    "evidence_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
+    "evidence_url": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-co-development",
     "assessment_label": "BASSA AFFINITÀ",
-    "assessment_reason": "European Co-development finanzia la coproduzione e lo sviluppo di un'opera audiovisiva commerciale tra società europee di produzione indipendente di almeno due diversi Paesi MEDIA, con accordo di cosviluppo. Opera+ non è una società di produzione audiovisiva e non possiede tali accordi: lo sviluppo di un corso lirico non soddisfa il perimetro della call.",
-    "programme_objectives_excerpt": "Sostenere la collaborazione tra società di produzione audiovisiva europee per lo sviluppo di opere con potenziale di sfruttamento commerciale internazionale.",
-    "funded_activities_excerpt": "Cosviluppo di un'opera di fiction, animazione o documentario creativo destinato a sale, televisione o piattaforme digitali.",
-    "beneficiaries_excerpt": "Società europee indipendenti di produzione audiovisiva in consorzio di almeno due beneficiari di Paesi MEDIA differenti, con accordo di cosviluppo.",
-    "requirements_excerpt": "CREA-MEDIA-2027-CODEV: consorzio di almeno due società di produzione indipendenti di Paesi diversi, accordo di cosviluppo firmato e opera audiovisiva commerciale ammissibile.",
+    "assessment_reason": "La produzione di contenuti divulgativi lirici non prova il possesso dei requisiti di produttore audiovisivo indipendente.",
+    "programme_objectives_excerpt": "Rafforzamento della collaborazione europea fra società audiovisive indipendenti nello sviluppo di opere con potenziale internazionale.",
+    "funded_activities_excerpt": "Cosviluppo di lungometraggi, animazione, documentari creativi, opere destinate a TV/piattaforme o esperienze narrative immersive, secondo i formati e durate ammissibili.",
+    "beneficiaries_excerpt": "Società europee indipendenti di produzione audiovisiva, stabilite nei Paesi MEDIA e conformi ai requisiti di proprietà.",
+    "requirements_excerpt": "Consorzio di almeno due produttori indipendenti di due diversi Paesi MEDIA; accordo di cosviluppo firmato. Tasso di finanziamento 70%; massimali secondo composizione e tipologia. Scadenza 2 marzo 2027.",
     "assessment_gaps": [
-      "Non ritenere ammissibile Opera+ sulla sola base del contenuto culturale dei corsi o della disponibilità a collaborare.",
-      "Verificare condizioni ufficiali solo nell'ipotesi di un progetto con imprese audiovisive effettivamente ammissibili."
+      "Verificare integralmente il call document; non presumere che Opera+ sia produttore audiovisivo indipendente ammissibile."
     ],
-    "reviewed_at": "2026-11-19",
+    "reviewed_at": "2026-12-02",
     "reviewed_requirements": [
       {
-        "category": "natura_giuridica",
-        "excerpt": "Società europee indipendenti di produzione audiovisiva ammissibili, non generici produttori di video didattici.",
-        "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV"
-      },
-      {
         "category": "partenariato",
-        "excerpt": "Accordo effettivo di cosviluppo con un'altra società di produzione indipendente di un diverso paese MEDIA.",
-        "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV"
+        "excerpt": "Due produttori indipendenti in Paesi MEDIA diversi, con accordo di cosviluppo.",
+        "source": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-co-development"
       }
-    ]
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-co-development",
+      "funded_activities_excerpt": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-co-development",
+      "beneficiaries_excerpt": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-co-development",
+      "requirements_excerpt": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-co-development"
+    }
   },
   {
     "public_id": 115,
@@ -1628,5 +1628,150 @@
         "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf"
       }
     ]
+  },
+  {
+    "public_id": 325,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/ka-3-european-youth-together-6/?utm_source=rss&utm_medium=rss&utm_campaign=ka-3-european-youth-together-6",
+    "evidence_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "L'educazione artistica può sostenere la partecipazione giovanile, ma serve una rete europea e un progetto di cittadinanza, non un corso lirico autonomo.",
+    "programme_objectives_excerpt": "Rafforzare le reti giovanili europee e la partecipazione civica.",
+    "funded_activities_excerpt": "Progetti condivisi, scambi e formazione non formale, attività in presenza e online rivolte ai giovani.",
+    "beneficiaries_excerpt": "Organizzazioni non profit operanti con i giovani, enti pubblici; imprese ammesse come partner ma non come coordinatori.",
+    "requirements_excerpt": "Consorzio di almeno cinque beneficiari in cinque Paesi UE o associati. Durata ordinaria 24 mesi; domanda a EACEA entro il 2 marzo alle 17 (Bruxelles). Contributo forfettario fino a 500.000 euro, tasso 80%.",
+    "assessment_gaps": [
+      "Verificare condizioni integrali, requisiti nazionali ove applicabili e documentazione dell'ente; l'affinità non certifica l'ammissibilità."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Minimo cinque beneficiari di cinque Paesi UE o associati.",
+        "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together",
+      "funded_activities_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together",
+      "beneficiaries_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together",
+      "requirements_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together"
+    }
+  },
+  {
+    "public_id": 326,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/ka1-mobilita-del-personale-nel-settore-dello-sport-3/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-del-personale-nel-settore-dello-sport-3",
+    "evidence_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La finalità specifica è lo sport: la formazione musicale non dimostra l'esercizio di attività sportive di base.",
+    "programme_objectives_excerpt": "Migliorare le competenze degli operatori dello sport di base.",
+    "funded_activities_excerpt": "Affiancamento professionale e incarichi di formazione o allenamento all'estero; non corsi di formazione.",
+    "beneficiaries_excerpt": "Organizzazioni pubbliche o private attive nello sport e nell'attività fisica di base; altri soggetti sportivi se la partecipazione avvantaggia lo sport di base.",
+    "requirements_excerpt": "Mobilità di allenatori e altro personale sportivo in un Paese UE o associato; domanda all'Agenzia nazionale entro l'11 febbraio alle 12 (Bruxelles).",
+    "assessment_gaps": [
+      "Verificare condizioni integrali, requisiti nazionali ove applicabili e documentazione dell'ente; l'affinità non certifica l'ammissibilità."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Attività nello sport di base e mobilità di personale sportivo.",
+        "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+      "funded_activities_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+      "beneficiaries_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+      "requirements_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff"
+    }
+  },
+  {
+    "public_id": 327,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5",
+    "evidence_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "Laboratori lirici interculturali possono essere parte di uno scambio non formale; verificare partner, ruolo attivo dei giovani e obiettivi educativi. La scheda è una sintesi dell'azione KA1 gioventù, non un unico formulario.",
+    "programme_objectives_excerpt": "Apprendimento interculturale non formale e partecipazione civica dei giovani.",
+    "funded_activities_excerpt": "Scambi giovanili transnazionali con laboratori e attività di apprendimento; non viaggi turistici, tournée o corsi ordinari. La mobilità degli animatori giovanili ha regole proprie.",
+    "beneficiaries_excerpt": "Organizzazioni non profit, enti pubblici, altri soggetti ammessi dalla guida e gruppi informali di giovani.",
+    "requirements_excerpt": "Per gli scambi: almeno due organizzazioni di Paesi differenti, partecipanti di 13–30 anni, attività di 5–21 giorni esclusi i viaggi; programma delle attività. Prima scadenza 11 febbraio alle 12 (Bruxelles).",
+    "assessment_gaps": [
+      "Verificare condizioni integrali, requisiti nazionali ove applicabili e documentazione dell'ente; l'affinità non certifica l'ammissibilità."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Scambi giovanili: almeno due organizzazioni di Paesi diversi.",
+        "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+      "funded_activities_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+      "beneficiaries_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+      "requirements_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges"
+    }
+  },
+  {
+    "public_id": 328,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-delleducazione-degli-adulti-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-delleducazione-degli-adulti-5",
+    "evidence_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "La divulgazione lirica per adulti è coerente con l'educazione non formale; serve però un progetto di mobilità con obiettivi di apprendimento e soggetti ospitanti. Verificare attività svolte, capacità operativa e condizioni nazionali.",
+    "programme_objectives_excerpt": "Sviluppo dell'apprendimento non professionale degli adulti, inclusione e competenze degli educatori.",
+    "funded_activities_excerpt": "Mobilità individuale e di gruppo dei discenti adulti, affiancamento professionale, formazione del personale e ospitalità di esperti, secondo i requisiti delle attività.",
+    "beneficiaries_excerpt": "Enti che erogano educazione formale, informale o non formale degli adulti; organizzazioni della società civile, biblioteche, musei e centri culturali attivi nel settore.",
+    "requirements_excerpt": "Verificare la definizione nazionale degli enti ammissibili. Progetti di breve durata e progetti accreditati hanno condizioni distinte; domanda all'Agenzia nazionale entro il 18 febbraio alle 12 (Bruxelles).",
+    "assessment_gaps": [
+      "Verificare condizioni integrali, requisiti nazionali ove applicabili e documentazione dell'ente; l'affinità non certifica l'ammissibilità."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Organizzazione attiva nell'educazione non professionale degli adulti, secondo i criteri nazionali.",
+        "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+      "funded_activities_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+      "beneficiaries_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+      "requirements_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff"
+    }
+  },
+  {
+    "public_id": 329,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2",
+    "evidence_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "L'insegnamento culturale non professionale non equivale a formazione VET; occorrono un progetto di competenze professionali e un soggetto ammissibile.",
+    "programme_objectives_excerpt": "Miglioramento della qualità dell'istruzione e formazione professionale e delle competenze per il lavoro.",
+    "funded_activities_excerpt": "Mobilità di discenti e personale VET, esperienze presso enti e imprese estere, apprendimento professionale.",
+    "beneficiaries_excerpt": "Enti di istruzione e formazione professionale iniziale o continua e altre organizzazioni attive nel settore VET, secondo le definizioni nazionali.",
+    "requirements_excerpt": "Domanda all'Agenzia nazionale entro il 18 febbraio alle 12 (Bruxelles); distinguere progetti accreditati e progetti di breve durata; documentare il ruolo nell'istruzione professionale.",
+    "assessment_gaps": [
+      "Verificare condizioni integrali, requisiti nazionali ove applicabili e documentazione dell'ente; l'affinità non certifica l'ammissibilità."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Attività documentata nell'istruzione o formazione professionale secondo criteri nazionali.",
+        "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+      "funded_activities_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+      "beneficiaries_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+      "requirements_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff"
+    }
   }
 ]

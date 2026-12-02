@@ -131,5 +131,47 @@ class VerifiedFactsTests(unittest.TestCase):
         self.assertFalse(rec["rolling_confirmed"])
         self.assertEqual(effective_status(rec,date(2027,1,1)),"CHIUSO")
 
+
+class SnapshotPrecedenceTests(unittest.TestCase):
+    def test_latest_review_is_dated_and_expiry_remains_conservative(self):
+        old=next(f for f in FACTS if f["match_path"].endswith("circulation-of-european-literary-works-5"))
+        new=dict(old,reviewed_at="2026-12-02",review_valid_until="2026-12-09")
+        r=row(old)
+        apply_reviewed_facts([r],[old,new],"2026-11-26T00:00:00+00:00")
+        self.assertFalse(r["source_open_confirmed"])
+        apply_reviewed_facts([r],[old,new],"2026-12-02T00:00:00+00:00")
+        self.assertTrue(r["source_open_confirmed"])
+        self.assertEqual(r["reviewed_official_at"],"2026-12-02")
+        apply_reviewed_facts([r],[old,new],"2026-12-10T00:00:00+00:00")
+        self.assertFalse(r["source_open_confirmed"])
+
+    def test_live_api_and_issuer_observation_take_precedence(self):
+        old=next(f for f in FACTS if f["source_id"]=="eufunding")
+        now="2026-12-12T00:00:00+00:00"
+        r=row(old,old["deadline"])
+        r.update(source_open_confirmed=True,official_status_checked_at=now,status_evidence=r["url"])
+        apply_reviewed_facts([r],[old],now)
+        self.assertTrue(r["source_open_confirmed"])
+        r.update(source_open_confirmed=False,closure_confirmed=True)
+        apply_reviewed_facts([r],[dict(old,review_valid_until="2027-01-01")],now)
+        self.assertTrue(r["closure_confirmed"])
+        self.assertFalse(r["source_open_confirmed"])
+        r["official_status_checked_at"]="2026-12-11T00:00:00+00:00"
+        apply_reviewed_facts([r],[old],now)
+        self.assertFalse(r["source_open_confirmed"])
+        issuer=row(FACTS[4],FACTS[4]["deadline"])
+        issuer.update(source_open_confirmed=True,issuer_verified_at=now,issuer_official_url=FACTS[4]["official_url"])
+        apply_reviewed_facts([issuer],FACTS,now)
+        self.assertTrue(issuer["source_open_confirmed"])
+
+    def test_erasmus_new_facts_not_applied_before_review(self):
+        facts=[f for f in FACTS if f.get("reviewed_at")=="2026-12-02" and f["source_id"]=="volto"]
+        self.assertEqual(len(facts),5)
+        rows=[row(f) for f in facts]
+        apply_reviewed_facts(rows,facts,"2026-12-01T00:00:00+00:00")
+        self.assertTrue(all(not r.get("source_open_confirmed") for r in rows))
+        apply_reviewed_facts(rows,facts,"2026-12-02T00:00:00+00:00")
+        self.assertTrue(all(r["source_open_confirmed"] for r in rows))
+
 if __name__=="__main__":
     unittest.main()

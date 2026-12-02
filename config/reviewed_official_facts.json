@@ -185,5 +185,76 @@
     "deadline": "2026-11-27",
     "evidence": "official_active_application_window",
     "review_valid_until": "2026-11-27"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/ka-3-european-youth-together-6",
+    "official_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together",
+    "deadline": "2027-03-02",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/ka1-mobilita-del-personale-nel-settore-dello-sport-3",
+    "official_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+    "deadline": "2027-02-11",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5",
+    "official_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+    "deadline": "2027-02-11",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/ka1-mobilita-nel-settore-delleducazione-degli-adulti-5",
+    "official_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+    "deadline": "2027-02-18",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2",
+    "official_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+    "deadline": "2027-02-18",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09"
+  },
+  {
+    "source_id": "eucreative",
+    "match_host": "culture.ec.europa.eu",
+    "match_path": "/funding/calls/circulation-of-european-literary-works-5",
+    "official_url": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
+    "deadline": "2027-01-27",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
+    "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
+    "deadline": "2027-03-02",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09",
+    "opening_date": "2026-09-30"
   }
 ]
