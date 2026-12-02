@@ -198,3 +198,32 @@ class HistoricalEuropeanReviewTests(unittest.TestCase):
                 self.assertTrue(all(rec.get(k) for k in ("programme_objectives_excerpt","funded_activities_excerpt","beneficiaries_excerpt","requirements_excerpt")))
                 self.assertEqual(rec["assessment_source"],review["evidence_url"])
                 self.assertTrue(rec["assessment_reviewed_at"])
+
+
+class PiemontePendingReviewTests(unittest.TestCase):
+    def test_review_fills_evidence_but_never_clears_document_issues(self):
+        from assessment_reviews import apply_assessment_reviews
+        from pdf_evidence import document_priorities
+        from adequacy import apply_adequacy
+        root=Path(__file__).resolve().parents[1]
+        reviews=json.loads((root/"config/assessment_reviews.json").read_text())
+        ids={307,308,318,321,322,323,336}
+        reviewed=[r for r in reviews if r["public_id"] in ids]
+        self.assertEqual(len(reviewed),len(ids))
+        for review in reviewed:
+            with self.subTest(public_id=review["public_id"]):
+                url=review["url"]
+                record=complete(id=url,url=url,public_id=review["public_id"],
+                                funded_activities_excerpt="",assessment_document_issues=[])
+                deadline=record["deadline"]
+                apply_assessment_reviews([record],reviews)
+                apply_adequacy(record)
+                self.assertEqual(record["deadline"],deadline)
+                self.assertEqual(record["funding_status"],"APERTO")
+                self.assertTrue(record["funded_activities_excerpt"])
+                self.assertNotIn("evidenza_mancante:funded_activities_excerpt",admission_reasons(record))
+                record["assessment_document_issues"]=[{"reason":"testi_diversi_da_verificare"}]
+                apply_assessment_reviews([record],reviews)
+                self.assertIn("documenti_con_anomalie",admission_reasons(record))
+                if review["public_id"] != 321:
+                    self.assertIn(url,document_priorities())

@@ -41,3 +41,15 @@ Sette schede verificate #148, #177, #255, #296, #305, #330, #334. #148, #177 e #
 ## Quinta tranche — ultimo bando aperto senza revisione individuale
 
 #275: pagina ufficiale Regione Piemonte ( https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026 ) e bando integrale ( https://bandi.regione.piemonte.it/system/files/BANDO%202026.pdf ; pp. 1–5, verifica visiva pp. 1 e 5). Beneficiari circoscritti alle organizzazioni di protezione civile iscritte all'elenco territoriale e ai gruppi degli enti locali; gli interventi riguardano dotazioni operative. Revisione di adeguatezza bassa e ostacolo documentato alla candidatura diretta di Opera+. Nessun cambiamento a scadenza, ID, regole di ammissione o diagnostica; applicazione nel prossimo scan.
+
+## Sesta tranche — sette istruttorie Regione Piemonte
+
+#307, #308, #318, #321, #322, #323, #336: sette valutazioni puntuali basate sulle pagine ufficiali della stessa edizione; per #318 consultati §§3–4 del bando (pp. 3–4), per #321 decreto DD 1149 (beneficiari, scadenza e condizioni). Gli altri PDF integrali non sono stati verificati. #307: la proroga di dicembre riguarda solo integrazioni dei candidati in graduatoria, non una riapertura. #318: attività culturali pertinenti, ma richiesta riservata ai gestori riconosciuti. #322 e #323 sono procedure distinte, con identica scadenza ma destinatari finali e dotazioni diverse. #308: interesse editoriale subordinato a ROC e personale; non presumere incompatibilità senza verifica. #321: unica lacuna di ammissione nel report era l'estratto attività finanziabili. Per le altre sei, introdotte priorità ai testi operativi già collegati; le anomalie precedenti restano fino a verifica effettiva. Nessuna esclusione, modifica delle date, bypass del gate o incremento del budget.
+
+- #307: https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026
+- #308: https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026
+- #318: https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026 — https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf
+- #321: https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte — https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf
+- #322: https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0
+- #323: https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita
+- #336: https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni

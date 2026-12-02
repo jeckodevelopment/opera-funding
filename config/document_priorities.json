@@ -459,5 +459,65 @@
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf"
     ],
     "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione."
+  },
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
+    "public_id": 307,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf"
+    ],
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+  },
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
+    "public_id": 308,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf"
+    ],
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+  },
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
+    "public_id": 318,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf"
+    ],
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+  },
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+    "public_id": 322,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
+    ],
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+  },
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+    "public_id": 323,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
+    ],
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+  },
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
+    "public_id": 336,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf",
+      "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
+    ],
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
   }
 ]
