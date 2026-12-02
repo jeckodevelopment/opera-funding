@@ -2335,5 +2335,35 @@
       "beneficiaries_excerpt": "https://www.oxfamitalia.org/copower/",
       "requirements_excerpt": "https://www.oxfamitalia.org/copower/"
     }
+  },
+  {
+    "public_id": 275,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026",
+    "evidence_url": "https://bandi.regione.piemonte.it/system/files/BANDO%202026.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Il bando finanzia dotazioni operative della protezione civile e non attività culturali o formative generiche. La candidatura è riservata alle organizzazioni di volontariato di protezione civile iscritte all'elenco territoriale regionale e ai gruppi degli enti locali. Opera+ è un'associazione culturale, non una organizzazione di protezione civile qualificata.",
+    "programme_objectives_excerpt": "Sostenere la capacità operativa delle organizzazioni di volontariato di protezione civile del Piemonte.",
+    "funded_activities_excerpt": "Tre assi alternativi: acquisto di attrezzature, mezzi e rimorchi per uso di protezione civile, vestiario e dispositivi di protezione; contributo fino all'80% della spesa, con massimali differenziati.",
+    "beneficiaries_excerpt": "Organizzazioni di volontariato di protezione civile di primo livello e gruppi comunali, intercomunali, provinciali o metropolitani tramite gli enti locali competenti, iscritti all'elenco territoriale regionale alla data prescritta.",
+    "requirements_excerpt": "Iscrizione all'elenco territoriale regionale, rispetto dei criteri della DGR 17-3232 del 2 novembre 2026; una domanda per soggetto e per un solo asse, presentata dal rappresentante legale su MOON entro il 20 dicembre 2026, con preventivi e documentazione richiesta. Per le associazioni valgono anche le condizioni di convenzione o adesione previste dai motivi di esclusione.",
+    "assessment_gaps": [
+      "Non suggerire una candidatura diretta di Opera+ a questa edizione; non è documentato un percorso alternativo per attività culturali."
+    ],
+    "direct_application_blocker": "La procedura è riservata alle organizzazioni di protezione civile iscritte all'elenco territoriale regionale e ai gruppi degli enti locali; Opera+ è un'associazione culturale e non rientra tra i soggetti individuati.",
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Beneficiari riservati alle organizzazioni di volontariato di protezione civile iscritte all'elenco regionale e ai gruppi degli enti locali.",
+        "source": "https://bandi.regione.piemonte.it/system/files/BANDO%202026.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026",
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/BANDO%202026.pdf"
+    }
   }
 ]
