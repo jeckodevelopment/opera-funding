@@ -1,0 +1,38 @@
+[
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026",
+    "public_id": 19,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/bando%20_26.pdf",
+      "https://bandi.regione.piemonte.it/system/files/template%2026.pdf"
+    ],
+    "form_signatures": {
+      "https://bandi.regione.piemonte.it/system/files/template%2026.pdf": [
+        "dichiarazione sostitutiva di atto notorio",
+        "spese sostenute"
+      ]
+    },
+    "note": "Bando 2026, sezioni 1-5; allegato B è una dichiarazione delle spese, non un secondo bando. Il modulo resta allegato e gli errori tecnici restano visibili."
+  },
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-invecchiamento-attivo-parte-ambiti-territoriali-sociali",
+    "public_id": 25,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf",
+      "https://bandi.regione.piemonte.it/system/files/6%20%E2%80%93%20Allegato%20DGR%20con%20%E2%80%9CApprovazione%20criteri%20di%20riparto%E2%80%9D.pdf"
+    ],
+    "note": "Avviso operativo, sezioni 1, 2, 5, 6 e 10, e allegato criteri DGR; entrambi consultati. La deliberazione principale non è stata recuperata durante questa revisione."
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-medtech/",
+    "public_id": 189,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Linee-guida-Medtech_FAQ.pdf"
+    ],
+    "note": "Linee guida Medtech, pagine 5-6, specifiche della procedura; il regolamento istituzionale 2024 resta allegato di riferimento. FAQ da verificare, non approvata editorialmente."
+  }
+]

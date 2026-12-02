@@ -250,5 +250,17 @@ class ReviewedAssessmentTests(unittest.TestCase):
                 "reviewed_at":"2026-11-18"}
         self.assertNotIn("assessment_label",apply_assessment_reviews([row],[review])[0])
 
+    def test_reviewed_pdf_provenance_matches_updated_fields(self):
+        import json
+        reviews=json.loads((Path(__file__).resolve().parents[1]/"config/assessment_reviews.json").read_text())
+        for ident in (19,25,189):
+            review=next(x for x in reviews if x.get("public_id")==ident)
+            row={"public_id":ident,"source_id":review["source_id"],"url":review["url"],
+                 "funding_status":"APERTO","assessment_field_sources":{"requirements_excerpt":"https://example.org/stale.pdf"}}
+            result=apply_assessment_reviews([row],[review])[0]
+            self.assertEqual(result["assessment_field_sources"]["requirements_excerpt"],review["evidence_url"])
+            self.assertEqual(result["funding_status"],"APERTO")
+            self.assertTrue(result["direct_application_blocker"])
+
 if __name__=="__main__":
     unittest.main()

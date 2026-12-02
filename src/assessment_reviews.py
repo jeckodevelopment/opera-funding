@@ -29,6 +29,12 @@ def apply_assessment_reviews(rows, reviews):
         row["assessment_confidence"]="documentale — fonte consultata; ammissibilità da verificare"
         row["assessment_source"]=review.get("evidence_url") or review["url"]
         row["assessment_evidence_source"]=review.get("evidence_url") or review["url"]
+        if review.get("reviewed_field_sources"):
+            sources=dict(row.get("assessment_field_sources") or {})
+            for field,source in review["reviewed_field_sources"].items():
+                if field in REVIEW_FIELDS and field in review and urlparse(source).scheme=="https":
+                    sources[field]=source
+            row["assessment_field_sources"]=sources
         row["assessment_reviewed_at"]=review["reviewed_at"]
         if review.get("direct_application_blocker"):
             row["direct_application_blocker"]=review["direct_application_blocker"]

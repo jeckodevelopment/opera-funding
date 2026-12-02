@@ -196,6 +196,18 @@ def enrich(item, source, session, eligible_to_fetch):
         for diagnostic_key in ("assessment_document_diagnostics", "assessment_document_discrepancies"):
             if diagnostic_key in pdf_facts:
                 parsed[diagnostic_key] = pdf_facts[diagnostic_key]
+        # An absent discrepancy key is not proof of reconciliation. Clear a
+        # previous pair only when both documents were read successfully and no
+        # new discrepancy was reported for that pair/field.
+        if pdf_facts.get("assessment_document_diagnostics"):
+            observed={d["url"] for d in pdf_facts["assessment_document_diagnostics"]
+                      if d.get("status")=="evidenze_estratte"}
+            discrepancies=list(pdf_facts.get("assessment_document_discrepancies") or [])
+            for previous in item.get("assessment_document_discrepancies") or []:
+                if not {previous.get("first_source"),previous.get("other_source")} <= observed:
+                    if previous not in discrepancies:
+                        discrepancies.append(previous)
+            parsed["assessment_document_discrepancies"]=discrepancies
         if pdf_facts.get("assessment_evidence_source") and not parsed.get("assessment_evidence_source"):
             parsed["assessment_evidence_source"] = pdf_facts.get("assessment_evidence_source")
         parsed["detail_checked_at"]=datetime.now(timezone.utc).isoformat(timespec="seconds")

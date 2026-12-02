@@ -93,5 +93,35 @@ class PdfEvidenceMergeTests(unittest.TestCase):
         session.get.assert_not_called()
 
 
+    def test_reviewed_priority_is_scoped_and_never_adds_unlisted_documents(self):
+        from pdf_evidence import document_priorities,reviewed_document_order
+        for page,policy in document_priorities().items():
+            primary=policy["preferred"][0]
+            other=page.split("/")[0]+"//"+page.split("/")[2]+"/other.pdf"
+            documents=[{"url":other},{"url":primary}]
+            ordered,_=reviewed_document_order(documents,page)
+            self.assertEqual([x["url"] for x in ordered],[primary,other])
+            self.assertEqual(reviewed_document_order(documents,page+"/different")[0],documents)
+
+    def test_reviewed_form_requires_current_text_and_does_not_hide_download_errors(self):
+        from pdf_evidence import document_priorities,pdf_text_status
+        from assessment_coverage import annotate_assessment_coverage
+        page,policy=next((p,v) for p,v in document_priorities().items() if v.get("form_signatures"))
+        form,signatures=next(iter(policy["form_signatures"].items()))
+        reader=Mock()
+        reader.pages=[Mock()]
+        reader.pages[0].extract_text.return_value="DICHIARAZIONE SOSTITUTIVA DI ATTO NOTORIO – spese sostenute"
+        with patch("pdf_evidence.PdfReader",return_value=reader):
+            self.assertEqual(pdf_text_status(b"pdf",signatures),"modulo_accessorio_verificato")
+            reader.pages[0].extract_text.return_value="new unrelated text"
+            self.assertEqual(pdf_text_status(b"pdf",signatures),"nessuna_evidenza_estratta")
+            reader.pages[0].extract_text.return_value=""
+            self.assertEqual(pdf_text_status(b"pdf",signatures),"testo_non_estratto")
+        row={"assessment_document_diagnostics":[{"url":form,"status":"modulo_accessorio_verificato"}]}
+        self.assertEqual(annotate_assessment_coverage(row)["assessment_document_issues"],[])
+        row["assessment_document_diagnostics"][0]["status"]="download_non_riuscito"
+        self.assertEqual(len(annotate_assessment_coverage(row)["assessment_document_issues"]),1)
+
+
 if __name__ == "__main__":
     unittest.main()

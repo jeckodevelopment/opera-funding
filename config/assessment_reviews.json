@@ -208,18 +208,24 @@
     "public_id": 19,
     "source_id": "piemonte",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026",
-    "evidence_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026",
+    "evidence_url": "https://bandi.regione.piemonte.it/system/files/bando%20_26.pdf",
     "assessment_label": "BASSA AFFINITÀ",
     "assessment_reason": "L'avviso 2026 è destinato esclusivamente alle associazioni turistiche Pro Loco del Piemonte iscritte all'albo regionale oppure al RUNTS alla data del 1 gennaio 2026. Opera+ è un'associazione culturale costituita solo il 23 aprile 2026, non è una Pro Loco e non era iscritta ai registri alla data richiesta. Candidatura diretta esclusa per questa edizione.",
     "programme_objectives_excerpt": "Sostegno alle attività programmate dalle associazioni turistiche Pro Loco piemontesi.",
     "funded_activities_excerpt": "Contributi per il programma di attività delle Pro Loco nell'anno 2026.",
     "beneficiaries_excerpt": "Esclusivamente Pro Loco piemontesi iscritte all'albo regionale o al RUNTS alla data prescritta.",
-    "requirements_excerpt": "Possono presentare domanda esclusivamente le Pro Loco del Piemonte iscritte al 1/1/2026 all'albo regionale di cui alla LR 36/2000 o al RUNTS. Apertura 13/11/2026, termine 04/12/2026 ore 12:00.",
+    "requirements_excerpt": "Pro Loco piemontesi iscritte al 1 gennaio 2026 all'albo regionale o al RUNTS; domanda online entro il 4 dicembre 2026 alle 12. Il programma finanziario richiede almeno 2.000 euro di spese; dichiarazione delle fatture e relazione delle attività per il saldo entro il 28 febbraio 2027.",
     "assessment_gaps": [
       "Per questa edizione non c'è un percorso di candidatura diretta; conservare la scheda per informazione senza suggerire un'adesione imminente."
     ],
-    "reviewed_at": "2026-11-19",
-    "direct_application_blocker": "Requisito esclusivo di associazione turistica Pro Loco iscritta entro il 1 gennaio 2026 all'albo regionale o al RUNTS; Opera+ non è una Pro Loco ed è costituita il 23 aprile 2026."
+    "reviewed_at": "2026-12-02",
+    "direct_application_blocker": "Requisito esclusivo di associazione turistica Pro Loco iscritta entro il 1 gennaio 2026 all'albo regionale o al RUNTS; Opera+ non è una Pro Loco ed è costituita il 23 aprile 2026.",
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/bando%20_26.pdf",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/system/files/bando%20_26.pdf",
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/system/files/bando%20_26.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/bando%20_26.pdf"
+    }
   },
   {
     "public_id": 162,
@@ -362,48 +368,61 @@
     "public_id": 25,
     "source_id": "piemonte",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-invecchiamento-attivo-parte-ambiti-territoriali-sociali",
-    "evidence_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-invecchiamento-attivo-parte-ambiti-territoriali-sociali",
+    "evidence_url": "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf",
     "assessment_label": "BASSA AFFINITÀ",
-    "assessment_reason": "Pur potendo includere iniziative sociali, l'avviso assegna i fondi agli Ambiti Territoriali Sociali, soggetti pubblici specifici. Opera+ non risulta candidabile direttamente; potenziale solo come partner di un ATS, se previsto dagli atti.",
-    "programme_objectives_excerpt": "Realizzazione del Piano regionale per l'invecchiamento attivo.",
-    "funded_activities_excerpt": "Interventi territoriali per invecchiamento attivo proposti dagli ATS.",
+    "assessment_reason": "L'avviso è riservato agli ATS. Il welfare culturale è espressamente previsto e il coinvolgimento del terzo settore è necessario; Opera+ può approfondire un eventuale ruolo mediante le procedure dell'ATS, non candidarsi direttamente.",
+    "programme_objectives_excerpt": "Promozione dell'invecchiamento attivo per persone dai 65 anni in su, coordinando servizi e risorse territoriali.",
+    "funded_activities_excerpt": "Interventi di autonomia abitativa e welfare culturale per anziani, per favorire partecipazione sociale e contrastare isolamento e fragilità.",
     "beneficiaries_excerpt": "Esclusivamente Ambiti Territoriali Sociali (ATS).",
-    "requirements_excerpt": "Candidatura via PEC; termine 10 dicembre 2026.",
+    "requirements_excerpt": "Programma di 12 mesi presentato dall'ente gestore capofila ATS, con coinvolgimento del terzo settore e spesa prevista almeno pari al contributo assegnato. Invio via PEC entro il 10 dicembre 2026 alle 12. Le risorse per ETS individuati mediante co-progettazione devono rappresentare tra il 40% e il 90% del contributo regionale.",
     "assessment_gaps": [
       "Confrontare tutti i requisiti della versione vigente del bando con la situazione effettiva dell'associazione.",
       "Candidatura diretta riservata agli ATS: verificare soltanto un eventuale ruolo esecutivo o partenariato formalmente ammesso."
     ],
-    "reviewed_at": "2026-11-19",
-    "direct_application_blocker": "La Regione Piemonte ammette alla candidatura soltanto gli Ambiti Territoriali Sociali (ATS), mentre Opera+ è un'associazione culturale e non un ATS. Un eventuale contributo operativo a un progetto di un ATS richiede accordo e verifica distinta."
+    "reviewed_at": "2026-12-02",
+    "direct_application_blocker": "La Regione Piemonte ammette alla candidatura soltanto gli Ambiti Territoriali Sociali (ATS), mentre Opera+ è un'associazione culturale e non un ATS. Un eventuale contributo operativo a un progetto di un ATS richiede accordo e verifica distinta.",
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf",
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf"
+    }
   },
   {
     "public_id": 189,
     "source_id": "sanpaolo",
     "url": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-medtech/",
-    "evidence_url": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-medtech/",
+    "evidence_url": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf",
     "assessment_label": "BASSA AFFINITÀ",
-    "assessment_reason": "Le Linee Guida Medtech sostengono ricerca, sviluppo e trasferimento di tecnologie mediche in partenariati scientifici e clinici, non prodotti educativi sull'opera lirica.",
-    "programme_objectives_excerpt": "Sviluppo e valorizzazione di tecnologie e soluzioni medicali innovative.",
-    "funded_activities_excerpt": "Ricerca e sviluppo MedTech e percorsi di trasferimento tecnologico e accompagnamento.",
-    "beneficiaries_excerpt": "Partenariati con competenze accademiche, cliniche e tecnologiche.",
-    "requirements_excerpt": "Progetto di innovazione medicale con partenariato tecnico-scientifico e requisiti di ricerca.",
+    "assessment_reason": "Il bando è riservato a partenariati accademici impegnati nella ricerca applicata Medtech. Una candidatura autonoma di Opera+ non rispetta la composizione richiesta; la divulgazione lirica non è un progetto di ricerca medicale.",
+    "programme_objectives_excerpt": "Ricerca applicata, trasferimento tecnologico e collaborazione tra atenei e sistema sanitario nel settore delle tecnologie mediche.",
+    "funded_activities_excerpt": "Progetti di ricerca e sviluppo Medtech dal livello di maturità tecnologica TRL 2; ricerca di base TRL 1 esclusa.",
+    "beneficiaries_excerpt": "Partenariati tra almeno due dipartimenti appartenenti a due diversi atenei fra Università di Torino, Politecnico di Torino, Università del Piemonte Orientale e Università di Genova. Ulteriori partner ammissibili secondo il regolamento della Fondazione.",
+    "requirements_excerpt": "Almeno due dipartimenti di atenei distinti tra i quattro indicati, uno capofila; attività di ricerca e sviluppo in tecnologie mediche da TRL 2. Scadenza 28 gennaio 2027. Eventuali altri partner devono soddisfare i requisiti istituzionali della Fondazione.",
     "assessment_gaps": [
-      "Confrontare tutti i requisiti della versione vigente del bando con la situazione effettiva dell'associazione."
+      "Non suggerire una candidatura autonoma. Eventuale ruolo aggiuntivo subordinato a un progetto di ricerca medica pertinente e alla verifica delle condizioni istituzionali."
     ],
-    "reviewed_at": "2026-11-19",
+    "reviewed_at": "2026-12-02",
     "catalog_title": "Linee guida Medtech",
     "reviewed_requirements": [
       {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto di ricerca e sperimentazione in tecnologie mediche con competenze scientifiche e cliniche documentabili.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-medtech/"
+        "category": "partenariato",
+        "excerpt": "Minimo due dipartimenti appartenenti a diversi atenei fra i quattro indicati; un dipartimento è capofila.",
+        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf"
       },
       {
-        "category": "partenariato",
-        "excerpt": "Definire partner e competenze cliniche, tecnologiche e di ricerca necessari al progetto, senza presumere obblighi societari non verificati.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-medtech/"
+        "category": "capacita_operativa",
+        "excerpt": "Ricerca e sviluppo di tecnologie mediche da TRL 2; ricerca di base esclusa.",
+        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf"
       }
-    ]
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf",
+      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf",
+      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf",
+      "requirements_excerpt": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf"
+    },
+    "direct_application_blocker": "Il capofila e il partenariato minimo devono essere costituiti da dipartimenti di due diversi atenei tra i quattro indicati nelle Linee guida Medtech."
   },
   {
     "public_id": 188,
