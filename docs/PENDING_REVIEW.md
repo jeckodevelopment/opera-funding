@@ -25,3 +25,15 @@ Revisionate 15 edizioni chiuse con fonti specifiche, senza usare i requisiti del
 - #295: https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution
 - #304: https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/
 - #324: https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet
+
+## Quarta tranche — fondazioni e altri promotori
+
+Sette schede verificate #148, #177, #255, #296, #305, #330, #334. #148, #177 e #255: aggiornamento delle verifiche temporali; per #255 verificata pagina 8 del documento ufficiale (https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/DEF1-Call-for-Ideas-2026_Fondazione-Allianz-UMANA-MENTE.pdf), che ammette attività musicali inclusive. #177: procedura continuativa soggetta alla disponibilità del plafond, fine annualità 31 dicembre già censita non scadenza fissa ufficiale. #296, #305, #330, #334: quattro valutazioni individuali con evidenza dell'ente o del partner ufficiale. #330: annuncio ufficiale del 1 dicembre 2026, nuova scadenza 14 gennaio 2027, precedente data 20 aprile 2022 incompatibile con l'identità 2027. Correzione circoscritta a data precedente esatta e assenza di chiusura confermata, senza cambiare ID. Le nuove verifiche scadono al più tardi il 9 dicembre, o prima per #148. Il documento integrale CoPower non è stato esaminato: fonte pagina ufficiale e FAQ; restano da accertare i requisiti del paragrafo 4.2. Non modificati frequenza, ammissione o dati pubblici direttamente; #183 e #331 rimangono in istruttoria per differenze documentali.
+
+- #148: https://www.eraseindifference.org/challenge/
+- #255: https://umanamente.allianz.it/
+- #177: https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo
+- #296: https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/
+- #305: https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/
+- #330: https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/
+- #334: https://www.oxfamitalia.org/copower/

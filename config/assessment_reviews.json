@@ -99,9 +99,10 @@
     "assessment_gaps": [
       "Verificare se Opera+ è già iscritta ad almeno un registro pubblico idoneo; il codice fiscale da solo non basta e la richiesta RUNTS in corso non equivale a iscrizione.",
       "Documentare statuto, atto costitutivo e procedure contabili; verificare le Linee guida 2025–2026 e il plafond disponibile.",
-      "Progettare un intervento di inclusione/accessibilità culturale con destinatari, risultati sociali e budget, non il solo corso online."
+      "Progettare un intervento di inclusione/accessibilità culturale con destinatari, risultati sociali e budget, non il solo corso online.",
+      "Il 31 dicembre è il termine convenzionale dell'annualità già censita, non una scadenza fissa garantita dall'ente; le richieste sono valutate durante l'anno e il plafond si esaurisce progressivamente."
     ],
-    "reviewed_at": "2026-11-19"
+    "reviewed_at": "2026-12-02"
   },
   {
     "public_id": 175,
@@ -639,7 +640,7 @@
       "Verificare la possibilità di partecipare come partner a un progetto preesistente condotto da altra organizzazione, nel rispetto delle regole del premio.",
       "Non presentare un progetto ancora da avviare come se avesse già risultati misurabili; verificare solo eventuale progetto effettivamente esistente e documentato."
     ],
-    "reviewed_at": "2026-11-19",
+    "reviewed_at": "2026-12-02",
     "direct_application_blocker": "Il Challenge 2026 ammette soltanto iniziative già realizzate o in corso con impatto concreto dimostrabile contro l'indifferenza alla discriminazione. Opera+ dichiara nessuna attività svolta e non risulta avere un progetto già attuato conforme."
   },
   {
@@ -665,19 +666,23 @@
     "public_id": 255,
     "source_id": "volto",
     "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-ideas-2026-di-fondazione-allianz-umanamente",
-    "evidence_url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+    "evidence_url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/DEF1-Call-for-Ideas-2026_Fondazione-Allianz-UMANA-MENTE.pdf",
     "assessment_label": "BASSA AFFINITÀ",
     "assessment_reason": "Il testo ufficiale Allianz ammette enti non profit legalmente costituiti con sede italiana, anche in partenariato: non prevede un minimo generale esplicito di anni di costituzione. Tuttavia richiede esperienza diretta o adeguatamente documentata nel settore, capacità organizzativa ed economica e un progetto preciso per persone fragili. Opera+ dichiara nessuna attività pregressa: la candidatura come capofila non è dimostrata; si può valutare una collaborazione con ente esperto senza supporre che sia stata già concordata. Nessuna esclusione geografica comunale è prevista.",
     "programme_objectives_excerpt": "Sostegno a idee progettuali che aumentano inclusione, autonomia e partecipazione sociale di persone in condizioni di fragilità e svantaggio.",
-    "funded_activities_excerpt": "Progetti nazionali di uno o due anni: aiuti mirati, inserimento lavorativo, sport inclusivo e attività artistiche/culturali e di sensibilizzazione rivolte a persone fragili. Contributo massimo indicato 150.000 euro.",
+    "funded_activities_excerpt": "Percorsi artistici inclusivi, attività teatrali, musicali e audiovisive, formazione artistica e professionale, sensibilizzazione e contenuti contro gli stereotipi; progetti annuali o biennali realizzati in Italia con risultati verificabili.",
     "beneficiaries_excerpt": "Enti Non Profit / ETS regolarmente costituiti con sede legale in Italia; sono ammesse anche proposte in partenariato con capofila e ruoli chiaramente indicati.",
     "requirements_excerpt": "Dimostrare missione coerente, esperienza diretta o adeguatamente documentata, capacità amministrativa e organizzativa, solidità economica e tutela dei beneficiari; destinatari persone fragili e specifico progetto inclusivo. Termine 10/12/2026 ore 12:00. Il testo ufficiale non indica un minimo generale di anzianità dell'ente.",
     "assessment_gaps": [
       "Documentare esperienza pertinente di responsabili e partner: l'associazione non dichiara attività pregresse.",
       "Formulare intervento di inclusione culturale rivolto a destinatari fragili con obiettivi e budget credibili, anziché finanziare genericamente il corso d'opera.",
-      "Verificare capofila, responsabilità e partenariato prima di candidarsi."
+      "Verificare capofila, responsabilità e partenariato prima di candidarsi.",
+      "Pagina 8 del documento ufficiale consultata: le attività musicali sono espressamente contemplate, ma devono avere finalità di inclusione e impatto concreto. Non presumere esperienza o capacità del capofila."
     ],
-    "reviewed_at": "2026-11-19"
+    "reviewed_at": "2026-12-02",
+    "reviewed_field_sources": {
+      "funded_activities_excerpt": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/DEF1-Call-for-Ideas-2026_Fondazione-Allianz-UMANA-MENTE.pdf"
+    }
   },
   {
     "public_id": 116,
@@ -2208,6 +2213,127 @@
       "funded_activities_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet",
       "beneficiaries_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet",
       "requirements_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet"
+    }
+  },
+  {
+    "public_id": 296,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita",
+    "evidence_url": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La call richiede un intervento concreto su uno spazio verde con coinvolgimento di gruppi lontani dai temi climatici. Una semplice iniziativa lirica non soddisfa questa finalità. È richiesto almeno un anno di registrazione dell'ente.",
+    "programme_objectives_excerpt": "Coinvolgere persone distanti dalle questioni ecologiche attraverso il recupero partecipato di spazi verdi di prossimità.",
+    "funded_activities_excerpt": "Piccoli interventi su cortili, aiuole, giardini e spazi verdi locali con azioni collettive e coinvolgimento di gruppi specifici.",
+    "beneficiaries_excerpt": "Organizzazioni della società civile non profit con sede e attività in Italia, registrate da almeno un anno e fatturato medio inferiore a 150.000 euro.",
+    "requirements_excerpt": "Progetto nella regione di sede, durata sei mesi, avvio 1 febbraio 2027, budget 6.000–7.000 euro, copertura integrale senza cofinanziamento; domanda entro 23 dicembre 2026 ore 17.",
+    "assessment_gaps": [
+      "Verificare anzianità di registrazione, fatturato e disponibilità di uno spazio; l'affinità ambientale non è automatica."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "esperienza_pregressa",
+        "excerpt": "Ente registrato da almeno un anno.",
+        "source": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/"
+      },
+      {
+        "category": "territorio",
+        "excerpt": "Intervento nella regione in cui l'ente ha sede.",
+        "source": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+      "funded_activities_excerpt": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+      "beneficiaries_excerpt": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+      "requirements_excerpt": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/"
+    }
+  },
+  {
+    "public_id": 305,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
+    "evidence_url": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Il premio riguarda autonomia economica ed educazione finanziaria delle donne, non formazione musicale generica. Le associazioni formalmente costituite possono essere ammesse anche senza RUNTS, ma devono presentare un progetto con impatto pertinente.",
+    "programme_objectives_excerpt": "Migliorare l'autonomia economica delle donne e sostenere l'alfabetizzazione finanziaria.",
+    "funded_activities_excerpt": "Progetti su educazione finanziaria, occupazione, previdenza, autonomia economica e contrasto alla dipendenza economica.",
+    "beneficiaries_excerpt": "Fondazioni non profit, ETS iscritti al RUNTS, cooperative sociali ammesse e associazioni formalmente costituite con codice fiscale anche non iscritte al RUNTS.",
+    "requirements_excerpt": "Un progetto per ente, in Italia o San Marino, con impatto diretto misurabile. Progetto in avvio, in corso o concluso nel 2026. Domanda entro 20 dicembre 2026 ore 23:59, statuto o atto costitutivo e ultimo bilancio approvato. Premio principale 5.000 euro e fino a quattro menzioni di 2.500 euro.",
+    "assessment_gaps": [
+      "Verificare documentazione contabile e progettuale; non presumere un progetto di educazione finanziaria."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto con impatto misurabile sull'autonomia economica delle donne.",
+        "source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+      "funded_activities_excerpt": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+      "beneficiaries_excerpt": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+      "requirements_excerpt": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/"
+    }
+  },
+  {
+    "public_id": 330,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
+    "evidence_url": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Il premio riguarda progetti sociali già avviati con benefici per la comunità. La sola progettazione di un futuro corso non basta: occorrono attività effettivamente in corso, impatto e sostenibilità documentabili.",
+    "programme_objectives_excerpt": "Riconoscere iniziative che migliorano coesione sociale, inclusione e condizioni di vita nei Paesi membri CEB.",
+    "funded_activities_excerpt": "Premiare e sostenere iniziative sociali già in corso; 45.000 euro al vincitore e due riconoscimenti da 5.000 euro.",
+    "beneficiaries_excerpt": "Organizzazioni e persone maggiorenni stabilite nei Paesi membri CEB; progetti a beneficio di persone in tali Paesi.",
+    "requirements_excerpt": "Iniziativa in corso almeno nella fase iniziale di attuazione, non conclusa né ancora da avviare; valutazione di impatto, sostenibilità, innovazione e replicabilità. Candidatura online entro 14 gennaio 2027 ore 23:59 di Parigi.",
+    "assessment_gaps": [
+      "Verificare un progetto sociale già operativo; non usare il termine storico 2022 per l'edizione 2027."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "esperienza_pregressa",
+        "excerpt": "Il progetto deve essere in corso, almeno nella fase iniziale di attuazione.",
+        "source": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/",
+      "funded_activities_excerpt": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/",
+      "beneficiaries_excerpt": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/",
+      "requirements_excerpt": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/"
+    }
+  },
+  {
+    "public_id": 334,
+    "source_id": "volto",
+    "url": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
+    "evidence_url": "https://www.oxfamitalia.org/copower/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La seconda fase CoPower richiede interventi concreti di prevenzione e contrasto della violenza di genere e servizi coerenti con le due linee di intervento. La divulgazione lirica generica non è sufficiente; eventuale attività educativa deve inserirsi in una proposta specialistica.",
+    "programme_objectives_excerpt": "Rafforzare i sistemi di protezione e ridurre pratiche dannose con approccio intersezionale, centrato sulle persone sopravvissute alla violenza.",
+    "funded_activities_excerpt": "Servizi di tutela, supporto specialistico, prevenzione e sensibilizzazione coerente con le linee del bando; seconda fase con dotazione 100.000 euro e progetti fino a 16 mesi.",
+    "beneficiaries_excerpt": "Organizzazioni della società civile non profit, ETS non societari, fondazioni, associazioni riconosciute o non riconosciute, comitati ed enti non ETS ammessi; RUNTS non obbligatorio secondo FAQ.",
+    "requirements_excerpt": "Proposta progettuale, budget e allegati richiesti; rispetto dei criteri del bando e delle procedure di tutela dei minori ove pertinenti. Seconda finestra 1 dicembre 2026–1 marzo 2027 ore 15, progetti fino a 16 mesi. Nessun cofinanziamento obbligatorio. Verificare integralmente il paragrafo 4.2.",
+    "assessment_gaps": [
+      "Verificare esperienza specifica, condizioni economiche e requisiti integrali del bando; non considerare l'assenza di obbligo RUNTS come ammissibilità automatica."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto specifico di prevenzione o contrasto della violenza di genere, con misure di tutela applicabili.",
+        "source": "https://www.oxfamitalia.org/copower/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.oxfamitalia.org/copower/",
+      "funded_activities_excerpt": "https://www.oxfamitalia.org/copower/",
+      "beneficiaries_excerpt": "https://www.oxfamitalia.org/copower/",
+      "requirements_excerpt": "https://www.oxfamitalia.org/copower/"
     }
   }
 ]
