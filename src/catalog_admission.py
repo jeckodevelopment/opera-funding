@@ -5,6 +5,9 @@ internal queue; accept only source-backed, meaningfully assessed records.
 Legacy public records remain visible and preserve stable numeric IDs.
 """
 from collections import Counter
+from functools import lru_cache
+from pathlib import Path
+import json
 from urllib.parse import urlparse
 
 EVIDENCE=("programme_objectives_excerpt","funded_activities_excerpt",
@@ -89,12 +92,31 @@ def admission_reasons(row):
     return reasons
 
 
+@lru_cache(maxsize=1)
+def reviewed_exclusions():
+    path=Path(__file__).resolve().parents[1]/"config/pending_exclusions.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def exclusion_for(row):
+    """Match only the reviewed identity; never exclude whole sources."""
+    if not _https(row.get("url")):
+        return None
+    for entry in reviewed_exclusions():
+        if (row.get("public_id")==entry["public_id"]
+                and row.get("source_id")==entry["source_id"]
+                and row["url"].rstrip("/")==entry["url"].rstrip("/")):
+            return entry
+    return None
+
+
 def split_new_catalogue(rows, public_ids):
     """Keep legacy public IDs; new records enter only after full gate."""
     published=[]
     pending=[]
     failures=Counter()
     admitted=[]
+    excluded=[]
     for row in rows:
         # Historical cards with an unconfirmed application window are not
         # exempt from the pre-publication gate. Preserve the same public_id
@@ -104,6 +126,10 @@ def split_new_catalogue(rows, public_ids):
                           and row.get("opportunity_type") in CANDIDATES)
         if legacy and not uncertain_legacy:
             published.append(row)
+            continue
+        decision=exclusion_for(row) if not legacy else None
+        if decision:
+            excluded.append({**decision,"id":row["id"]})
             continue
         reasons=admission_reasons(row)
         if reasons:
@@ -121,6 +147,9 @@ def split_new_catalogue(rows, public_ids):
         "new_published":len(admitted),
         "published_ids":admitted,
         "in_review":len(pending),
+        "excluded_this_scan":len(excluded),
+        "excluded_cases":excluded,
+        "reviewed_exclusion_registry":reviewed_exclusions(),
         "reasons":dict(sorted(failures.items())),
         "pending_ids":[x.get("id") for x in pending],
         "note":"Nuove schede ammesse solo dopo verifica documentale; nessuna ammissibilità legale certificata."

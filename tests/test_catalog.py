@@ -62,5 +62,18 @@ class CatalogTests(unittest.TestCase):
         a={"source_id":"volto","url":A,"title":TITLE}
         b={"source_id":"volto","url":B,"title":TITLE}
         self.assertEqual(len(deduplicate_catalog([a,b])),2)
+
+class ReviewedEquivalenceTests(unittest.TestCase):
+    def test_verified_issuer_pairs_preserve_alias_and_require_same_deadline(self):
+        from catalog import REVIEWED_OFFICIAL_EQUIVALENTS
+        for url,(sid,official_url) in REVIEWED_OFFICIAL_EQUIVALENTS.items():
+            syndicated={"id":url.rstrip("/"),"url":url,"source_id":"volto","deadline":"2026-12-20"}
+            official={"id":official_url.rstrip("/"),"url":official_url,"source_id":sid,"deadline":"2026-12-20"}
+            result=reconcile_official_equivalents([syndicated,official])
+            self.assertEqual(len(result),1)
+            self.assertIn(syndicated["id"],result[0]["alternative_urls"])
+            self.assertEqual(len(reconcile_official_equivalents([dict(syndicated,deadline="2027-01-01"),official])),2)
+            self.assertEqual(len(reconcile_official_equivalents([dict(syndicated,url="https://example.org"+url.split(".it")[1]),official])),2)
+
 if __name__=="__main__":
     unittest.main()

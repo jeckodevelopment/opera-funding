@@ -46,6 +46,20 @@ OFFICIAL_EQUIVALENTS={
     "https://bandi.comune.torino.it/avviso/invito-presentare-progetti-iniziative-varie-anno-2027-circoscrizione-7"
 }
 
+# Curated exact host/path pairs, distinct from legacy path-only mappings.
+REVIEWED_OFFICIAL_EQUIVALENTS={
+    "https://volontariatotorino.it/bandi/bando-contributi-alle-oo-vv-di-protezione-civile-anno-2026/": ("piemonte","https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026"),
+    "https://volontariatotorino.it/bandi/bando-per-luso-responsabile-e-sicuro-dellia-nelleconomia-sociale/": ("sanpaolo","https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/"),
+}
+
+
+def _official_identity(url):
+    parts=urlparse(url or "")
+    if parts.scheme!="https" or not parts.hostname or parts.username or parts.password or parts.port not in (None,443):
+        return None
+    return (parts.hostname,parts.path.rstrip("/").lower())
+
+
 def reconcile_official_equivalents(rows):
     """Coalesce only curated official/aggregator pairs with matching deadline.
 
@@ -69,5 +83,24 @@ def reconcile_official_equivalents(rows):
         alternatives.update(syndicated.get("alternative_urls") or [])
         official["alternative_urls"]=sorted(alternatives-{official.get("url")})
         official["first_seen"]=min(official.get("first_seen") or "9999",syndicated.get("first_seen") or "9999")
+        discard.add(id(syndicated))
+    exact={_official_identity(r.get("url")):r for r in rows}
+    for syndicated_url,(source_id,official_url) in REVIEWED_OFFICIAL_EQUIVALENTS.items():
+        syndicated=exact.get(_official_identity(syndicated_url))
+        official=exact.get(_official_identity(official_url))
+        if (not syndicated or not official or syndicated is official
+                or syndicated.get("source_id")!="volto" or official.get("source_id")!=source_id
+                or not syndicated.get("deadline") or syndicated["deadline"]!=official.get("deadline")
+                or syndicated.get("window_key") or official.get("window_key")
+                or syndicated.get("parent_id") or official.get("parent_id")):
+            continue
+        alternatives=set(official.get("alternative_urls") or [])
+        alternatives.add(syndicated["url"])
+        alternatives.update(syndicated.get("alternative_urls") or [])
+        if syndicated.get("id"):
+            alternatives.add(syndicated["id"])
+        official["alternative_urls"]=sorted(alternatives-{official.get("url"),official.get("id")})
+        if syndicated.get("first_seen"):
+            official["first_seen"]=min(official.get("first_seen") or syndicated["first_seen"],syndicated["first_seen"])
         discard.add(id(syndicated))
     return [row for row in rows if id(row) not in discard]

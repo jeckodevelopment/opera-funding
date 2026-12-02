@@ -292,4 +292,23 @@ class StructuredTests(unittest.TestCase):
         self.assertEqual(result["link_status"],"raggiungibile")
         self.assertEqual(result["eligibility"],"da verificare")
 
+
+class TurinContributionWindowTests(unittest.TestCase):
+    def test_explicit_c3_deadline_without_publication_end(self):
+        from structured import structured_facts
+        html="<main>Attivo dal: 27/11/2026 <h1>Avviso contributi</h1> Tipo di procedura Contributi La scadenza per la presentazione dei progetti e le relative istanze di contributo è fissata al 11 gennaio 2027.</main>"
+        result=structured_facts(html,"https://bandi.comune.torino.it/avviso/c3")
+        self.assertEqual(result["deadline"],"2027-01-11")
+        self.assertTrue(result["source_open_confirmed"])
+        self.assertIsNone(result["opening_date"])
+        self.assertFalse(structured_facts(html.replace("Tipo di procedura Contributi","Tipo di procedura Concessioni"),"https://bandi.comune.torino.it/avviso/c3")["source_open_confirmed"])
+    def test_c8_filing_start_not_publication_date(self):
+        from structured import structured_facts
+        html="<main>Attivo dal: 24/11/2026 Tipo di procedura Contributi Dal 27 novembre 2026 e fino alle ore 12,00 dell'11 gennaio 2027 è possibile presentare le istanze di contributo.</main>"
+        result=structured_facts(html,"https://bandi.comune.torino.it/avviso/c8")
+        self.assertEqual(result["opening_date"],"2026-11-27")
+        self.assertEqual(result["deadline"],"2027-01-11")
+        self.assertTrue(result["source_open_confirmed"])
+        self.assertFalse(structured_facts(html,"https://example.org/avviso/c8")["source_open_confirmed"])
+
 if __name__=="__main__":unittest.main()

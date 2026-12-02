@@ -150,3 +150,19 @@ class AdmissionTests(unittest.TestCase):
     def test_no_fallback_assessment_can_pass(self):
         row=complete(assessment_fallback=True)
         self.assertIn("valutazione_non_motivata",admission_reasons(row))
+
+class ReviewedExclusionTests(unittest.TestCase):
+    def test_only_exact_reviewed_pending_identity_is_excluded(self):
+        from catalog_admission import reviewed_exclusions
+        entry=reviewed_exclusions()[0]
+        row=complete(id=entry["url"].rstrip("/"),url=entry["url"],
+                     public_id=entry["public_id"],source_id=entry["source_id"])
+        public,pending,report=split_new_catalogue([row],set())
+        self.assertEqual(public,[])
+        self.assertEqual(pending,[])
+        self.assertEqual(report["excluded_this_scan"],1)
+        self.assertEqual(report["excluded_cases"][0]["public_id"],entry["public_id"])
+        self.assertEqual(len(split_new_catalogue([row],{row["id"]})[0]),1)
+        changed=dict(row,url="https://example.org/new",id="https://example.org/new")
+        self.assertEqual(len(split_new_catalogue([changed],set())[0]),1)
+

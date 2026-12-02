@@ -1,6 +1,7 @@
 """Extract dated application windows from official structured funding detail pages."""
 import re
 from datetime import date, datetime
+from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 from classify import parse_deadline
 
@@ -79,6 +80,15 @@ TORINO_PUBLISHED_APPLICATION_PERIOD=re.compile(
     r"(?=.{0,180}?\b(?:presentare\s+(?:istanza|domanda|richiesta)|presentazione\s+(?:di\s+)?(?:istanze|domande|richieste))\b)"
 )
 TORINO_NUMERIC_END=re.compile(r"(?i)\b(?:richiest[ae]|domand[ae]|candidatur[ae]|propost[ae]).{0,100}?\b(?:entro|al)\s*(?:il\s+)?"+DATE_TOKEN)
+# Active publication alone does not establish a filing window.
+TORINO_ACTIVE_HEADER=re.compile(r"(?i)\battivo\s*dal\s*[:–-]?\s*"+DATE_TOKEN)
+TORINO_FILING_CLOSING=re.compile(
+    r"(?i)\bscadenza\s+per\s+la\s+presentazione\s+dei\s+progetti\s+e\s+le\s+relative\s+istanze\s+di\s+contributo\s+è\s+fissata\s+al\s+"+ITALIAN_DATE)
+TORINO_FILING_RANGE=re.compile(
+    r"(?i)\bdal\s+"+ITALIAN_DATE+r"\s+e\s+fino\s+alle\s+ore\s+\d{1,2}(?:[.,:]\d{2})?\s+dell['’]\s*"+ITALIAN_DATE+
+    r"\s+è\s+possibile\s+presentare\s+le\s+istanze\s+di\s+contributo")
+
+
 def _italian_date(match,start=1):
     if not match:return None
     try:return date(int(match.group(start+2)),IT_MONTHS[match.group(start+1).lower()],int(match.group(start))).isoformat()
@@ -178,8 +188,26 @@ def structured_facts(html,url):
             deadline=date(int(window.group(6)),int(window.group(5)),int(window.group(4))).isoformat()
         except ValueError:
             pass
+    torino_open=False
+    parsed_url=urlparse(url)
+    if (parsed_url.scheme=="https" and parsed_url.hostname=="bandi.comune.torino.it"
+            and parsed_url.path.startswith("/avviso/")
+            and re.search(r"(?i)\btipo\s+di\s+procedura\s+contributi\b",txt)
+            and TORINO_ACTIVE_HEADER.search(txt)):
+        filing_range=TORINO_FILING_RANGE.search(txt)
+        filing_end=TORINO_FILING_CLOSING.search(txt)
+        if filing_range:
+            start,end=_italian_date(filing_range,1),_italian_date(filing_range,4)
+            if start and end and start<=end:
+                opening,deadline=start,end
+                torino_open=True
+        elif filing_end:
+            end=_italian_date(filing_end)
+            if end:
+                deadline=end
+                torino_open=True
     state=STATUS.search(txt)
-    source_open=bool((state and state.group(1).lower() in ("in corso","aperto","aperta","attivo","attiva","open")) or window or mic_open_evidence or (official_news_closing and deadline))
+    source_open=bool((state and state.group(1).lower() in ("in corso","aperto","aperta","attivo","attiva","open")) or window or torino_open or mic_open_evidence or (official_news_closing and deadline))
     source_closed=bool((state and state.group(1).lower() in ("chiuso","chiusa","scaduto","scaduta","closed")) or closed_alcotra)
     beneficiaries=BENEFICIARIES.search(txt)
     return {
@@ -187,6 +215,6 @@ def structured_facts(html,url):
       "closure_confirmed":source_closed,
       "opening_evidence":url if opening else None,
       "deadline_source":url if deadline else None,
-      "status_evidence":url if (state or closed_alcotra or mic_open_evidence or official_news_closing) else None,
+      "status_evidence":url if (state or window or torino_open or closed_alcotra or mic_open_evidence or official_news_closing) else None,
       "beneficiaries_excerpt":beneficiaries.group(0).strip()[:270] if beneficiaries else None
     }

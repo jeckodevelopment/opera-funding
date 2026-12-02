@@ -1516,5 +1516,117 @@
     "assessment_gaps": [
       "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
     ]
+  },
+  {
+    "public_id": 278,
+    "source_id": "torino",
+    "url": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
+    "evidence_url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "La Circoscrizione 6 ammette progetti culturali territoriali. Per Opera+ è pertinente un progetto di divulgazione lirica con iniziative rivolte alla cittadinanza; non è dimostrata l'ammissibilità dell'associazione né la disponibilità di partner, luoghi e budget.",
+    "programme_objectives_excerpt": "Interventi di interesse collettivo, inclusi cultura ed educazione, da svolgere nella comunità locale.",
+    "funded_activities_excerpt": "Progetti culturali, educativi, sociali o di altra natura coerenti con gli indirizzi 2027, da realizzare nell'anno solare.",
+    "beneficiaries_excerpt": "Associazioni iscritte all'apposito registro con sede o attività nel Comune; comitati formalmente costituiti, altri soggetti non profit con personalità giuridica e organismi non profit anche senza sede cittadina per progetti riguardanti la comunità locale.",
+    "requirements_excerpt": "Domanda digitale dal 23 novembre 2026 al 7 gennaio 2027; progetto e preventivo; contributo massimo 80% delle spese previste al netto delle entrate. Esclusi soggetti con pendenze amministrative o legati a partiti. Valutazione di ricaduta locale, esperienza, volontariato e collaborazione.",
+    "assessment_gaps": [
+      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate."
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+      "funded_activities_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+      "beneficiaries_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+      "requirements_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
+    },
+    "reviewed_requirements": [
+      {
+        "category": "territorio",
+        "excerpt": "Progetto con ricaduta nella Circoscrizione 6 nell'anno 2027.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto coerente con le linee guida, preventivo, capacità organizzativa e coinvolgimento del territorio.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
+      },
+      {
+        "category": "cofinanziamento",
+        "excerpt": "Contributo fino all'80% delle spese preventivate al netto delle entrate.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
+      }
+    ]
+  },
+  {
+    "public_id": 298,
+    "source_id": "torino",
+    "url": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
+    "evidence_url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "La Circoscrizione 8 ammette progetti culturali territoriali. Per Opera+ è pertinente un progetto di divulgazione lirica con iniziative rivolte alla cittadinanza; non è dimostrata l'ammissibilità dell'associazione né la disponibilità di partner, luoghi e budget.",
+    "programme_objectives_excerpt": "Valorizzazione della vita culturale dei quartieri, partecipazione e cooperazione tra enti locali.",
+    "funded_activities_excerpt": "Iniziative culturali di qualità, festival musicali e teatrali, reti con musei e associazioni; svolgimento nel 2027.",
+    "beneficiaries_excerpt": "Associazioni iscritte all'apposito registro con sede o attività nel Comune; comitati formalmente costituiti, altri soggetti non profit con personalità giuridica e organismi non profit anche senza sede cittadina per progetti riguardanti la comunità locale.",
+    "requirements_excerpt": "Domanda online dal 27 novembre 2026 all'11 gennaio 2027 ore 12; contributo massimo 80% delle spese preventivate al netto delle entrate; valutazione della coerenza, della ricaduta locale, delle risorse e del volontariato.",
+    "assessment_gaps": [
+      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate."
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
+      "funded_activities_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
+      "beneficiaries_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
+      "requirements_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
+    },
+    "reviewed_requirements": [
+      {
+        "category": "territorio",
+        "excerpt": "Progetto con ricaduta nella Circoscrizione 8 nell'anno 2027.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto coerente con le linee guida, preventivo, capacità organizzativa e coinvolgimento del territorio.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
+      },
+      {
+        "category": "cofinanziamento",
+        "excerpt": "Contributo fino all'80% delle spese preventivate al netto delle entrate.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
+      }
+    ]
+  },
+  {
+    "public_id": 311,
+    "source_id": "torino",
+    "url": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
+    "evidence_url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "La Circoscrizione 3 ammette progetti culturali territoriali. Per Opera+ è pertinente un progetto di divulgazione lirica con iniziative rivolte alla cittadinanza; non è dimostrata l'ammissibilità dell'associazione né la disponibilità di partner, luoghi e budget.",
+    "programme_objectives_excerpt": "Partecipazione alla vita culturale, inclusione e valorizzazione degli spazi e delle reti territoriali.",
+    "funded_activities_excerpt": "Iniziative culturali nel 2027; almeno un momento pubblico o restituzione pubblica del progetto, con date indicate. Preferenza per reti, accessibilità e inclusione.",
+    "beneficiaries_excerpt": "Associazioni, organismi e comitati non profit, enti pubblici e privati senza finalità di lucro, secondo il Regolamento 373 e le condizioni applicabili.",
+    "requirements_excerpt": "Domanda digitale entro 11 gennaio 2027, progetto dettagliato, curriculum e preventivo. Dieci criteri fino a 4 punti ciascuno, soglia 20 su 40; rendicontazione entro quattro mesi dal termine dell'iniziativa.",
+    "assessment_gaps": [
+      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate."
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf",
+      "funded_activities_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf",
+      "beneficiaries_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
+      "requirements_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf"
+    },
+    "reviewed_requirements": [
+      {
+        "category": "territorio",
+        "excerpt": "Progetto con ricaduta nella Circoscrizione 3 nell'anno 2027.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto dettagliato, curriculum e preventivo; soglia di idoneità 20/40.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf"
+      }
+    ]
   }
 ]

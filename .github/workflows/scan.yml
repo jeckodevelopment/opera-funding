@@ -8,6 +8,7 @@ on:
       - 'src/archive_consolidation.py'
       - 'config/archive_catalog_reviews.json'
       - 'src/catalog_admission.py'
+      - 'config/pending_exclusions.json'
       - 'src/programme_monitor.py'
       - 'src/programme_ingest.py'
       - 'src/funder_registry.py'
