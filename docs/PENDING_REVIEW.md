@@ -76,3 +76,16 @@ Fonti:
 - #331: https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/
 - #276 PDF: https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf
 - #285 categoria: https://www.regione.liguria.it/homepage-fondi-europei/come-fare-per/notizie-europa/item/36208-europa-creativa-cultura-bando-per-progetti-di-cooperazione-europea-crea-cult-2023-coop.html
+
+## Nona tranche — decisioni puntuali per i bandi di Torino e acquisizione delle coppie residue
+
+Ultimo report verificato: 2 dicembre 2026 ore 23:14:24 UTC; #187 recepita, 5 nuove ammissioni (#276, #285, #149, #254, #145), totale 314 e 11 istruttorie. Per #278, #298 e #311 sono disponibili sei confronti con entrambi gli estratti e fingerprint, acquisiti dal motore introdotto in #186. Sono riconciliati esclusivamente i sei confronti esatti indicati di seguito, con motivazione nel registro `config/document_priorities.json`. Non è stato svolto un nuovo esame integrale degli allegati: decisioni basate sugli estratti osservati e sulle precedenti revisioni degli avvisi. La rimozione dell'anomalia avverrà solo dopo il nuovo confronto dei fingerprint. Nessun aggiornamento diretto ai dati generati.
+
+- #278 / `programme_objectives_excerpt`: L'atto di approvazione riproduce il medesimo criterio n. 3 dell'avviso operativo; il secondo estratto è il prefisso del primo, interrotto per impaginazione.
+- #278 / `requirements_excerpt`: Entrambi prescrivono la stessa lettera di adesione del dirigente scolastico; il primo estratto prosegue con il contatto della III Commissione, che non è un requisito.
+- #298 / `programme_objectives_excerpt`: L'avviso elenca gli ambiti delle commissioni; la deliberazione richiama la disciplina delle linee guida annuali, l'art. 7 del Regolamento e la quota di stanziamento. Sono livelli complementari, non un contrasto sulle finalità ammissibili.
+- #298 / `programme_objectives_excerpt`: L'avviso elenca gli ambiti delle commissioni, le linee guida sviluppano il singolo ambito sociale: elenco generale e obiettivo settoriale complementari, non esclusione della cultura.
+- #311 / `programme_objectives_excerpt`: Il primo passaggio descrive il punteggio dei criteri progettuali; il secondo espone l'obiettivo generale di inclusione e coesione territoriale. Non sono due formulazioni concorrenti del medesimo requisito.
+- #311 / `beneficiaries_excerpt`: Il primo passaggio valuta il numero e tipo dei fruitori del progetto; il secondo riguarda specificamente le attività sociali di domiciliarità leggera. Nessuno dei due definisce in modo alternativo i soggetti giuridici richiedenti.
+
+Cattura puntuale estesa agli 11 record con coppie già registrate (6 istruttorie piemontesi, 5 bandi aperti pubblicati): #322 (6 confronti), #323 (6 confronti), #307 (3 confronti), #308 (4 confronti), #318 (3 confronti), #336 (2 confronti), #18 (2 confronti), #25 (5 confronti), #182 (2 confronti), #188 (3 confronti), #189 (7 confronti). Restano attive tutte le anomalie di estrazione, download e coppie non ancora verificate. Nessun aumento del limite di due PDF, della quota per fonte o della frequenza di acquisizione. La prossima acquisizione confermerà i risultati effettivi.
