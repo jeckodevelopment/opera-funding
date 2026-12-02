@@ -41,6 +41,7 @@ on:
       - 'src/operational_assessment.py'
       - 'src/catalog_reconciliation.py'
       - 'src/catalog_audit.py'
+      - 'src/catalog_quality.py'
       - 'config/retired_sources.json'
       - 'config/applicant_profile.json'
       - 'config/assessment_reviews.json'

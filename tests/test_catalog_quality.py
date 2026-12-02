@@ -60,6 +60,26 @@ class CatalogQualityTests(unittest.TestCase):
         self.assertEqual(report["reasons"]["download_non_riuscito"],1)
         self.assertEqual(report["cases"][0]["issues"][1]["field"],"beneficiaries_excerpt")
 
+    def test_non_funding_scope_does_not_remove_document_diagnostics(self):
+        issue={"reason":"nessuna_evidenza_estratta","source":"https://example.org/call.pdf"}
+        rows=[
+            {"public_id":1,"title":"Contributo","opportunity_type":"finanziamento potenziale",
+             "funding_status":"CHIUSO","assessment_document_issues":[issue]},
+            {"public_id":2,"title":"Selezione personale","opportunity_type":"altro avviso",
+             "assessment_label":"INFORMATIVA","assessment_reviewed_at":"2026-12-02",
+             "assessment_source":"https://example.org/2","assessment_document_issues":[issue]},
+            {"public_id":3,"opportunity_type":"altro avviso","assessment_document_issues":[issue]},
+        ]
+        result=catalog_quality(rows)["document_issues"]
+        self.assertEqual(result["total_records"],3)
+        self.assertEqual(result["total_diagnostics"],3)
+        self.assertEqual(result["by_state"],{"CHIUSO":1,"NON SPECIFICATO":2})
+        self.assertIsNone(next(x for x in result["cases"] if x["public_id"]==3)["funding_status"])
+        self.assertEqual(result["by_review_scope"],{
+            "opportunita_potenziale":1,"avviso_non_finanziario_revisionato":1,
+            "avviso_non_finanziario_da_rivedere":1})
+        self.assertEqual(next(x for x in result["cases"] if x["public_id"]==1)["title"],"Contributo")
+
     def test_missing_end_date_does_not_make_informative_notice_a_candidate(self):
         rows=[{"public_id":1,"opportunity_type":"altro avviso",
                "funding_status":"INFORMATIVO"}]

@@ -43,7 +43,7 @@
       "https://fpct.it/wp-content/uploads/2026/03/Avviso_BrunoCaccia2026.pdf",
       "https://fpct.it/wp-content/uploads/2026/02/Graduatoria_Bruno-Caccia-2026.pdf"
     ],
-    "note": "PDF graduatoria: testo indicizzato conferma tabella soggetto, punteggio, sostegno economico; anteprima visuale non accessibile. Avviso principale non verificato in questa sessione.",
+    "note": "PDF graduatoria: testo indicizzato conferma tabella soggetto, punteggio, sostegno economico; anteprima visuale non accessibile. Avviso principale non verificato in questa sessione. Pagina ufficiale verificata il 2 dicembre: destinatari 3-30 anni, priorità under 20, progetti maggio-dicembre; PDF operativo protetto da verifica del sito, diagnosi conservata.",
     "outcome_signatures": {
       "https://fpct.it/wp-content/uploads/2026/02/Graduatoria_Bruno-Caccia-2026.pdf": [
         "soggetto",
@@ -304,5 +304,83 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/FAQ-LG-Nuovi-spazi-di-partecipazione-attiva.pdf"
     ],
     "note": "Pagina ufficiale e FAQ pp. 1-2: titolo di gestione o co-progettazione già avviata, RUNTS non obbligatorio; nessuna chiusura automatica delle differenze FAQ."
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/avviso-di-concessione-gratuita-di-spazi-destinati-alla-vendita-in-occasione-della-ix-edizione-di-biennale-democrazia/",
+    "public_id": 124,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2025/11/MANIFESTAZIONE-DI-INTERESSE-BOOKSHOP-BD-2025-3.pdf",
+      "https://fpct.it/wp-content/uploads/2025/11/All.1-MANIFESTAZIONE-DI-INTERESSE-BOOKSHOP-BD-2025-.pdf"
+    ],
+    "note": "Pagina ufficiale: concessione di spazi per librerie, avviso e allegato; PDF non verificati integralmente."
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-personale/",
+    "public_id": 128,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2026/03/Avviso_Lab-Dj-26-27.pdf",
+      "https://fpct.it/wp-content/uploads/2026/03/Modulo-di-candidatura-Lab-Dj-26-27.pdf"
+    ],
+    "note": "Pagina ufficiale: selezione individuale di un DJ docente, non finanziamento. PDF non verificati integralmente."
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/avviso-esplorativo-per-lacquisizione-di-manifestazioni-di-interesse-per-la-stipulazione-di-un-contratto-di-licenza-duso-del-marchio-exposed-torino-foto-festival/",
+    "public_id": 130,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2026/06/AVVISO-PUBBLICO-MANIFESTAZIONE-DINTERESSE.docx.pdf",
+      "https://fpct.it/wp-content/uploads/2026/06/ALLEGATO-C_CONTRATTO.docx.pdf"
+    ],
+    "note": "Indice ufficiale e allegati censiti: licenza del marchio EXPOSED. Testo integrale non accessibile; nessuna chiusura delle anomalie."
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/avviso-pubblico-che-bella-estate-2026-2027/",
+    "public_id": 133,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2026/02/0_Avviso-pubblico-CHE-BELLA-ESTATE2026-2027.pdf",
+      "https://fpct.it/wp-content/uploads/2026/02/FAQ_chebellaestate26-27-AGG19_03.pdf"
+    ],
+    "note": "Avviso completo art. 1-3 e FAQ 19/03 consultati: il documento denominato Bando Che Bella Estate contiene slide riassuntive; avviso operativo e FAQ prioritari. Diagnostiche pregresse conservate."
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/avviso-pubblico-di-indagine-di-mercato-per-laffidamento-del-servizio-di-ideazione-progettazione-produzione-e-gestione-di-exposed-torino-foto-festival-anno-2026/",
+    "public_id": 134,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2025/11/AVVISO-MANIFESTAZIONE-INTERESSE-PER-EXPOSED-2026.pdf",
+      "https://fpct.it/wp-content/uploads/2025/11/Allegato-A-1.pdf"
+    ],
+    "note": "Pagina ufficiale: indagine di mercato per affidamento; allegato A non accessibile, discrepanza conservata."
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/bando-di-selezione-per-formazione-di-graduatorie-finalizzate-al-conferimento-di-incarichi-di-docenza-e-attivita-professionali-presso-il-centro-civico-di-formazione-musicale-della-citta-di-torino/",
+    "public_id": 138,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2025/11/Bando-docenti-CFM_2025.pdf",
+      "https://fpct.it/wp-content/uploads/2025/11/Allegato-1_Domanda-di-candidatura_2025.docx.pdf"
+    ],
+    "note": "Pagina ufficiale e testo indicizzato del modulo, p. 1: domanda individuale obbligatoria. Verifica delle firme testuali sul documento corrente; screenshot non disponibile.",
+    "form_signatures": {
+      "https://fpct.it/wp-content/uploads/2025/11/Allegato-1_Domanda-di-candidatura_2025.docx.pdf": [
+        "domanda di candidatura",
+        "obbligatoria a pena di esclusione",
+        "codice fiscale",
+        "presa visione del bando"
+      ]
+    }
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/manifestazione-di-interesse-per-percorsi-creativi-con-le-scuole-finalizzati-alla-realizzazione-di-un-logo-per-il-dossier-di-candidatura-di-torino-a-capitale-europea-della-cultura-2033/",
+    "public_id": 139,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2025/11/Manifestazione-interesse-ideazione-logo-candidatura-Torino-Capitale-Europea-dela-Cultura-2033.docx.pdf",
+      "https://fpct.it/wp-content/uploads/2025/02/Prot.844.2025_Esiti_Manifestazione_Interesse_Logo_verso_Torino_2033.pdf"
+    ],
+    "note": "Indice e archivio ufficiale: percorsi con scuole per co-creazione del logo. Esito senza testo e allegati non accessibili conservati."
   }
 ]

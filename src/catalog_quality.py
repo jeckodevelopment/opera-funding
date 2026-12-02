@@ -43,6 +43,17 @@ def diagnostic_review_class(issue):
     return "verifica_tecnica_documento"
 
 
+def document_review_scope(row):
+    """Distinguish documented non-funding notices without dropping diagnostics."""
+    if row.get("assessment_reviewed_at") and row.get("assessment_label")=="INFORMATIVA" and row.get("assessment_source"):
+        return "avviso_non_finanziario_revisionato"
+    if row.get("opportunity_type")=="altro avviso":
+        return "avviso_non_finanziario_da_rivedere"
+    if row.get("opportunity_type") in CANDIDATE_TYPES:
+        return "opportunita_potenziale"
+    return "ambito_da_verificare"
+
+
 def catalog_quality(rows):
     """Return complete, stable queues, with no claims beyond source data."""
     document_cases=[]
@@ -61,6 +72,9 @@ def catalog_quality(rows):
                 "public_id":ident,
                 "source_id":row.get("source_id"),
                 "funding_status":row.get("funding_status"),
+                "review_scope":document_review_scope(row),
+                "title":row.get("title"),
+                "url":row.get("url"),
                 "issues":[{"reason":str(x.get("reason") or "non_specificata"),
                            "source":x.get("source"),"field":x.get("field"),
                            "review_class":diagnostic_review_class(x)}
@@ -90,7 +104,8 @@ def catalog_quality(rows):
             "total_diagnostics":sum(len(x["issues"]) for x in document_cases),
             "reasons":dict(sorted(reasons.items())),
             "review_classes":dict(sorted(review_classes.items())),
-            "by_state":dict(sorted(Counter(x["funding_status"] for x in document_cases).items())),
+            "by_state":dict(sorted(Counter(x["funding_status"] or "NON SPECIFICATO" for x in document_cases).items())),
+            "by_review_scope":dict(sorted(Counter(x["review_scope"] for x in document_cases).items())),
             "cases":document_cases,
         },
         "missing_deadline":{
