@@ -263,5 +263,34 @@ class PdfEvidenceMergeTests(unittest.TestCase):
         self.assertEqual(comparison_document_order(documents,policy,previous),documents)
 
 
+
+    def test_torino_decisions_are_field_and_document_scoped(self):
+        from pdf_evidence import document_priorities, reviewed_passage_comparison
+        policies={p["public_id"]:p for p in document_priorities().values()}
+        for public_id,expected_fields in {
+            278:{"programme_objectives_excerpt","requirements_excerpt"},
+            298:{"programme_objectives_excerpt"},
+            311:{"programme_objectives_excerpt","beneficiaries_excerpt"},
+        }.items():
+            policy=policies[public_id]
+            decisions=policy["reviewed_passage_pairs"]
+            self.assertEqual(len(decisions),2)
+            self.assertEqual(expected_fields,{d["field"] for d in decisions})
+            for d in decisions:
+                self.assertEqual(len(d["passages"]),2)
+                self.assertTrue(set(d["passages"]).issubset(policy["comparison_documents"]))
+                for fingerprint in d["passages"].values():
+                    self.assertRegex(fingerprint,r"^[0-9a-f]{64}$")
+                self.assertTrue(d["reason"])
+            first,other=next(iter(decisions))["passages"]
+            self.assertIsNone(reviewed_passage_comparison(
+                policy,decisions[0]["field"],first,"Nuovo testo non verificato",
+                other,"Altra disposizione non verificata"))
+        for public_id in (18,25,182,188,189,307,308,318,322,323,336):
+            policy=policies[public_id]
+            self.assertTrue(policy["capture_comparison_passages"])
+            self.assertGreaterEqual(len(policy["comparison_documents"]),2)
+
+
 if __name__ == "__main__":
     unittest.main()
