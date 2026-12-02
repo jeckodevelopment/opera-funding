@@ -292,5 +292,42 @@ class PdfEvidenceMergeTests(unittest.TestCase):
             self.assertGreaterEqual(len(policy["comparison_documents"]),2)
 
 
+    def test_reviewed_third_document_pair_gets_fresh_comparison(self):
+        from pdf_evidence import comparison_document_order, passage_fingerprint
+        a,b,c="https://example.org/a.pdf","https://example.org/b.pdf","https://example.org/c.pdf"
+        docs=[{"url":a},{"url":b},{"url":c}]
+        field="requirements_excerpt"
+        first,other="Primo passaggio verificato","Secondo passaggio verificato"
+        decision={"field":field,"passages":{a:passage_fingerprint(first),
+                  c:passage_fingerprint(other)},"reviewed_at":"2026-12-03",
+                  "reason":"Documenti complementari"}
+        policy={"capture_comparison_passages":True,"comparison_documents":[a,b,c],
+                "reviewed_passage_pairs":[decision]}
+        pending={"first_source":a,"other_source":c,"field":field,
+                 "first_excerpt":first,"other_excerpt":other}
+        previous={"assessment_document_discrepancies":[pending]}
+        self.assertEqual([d["url"] for d in comparison_document_order(docs,policy,previous)],[a,c,b])
+        changed=dict(pending,other_excerpt="Contenuto modificato")
+        self.assertEqual(comparison_document_order(docs,policy,
+                         {"assessment_document_discrepancies":[changed]}),docs)
+        self.assertEqual(comparison_document_order(docs[:2],policy,previous),docs[:2])
+
+    def test_sanpaolo_decisions_only_cover_exact_pairs(self):
+        from pdf_evidence import document_priorities,reviewed_passage_comparison
+        policies={p["public_id"]:p for p in document_priorities().values()}
+        for public_id in (183,331):
+            p=policies[public_id]
+            decisions=p["reviewed_passage_pairs"]
+            self.assertEqual({d["field"] for d in decisions},
+                {"programme_objectives_excerpt","requirements_excerpt","beneficiaries_excerpt"})
+            self.assertEqual(len(decisions),3)
+            for d in decisions:
+                self.assertEqual(len(d["passages"]),2)
+                self.assertTrue(set(d["passages"]).issubset(p["comparison_documents"]))
+                for fingerprint in d["passages"].values():
+                    self.assertRegex(fingerprint,r"^[0-9a-f]{64}$")
+                a,b=d["passages"]
+                self.assertIsNone(reviewed_passage_comparison(p,d["field"],a,"testo diverso",b,"altro testo"))
+
 if __name__ == "__main__":
     unittest.main()
