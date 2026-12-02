@@ -165,7 +165,8 @@ class SnapshotPrecedenceTests(unittest.TestCase):
         self.assertTrue(issuer["source_open_confirmed"])
 
     def test_erasmus_new_facts_not_applied_before_review(self):
-        facts=[f for f in FACTS if f.get("reviewed_at")=="2026-12-02" and f["source_id"]=="volto"]
+        facts=[f for f in FACTS if f.get("reviewed_at")=="2026-12-02" and f["source_id"]=="volto"
+               and f["official_url"].startswith("https://erasmus-plus.ec.europa.eu/programme-guide/")]
         self.assertEqual(len(facts),5)
         rows=[row(f) for f in facts]
         apply_reviewed_facts(rows,facts,"2026-12-01T00:00:00+00:00")
