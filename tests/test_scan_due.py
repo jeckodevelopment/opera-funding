@@ -3,7 +3,8 @@ import unittest
 from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"src"))
-from scan_due import should_run
+from unittest.mock import patch
+from scan_due import should_run, can_reuse_published
 
 
 class ScheduledScanFreshnessTests(unittest.TestCase):
@@ -38,10 +39,25 @@ class ScheduledScanFreshnessTests(unittest.TestCase):
         for event in ("push","workflow_dispatch"):
             self.assertTrue(should_run(event,report,now))
 
+    def test_future_timestamp_does_not_suppress_recovery(self):
+        now=datetime(2026,11,20,6,23,tzinfo=timezone.utc)
+        self.assertTrue(should_run("schedule",{"checked_at":"2026-11-20T08:00:00+00:00"},now))
+
+    def test_reuse_requires_healthy_sources_and_consistent_checkpoint(self):
+        now=datetime(2026,11,20,6,23,tzinfo=timezone.utc)
+        report={"checked_at":"2026-11-20T06:00:00+00:00","sources":[{"ok":True}]}
+        with patch("scan_integrity.validate_scan",return_value=[]) as validate:
+            self.assertTrue(can_reuse_published(report,[{}],[],now))
+            validate.assert_called_once()
+            self.assertFalse(can_reuse_published(dict(report,sources=[{"ok":False}]),[{}],[],now))
+            self.assertFalse(can_reuse_published(dict(report,sources=[]),[{}],[],now))
+        with patch("scan_integrity.validate_scan",return_value=["inconsistent"]):
+            self.assertFalse(can_reuse_published(report,[{}],[],now))
+
     def test_yaml_has_staggered_windows_gate_and_integrity(self):
         yml=(Path(__file__).resolve().parents[1]/".github/workflows/scan.yml").read_text(encoding="utf-8")
-        for t in ("'41 5 * * *'","'23 6 * * *'","'11 7 * * *'"):
-            self.assertIn(t,yml)
+        cron_lines=[line.strip() for line in yml.splitlines() if line.strip().startswith("- cron:")]
+        self.assertEqual(cron_lines,["- cron: '41 5 * * 1-5'","- cron: '47 13 * * 1-5'"])
         self.assertIn("group: funding-scan",yml)
         self.assertLess(yml.index("git reset --hard origin/main"),
                         yml.index("python src/scan_due.py"))

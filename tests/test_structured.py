@@ -2,7 +2,7 @@ import sys
 import unittest
 from datetime import date
 from pathlib import Path
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"src"))
 from structured import structured_facts
 from priority import check_priority
@@ -267,7 +267,10 @@ class StructuredTests(unittest.TestCase):
         session.get.return_value=response
         source={"name":"Regione Piemonte","id":"piemonte","url":"https://bandi.regione.piemonte.it/"}
         target={"url":URL,"title":"Contributi eventi e manifestazioni culturali"}
-        result=check_priority(target,source,session,lambda u,s:True,"2026-11-16T19:00:00+00:00")
+        # Freeze the status clock to the historical fixture, not the CI date.
+        with patch("status.date",wraps=date) as clock:
+            clock.today.return_value=date(2026,11,16)
+            result=check_priority(target,source,session,lambda u,s:True,"2026-11-16T19:00:00+00:00")
         self.assertIsNotNone(result)
         self.assertEqual(result["funding_status"],"APERTO")
         self.assertEqual(result["deadline"],"2026-11-24")

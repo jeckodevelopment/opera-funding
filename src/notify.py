@@ -5,7 +5,10 @@ A public state ledger stores only opportunity identifiers/statuses, never email
 addresses or credentials. The first run bootstraps silently (no old alerts).
 """
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+import math
+import time
 from hashlib import sha256
 import hmac
 import re
@@ -25,6 +28,8 @@ DASHBOARD="https://jeckodevelopment.com/dev/funding/"
 MAX_DAILY=10
 MAX_MONTHLY=100
 MAX_ITEMS=12
+MAX_RATE_RETRIES=3
+MAX_RETRY_WAIT=60
 NOTIFIABLE_STATES={"APERTO","IN ARRIVO"}
 ADEQUACY={"ALTA":0,"MEDIA":1,"BASSA":2}
 
@@ -85,6 +90,30 @@ def notification_idempotency(token,event_ids,subject,html,text_body):
     return "opera-funding-"+sha256(canonical.encode("utf-8")).hexdigest()[:40]
 
 
+class ResendRateLimited(RuntimeError):
+    """Provider throttling: keep receipts and defer until its retry window."""
+    def __init__(self, not_before):
+        super().__init__("Resend HTTP 429: invio rinviato, ricevute conservate")
+        self.not_before=not_before
+
+
+def retry_delay(header, attempt, now):
+    """Honor both Retry-After forms; malformed values use exponential backoff."""
+    fallback=2 ** (attempt+1)
+    if header:
+        try:
+            return max(fallback,int(header))
+        except (ValueError,TypeError):
+            try:
+                target=parsedate_to_datetime(header)
+                if target.tzinfo is None:
+                    target=target.replace(tzinfo=timezone.utc)
+                return max(fallback,math.ceil((target-now).total_seconds()))
+            except (ValueError,TypeError,OverflowError):
+                pass
+    return fallback
+
+
 def post_resend(key,recipient,subject,html,text_body,idempotency):
     payload=json.dumps({"from":FROM_ADDRESS,"to":[recipient],"subject":subject,
                         "html":html,"text":text_body},ensure_ascii=False).encode("utf-8")
@@ -94,13 +123,33 @@ def post_resend(key,recipient,subject,html,text_body,idempotency):
         "User-Agent":"OperaFunding/1.0 (https://github.com/jeckodevelopment/opera-funding)",
         "Idempotency-Key":idempotency,
     })
-    try:
-        with urlopen(request,timeout=20) as response:
-            if response.status!=200 and response.status!=201:
-                raise RuntimeError("Invio non confermato dal provider")
-            result=json.load(response)
-    except (HTTPError,URLError,TimeoutError) as err:
-        raise RuntimeError("Resend non ha confermato l'invio (controllare log e configurazione)") from err
+    # The exact request (including its idempotency key) is reused on every
+    # retry. Do not retry permanent HTTP errors or ambiguous network failures.
+    for attempt in range(MAX_RATE_RETRIES+1):
+        try:
+            with urlopen(request,timeout=20) as response:
+                if response.status!=200 and response.status!=201:
+                    raise RuntimeError("Invio non confermato dal provider")
+                result=json.load(response)
+            break
+        except HTTPError as err:
+            if err.code!=429:
+                raise RuntimeError("Resend non ha confermato l'invio (controllare log e configurazione)") from err
+            now=datetime.now(timezone.utc)
+            delay=retry_delay(err.headers.get("Retry-After") if err.headers else None,
+                              attempt,now)
+            if attempt==MAX_RATE_RETRIES or delay>MAX_RETRY_WAIT:
+                # A long provider delay must not be shortened to our wait cap.
+                # Cap the timestamp to the representable range, not the delay.
+                try:
+                    not_before=now+timedelta(seconds=delay)
+                except OverflowError:
+                    not_before=datetime.max.replace(tzinfo=timezone.utc)
+                raise ResendRateLimited(not_before) from err
+            print(f"Resend HTTP 429: nuovo tentativo tra {delay} secondi")
+            time.sleep(delay)
+        except (URLError,TimeoutError) as err:
+            raise RuntimeError("Resend non ha confermato l'invio (controllare log e configurazione)") from err
     if not isinstance(result,dict) or not result.get("id"):
         raise RuntimeError("Resend non ha restituito un identificativo di invio")
     return result["id"]
@@ -163,9 +212,16 @@ def run(rows,state_path,now,api_key=None,recipient=None,sender=post_resend):
         raise ValueError("FUNDING_ALERT_RECIPIENT non contiene destinatari")
     if not found:
         stored["statuses"]=current
+        stored.pop("retry_not_before",None)
         persist(state_path,stored)
         print("Notifiche: nessuna nuova opportunità aperta")
         return "no-news"
+
+    if stored.get("retry_not_before"):
+        if datetime.fromisoformat(now)<datetime.fromisoformat(stored["retry_not_before"]):
+            print("Notifiche: attesa della finestra di retry indicata dal provider")
+            return "rate-limited"
+        stored.pop("retry_not_before",None)
 
     # Each recipient gets a distinct email and never sees the others. Persist
     # confirmations after EACH successful send, so partial failures can retry
@@ -192,7 +248,12 @@ def run(rows,state_path,now,api_key=None,recipient=None,sender=post_resend):
             event_ids=sorted(identity(r) for r in batch)
             key_for_send=notification_idempotency(
                 token,event_ids,subject,html,text_body)
-            sender(api_key,address,subject,html,text_body,key_for_send)
+            try:
+                sender(api_key,address,subject,html,text_body,key_for_send)
+            except ResendRateLimited as err:
+                stored["retry_not_before"]=err.not_before.isoformat()
+                persist(state_path,stored)
+                raise
             already.update(event_ids)
             delivered[token]=sorted(already)
             stored.setdefault("sent_days",{})[day]=stored.get("sent_days",{}).get(day,0)+1

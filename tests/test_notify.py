@@ -186,9 +186,9 @@ class NotifyTests(unittest.TestCase):
         ledger=yaml.index("name: Commit notification delivery ledger")
         self.assertLess(publish,notify)
         self.assertLess(notify,ledger)
-        self.assertIn("if: steps.publish.outcome == 'success'",yaml)
+        self.assertIn("success() && (steps.publish.outcome == 'success' || steps.due.outputs.run_scan == 'false')",yaml)
         self.assertIn("always() && !cancelled()",yaml)
-        self.assertIn("steps.notify.outcome != 'skipped'",yaml)
+        self.assertIn("(steps.notify.outcome == 'success' || steps.notify.outcome == 'failure')",yaml)
         self.assertNotIn("data/notification-state.json data/programme-monitoring.json",yaml)
         self.assertIn("git add data/notification-state.json",yaml)
 
@@ -370,6 +370,76 @@ class NotifyTests(unittest.TestCase):
         self.path.write_text('{"version": 999, "statuses": {}}')
         with self.assertRaises(RuntimeError):
             self.check([item("x")])
+
+class ResendRetryTests(unittest.TestCase):
+    def test_rate_limit_retries_same_request_and_honors_retry_after(self):
+        from notify import post_resend
+        from urllib.error import HTTPError
+        from unittest.mock import MagicMock
+        response=MagicMock()
+        response.__enter__.return_value=response
+        response.status=201
+        response.read.return_value=b'{"id":"test"}'
+        failure=HTTPError("https://api.resend.com/emails",429,"rate limited",{"Retry-After":"5"},None)
+        with (patch("notify.urlopen",side_effect=[failure,response]) as fetch,
+              patch("notify.time.sleep") as sleep):
+            self.assertEqual(post_resend("secret","user@example.org","subject","html","body","same-key"),"test")
+            sleep.assert_called_once_with(5)
+            self.assertIs(fetch.call_args_list[0].args[0],fetch.call_args_list[1].args[0])
+
+    def test_retry_after_date_and_invalid_header(self):
+        from notify import retry_delay
+        from datetime import datetime, timezone
+        now=datetime(2026,12,2,12,0,tzinfo=timezone.utc)
+        self.assertEqual(retry_delay("Wed, 02 Dec 2026 12:00:15 GMT",0,now),15)
+        self.assertEqual(retry_delay("invalid",2,now),8)
+
+    def test_long_retry_after_and_non_retryable_error(self):
+        from notify import post_resend,ResendRateLimited
+        from urllib.error import HTTPError
+        for code,expected in [(429,ResendRateLimited),(401,RuntimeError)]:
+            err=HTTPError("https://api.resend.com/emails",code,"error",{"Retry-After":"3600"},None)
+            with (patch("notify.urlopen",side_effect=err) as fetch,
+                  patch("notify.time.sleep") as sleep):
+                with self.assertRaises(expected):
+                    post_resend("secret","user@example.org","subject","html","body","key")
+                fetch.assert_called_once()
+                sleep.assert_not_called()
+
+    def test_exhausted_retries_are_bounded(self):
+        from notify import post_resend,ResendRateLimited,MAX_RATE_RETRIES
+        from urllib.error import HTTPError
+        err=HTTPError("https://api.resend.com/emails",429,"error",{},None)
+        with (patch("notify.urlopen",side_effect=err) as fetch,
+              patch("notify.time.sleep") as sleep):
+            with self.assertRaises(ResendRateLimited):
+                post_resend("secret","user@example.org","subject","html","body","key")
+            self.assertEqual(fetch.call_count,MAX_RATE_RETRIES+1)
+            self.assertEqual([x.args[0] for x in sleep.call_args_list],[2,4,8])
+
+    def test_retry_window_persisted_without_losing_partial_receipts(self):
+        from notify import ResendRateLimited
+        from datetime import datetime, timezone
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"ledger.json"
+            run([],path,"2026-12-02T09:00:00+00:00","key","one@example.org")
+            calls=[]
+            def sender(*args):
+                calls.append(args[1])
+                if args[1]=="two@example.org" and calls.count("two@example.org")==1:
+                    raise ResendRateLimited(datetime(2026,12,2,11,tzinfo=timezone.utc))
+                return "ok"
+            addresses="one@example.org,two@example.org"
+            with self.assertRaises(ResendRateLimited):
+                run([item("new")],path,"2026-12-02T10:00:00+00:00","key",addresses,sender)
+            self.assertEqual(run([item("new")],path,"2026-12-02T10:30:00+00:00","key",addresses,sender),"rate-limited")
+            self.assertEqual(calls,["one@example.org","two@example.org"])
+            self.assertEqual(run([item("new")],path,"2026-12-02T11:00:00+00:00","key",addresses,sender),"sent")
+            self.assertEqual(calls,["one@example.org","two@example.org","two@example.org"])
+            state=json.loads(path.read_text())
+            self.assertEqual(state["sent_days"]["2026-12-02"],2)
+            self.assertNotIn("retry_not_before",state)
+            self.assertNotIn("one@example.org",path.read_text())
 
 if __name__=="__main__":
     unittest.main()
