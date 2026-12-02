@@ -8,8 +8,7 @@
       "fonti_requisiti_da_confrontare"
     ],
     "admission_reasons": [
-      "documenti_con_anomalie",
-      "chiusura_non_documentata"
+      "documenti_con_anomalie"
     ],
     "amount": null,
     "amount_kind": null,
@@ -61,19 +60,31 @@
     "assessment_document_discrepancies": [
       {
         "field": "programme_objectives_excerpt",
+        "first_excerpt": "della ricerca affidata al CLES, sulle finalità generali che la Compagnia si pone per intervenire nel quadriennio 2025-28 e sugli strumenti integrati che intende mettere in campo. Periodo di validità: 2026",
+        "first_fingerprint": "36915e0941a3c0bb8d22d22b968dd7913ac84e2f69d751621156448dcf8abc47",
         "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
+        "other_excerpt": "Nel 2025 la Compagnia ha affidato al CLES la realizzazione di una ricerca con l’obiettivo generale di supportare strategicamente la Fondazione nella pianificazione e programmazione delle attivit à",
+        "other_fingerprint": "c3087b597524233158a3d12385f36730ccb0f1d007c072521876a37275a42a03",
         "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf",
         "status": "testi_diversi_da_verificare"
       },
       {
         "field": "requirements_excerpt",
+        "first_excerpt": "content/uploads/Philanthropy_Lab_Condizioni_abilitanti_per_le_carriere_culturali.pdf Elementi di contesto e di scenario Nel Documento Programmatico Pluriennale 2025–2028, la Compagnia di San Paolo riconosce la cultura come leva strategica per lo sviluppo sostenibile e per la crescita delle competenze de lle",
+        "first_fingerprint": "ca98f0e36e97a362afa3340656ab2bc2715e0ab44ef21a08426342ba65792892",
         "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
+        "other_excerpt": "delle c.d. condizioni abilitanti, intese come quei fattori suscettibili di favorire la valorizzazione, l’affermazione professionale e la qualità del lavoro culturale. Qui si riporta una sintesi dello studio, pubblicato sul sito della Fondazione: Negli ultimi anni il settore culturale e creativo ha assunto un ruolo crescente nelle dinamiche di sviluppo",
+        "other_fingerprint": "73f8d828ef81a88cbb43077a0748e7d20ddb624b03899020dfc69fbd5437b5ca",
         "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf",
         "status": "testi_diversi_da_verificare"
       },
       {
         "field": "beneficiaries_excerpt",
+        "first_excerpt": "Soggetti ammissibili Sono considerati ammissibili gli enti in possesso dei requisiti soggettivi indispe nsabili per la presentazione di richieste secondo quanto indicato nelle Linee applicative del Regolamento dell e attività istituzionali2. In particolare, Lo Strumento si rivolge a tutti gli enti non profit operanti",
+        "first_fingerprint": "183a10db89382258f7a554dd0dd0ab07b4ba47afd87bf8a20989fe503d815bed",
         "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
+        "other_excerpt": "l’attrattività in e out per i beneficiari. • Un sostegno, in corso, alla rete F.i.Re. - Formazione in rete1, una rete informale che riunisce soggetti operanti in Piemonte, Liguria e Valle D’Aosta e attivi nella promozione di percorsi formativi rivolti a operatori culturali, artisti e creativi.",
+        "other_fingerprint": "6a2f54cbd7bdcf50eab92b5f902f682c48c30132e516efd307fc1f765ccf1570",
         "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf",
         "status": "testi_diversi_da_verificare"
       }
@@ -119,14 +130,15 @@
     "catalog_fingerprint": "fd1a84d1d18c9c1fc430e809a5b3b2b50a43497b0c1ce256b41b87464640ab6c",
     "catalog_tracking_version": 3,
     "catalog_updated_at": "2026-11-18T20:19:28+00:00",
-    "closure_confirmed": false,
+    "closure_confirmed": true,
     "deadline": null,
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:06+00:00",
+    "detail_checked_at": "2026-12-02T23:14:38+00:00",
     "detail_version": 9,
+    "document_policy_attempted": "fa2d5c711771dbc4dcd02d993e57e18fec9581397b0eee252a332abd75ab505c",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -195,8 +207,8 @@
     "requirement_evidence_count": 1,
     "requirements_excerpt": "Strumento a sportello sino a esaurimento fondi, domanda ROL modulo 'Buoni formazione per la cultura', una per ente. Destinatari e posizioni individuati, fabbisogni, relazione descrittiva con programma e tempi e piano economico obbligatori. Linea A: lavoratori/collaboratori attivi da almeno un anno (impossibile oggi per un ente costituito nel 2026). Linea B: dipendenti neoassunti entro un anno. Linea C: tirocinio extracurricolare con promotore, giovani con studi terminati da non oltre 12 mesi; rimborso obbligatorio non finanziabile. Interventi dopo il 30/04/2026 e conclusi entro settembre 2027. Contributo 2.000-10.000 EUR, sino al 100% delle spese; cofinanziamento criterio preferenziale, non obbligo generale.",
     "resolved_url": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "reviewed_official_at": "2026-11-17",
-    "reviewed_official_basis": "official_rolling_application_process",
+    "reviewed_official_at": "2026-12-02",
+    "reviewed_official_basis": "official_closed_application_window",
     "rolling_confirmed": false,
     "rolling_evidence": null,
     "rolling_guidance": "Possibile candidatura a sportello; verificare nel bando ufficiale le condizioni di apertura e disponibilità dei fondi.",
@@ -208,132 +220,12 @@
     "source_open_confirmed": false,
     "source_url": "https://www.compagniadisanpaolo.it/it/cosa-facciamo/contributi/",
     "status": "chiuso",
-    "status_basis": "Richieste su base continuativa nel 2026; stato basato su verifica ufficiale datata",
+    "status_basis": "Chiusura esplicita nella pagina ufficiale; data di chiusura non pubblicata",
     "status_evidence": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
     "themes": [],
     "title": "Buoni formazione per la cultura",
     "type_reason": "Informazioni insufficienti per determinare la tipologia",
     "url": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "evidenza_mancante:funded_activities_excerpt",
-      "evidenza_mancante:requirements_excerpt",
-      "fonte_ente_erogatore_non_verificata"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 0,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T23:01:52+00:00",
-    "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 2,
-    "assessment_evidence_source": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Attività finanziabili non documentate.",
-      "Vincoli di candidatura non documentati."
-    ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili",
-      "Vincoli e requisiti"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
-    "beneficiaries_excerpt": "Soggetti ammissibili — Possono presentare domanda di contributo:",
-    "beneficiaries_source": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
-    "closure_confirmed": false,
-    "deadline": "2026-11-30",
-    "deadline_source": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
-    "deadline_verified_at": "2026-11-29T14:37:08+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-11-29T14:37:08+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
-    "first_seen": "2026-11-22T13:36:51+00:00",
-    "funded_activities_excerpt": null,
-    "funding_status": "CHIUSO",
-    "id": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-29T14:33:41+00:00",
-    "link_checked_at": "2026-11-22T13:36:51+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "finanziamento potenziale",
-    "programme_objectives_excerpt": "L’Amministrazione comunale di Nichelino intende proseguire nell’impegno per la qualità inclusiva del sistema di welfare del territorio, sostenendo con un contributo economico le associazioni che agiscono senza alcun scopo di lucro per la realizzazione di attività e progetti di carattere esclusivamente sociale attraverso azioni di sostegno ai cittadini in stato di bisogno e fragilità, di promozione della solidarietà e dell’inclusione sociale, di aggregazione sociale e contrasto alla solitudine. Le iniziative ammesse a finanziamento sono:",
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 276,
-    "public_id_aliases": [],
-    "relevance": 40,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": null,
-    "resolved_url": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (titolo).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "chiuso",
-    "status_basis": "scadenza trascorsa",
-    "themes": [
-      "accessibilità e partecipazione"
-    ],
-    "title": "Bando comunale per la concessione di contributi economici alle associazioni per attività e progetti di inclusione sociale – Anno 2026 Scadenza: 30 Novembre 2026 Ente promotore: Città di Nichelino Territorio: Nichelino Am",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
     "verified": false
   },
   {
@@ -472,11 +364,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-07",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T23:02:58+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:15:38+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:58+00:00",
+    "detail_checked_at": "2026-12-02T23:15:38+00:00",
     "detail_version": 9,
     "document_policy_attempted": "03ecb8d779d0d2c030658377a95bc720ad9f6967337a0a4ba74329ff71c5a7ea",
     "documents": [
@@ -533,7 +425,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T23:01:52+00:00",
+    "last_seen": "2026-12-02T23:14:24+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -593,118 +485,6 @@
     "title": "Avviso Pubblico n. 12/2026 \" “LINEE GUIDA PER LA CONCESSIONE ED EROGAZIONE DI CONTRIBUTI ORDINARI",
     "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
     "url": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Valutazione preliminare con evidenze limitate",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "La documentazione non è sufficiente a confermare un'adeguatezza alta; Attività finanziabili o beneficiari non documentati in modo completo",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "fonte_non_esaminata",
-      "evidenza_mancante:programme_objectives_excerpt",
-      "evidenza_mancante:funded_activities_excerpt",
-      "evidenza_mancante:beneficiaries_excerpt",
-      "evidenza_mancante:requirements_excerpt"
-    ],
-    "amount": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 0,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T23:01:52+00:00",
-    "assessment_confidence": "bassa",
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 0,
-    "assessment_evidence_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "assessment_gaps": [
-      "Beneficiari ammessi non documentati.",
-      "Attività finanziabili non documentate.",
-      "Vincoli di candidatura non documentati."
-    ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "valutazione preliminare con evidenze insufficienti",
-    "assessment_missing_fields": [
-      "Finalità del programma",
-      "Attività finanziabili",
-      "Beneficiari ammessi",
-      "Vincoli e requisiti"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Valutazione provvisoria basata soltanto sul titolo; il testo ufficiale non è ancora disponibile nel catalogo. La tipologia della procedura non è ancora accertata.",
-    "assessment_review_status": "FONTE NON SUFFICIENTE",
-    "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "closure_confirmed": true,
-    "deadline": "2023-03-09",
-    "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
-    "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
-    "detail_checked": false,
-    "documents": [
-      {
-        "label": "Scheda ufficiale UE",
-        "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "Destinatari e requisiti non documentati",
-    "eligibility_condition_sources": [],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
-    "first_seen": "2026-11-23T16:29:17+00:00",
-    "funding_status": "CHIUSO",
-    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2023-coop",
-    "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T23:01:52+00:00",
-    "link_checked_at": "2026-11-23T16:29:17+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "official_status_checked_at": "2026-12-02T23:01:52+00:00",
-    "opening_date": "2022-11-17",
-    "opening_evidence": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "opportunity_type": "non classificato",
-    "project_ideas": [
-      "Workshop, masterclass e preparazione all'opera in collaborazione con teatri",
-      "Progetti culturali con scuole, teatri, enti locali o altri partner"
-    ],
-    "project_potential": "da valutare",
-    "public_id": 285,
-    "public_id_aliases": [],
-    "relevance": 55,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "resolved_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "score_confidence": "bassa — analisi preliminare del titolo",
-    "score_explanation": "Coerenza con attività culturali e spettacolo dal vivo (titolo); Possibilità progettuale in partenariato (titolo).",
-    "score_explanation_basis": "solo titolo",
-    "source_id": "eufunding",
-    "source_open_confirmed": false,
-    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
-    "status": "chiuso",
-    "status_basis": "scadenza trascorsa",
-    "status_evidence": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "themes": [
-      "cultura e spettacolo"
-    ],
-    "title": "European Cooperation projects Large Scale",
-    "type_reason": "Informazioni insufficienti per determinare la tipologia",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
     "verified": false
   },
   {
@@ -784,15 +564,19 @@
         "first_excerpt": "finalità sociale; - Integrazione; - Pari opportunità e contrasto alla violenza di genere; V Commissione: - Cultura; - Istruzione e politiche giovanili; - Sport; - Sport e disabilità; VI Commissione: Ambiente, verde, ecologia; ",
         "first_fingerprint": "fcfcb0748691d4f7dc8aeb572170adbad4951b6978a8d1029c609fd9601ee108",
         "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-        "other_excerpt": "aventi come obiettivo il rafforzamento della rete sociale. La Circoscrizione sarà coadiuvata, anche, in questo compito dal lavoro di consultazione con i Servizi Sociali e gli attori che operano nei vari ambiti, come il tavolo inter istituzionale della Circoscrizione 8 sull'integrazi one delle politiche socio-assistenziali e",
-        "other_fingerprint": "d462f152d72575d910bfabde3be90f337f5bd675aa513978ce2498e7f80003b6",
-        "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
+        "other_excerpt": "guida annuali”, riferite ai contributi ordinari, contenenti priorità e attività ricorrenti da svolgere tramite il coinvolgimento di associazioni e/o organismi no-profit, ricadenti nell'ambito di applicazione di cui all'art. 7 del suddetto Regolamento, nonché il riferimento percentuale riservato ai contributi ordinari, in relazione allo stanziamento complessivo del servizio interessato.",
+        "other_fingerprint": "b6afcdbe5ae92668b93f5ad529e78b6dcac1d9bb2d98ff6fc327bb4eed01afa4",
+        "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf",
         "status": "testi_diversi_da_verificare"
       },
       {
         "field": "programme_objectives_excerpt",
+        "first_excerpt": "finalità sociale; - Integrazione; - Pari opportunità e contrasto alla violenza di genere; V Commissione: - Cultura; - Istruzione e politiche giovanili; - Sport; - Sport e disabilità; VI Commissione: Ambiente, verde, ecologia; ",
+        "first_fingerprint": "fcfcb0748691d4f7dc8aeb572170adbad4951b6978a8d1029c609fd9601ee108",
         "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-        "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf",
+        "other_excerpt": "aventi come obiettivo il rafforzamento della rete sociale. La Circoscrizione sarà coadiuvata, anche, in questo compito dal lavoro di consultazione con i Servizi Sociali e gli attori che operano nei vari ambiti, come il tavolo inter istituzionale della Circoscrizione 8 sull'integrazi one delle politiche socio-assistenziali e",
+        "other_fingerprint": "d462f152d72575d910bfabde3be90f337f5bd675aa513978ce2498e7f80003b6",
+        "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
         "status": "testi_diversi_da_verificare"
       }
     ],
@@ -800,12 +584,12 @@
       {
         "field": "programme_objectives_excerpt",
         "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf"
       },
       {
         "field": "programme_objectives_excerpt",
         "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf"
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
       }
     ],
     "assessment_evidence_count": 4,
@@ -832,11 +616,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T23:02:55+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:15:35+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:55+00:00",
+    "detail_checked_at": "2026-12-02T23:15:35+00:00",
     "detail_version": 9,
     "document_policy_attempted": "ebf3cfb9cab8afd4da65b2d59336a4b8d3f2d14481d8a3d1939b4c7a689640e8",
     "documents": [
@@ -898,7 +682,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T23:01:52+00:00",
+    "last_seen": "2026-12-02T23:14:24+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1094,11 +878,11 @@
     "closure_confirmed": false,
     "deadline": "2026-09-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-    "deadline_verified_at": "2026-12-02T23:02:27+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:15:03+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:27+00:00",
+    "detail_checked_at": "2026-12-02T23:15:03+00:00",
     "detail_version": 9,
     "document_policy_attempted": "f067561fa16e29032e514414b8878fa35ac19416b21386d9083537b62f127326",
     "documents": [
@@ -1338,11 +1122,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-02",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
-    "deadline_verified_at": "2026-12-02T23:02:30+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:15:07+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:30+00:00",
+    "detail_checked_at": "2026-12-02T23:15:07+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Opera+ non è un giovane agricoltore al primo insediamento.",
     "document_policy_attempted": "600b5e7d212ea10dc6626d5fe7e453f296f621d44541b91368b4a5eba962cea4",
@@ -1588,11 +1372,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
-    "deadline_verified_at": "2026-12-02T23:02:33+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:15:10+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:33+00:00",
+    "detail_checked_at": "2026-12-02T23:15:10+00:00",
     "detail_version": 9,
     "document_policy_attempted": "d20b68b7a0c1c1b6035232775c2ada75102728eaaa24912311ace220723baad8",
     "documents": [
@@ -1826,11 +1610,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
-    "deadline_verified_at": "2026-12-02T23:02:51+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:15:32+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:51+00:00",
+    "detail_checked_at": "2026-12-02T23:15:32+00:00",
     "detail_version": 9,
     "document_policy_attempted": "46d1a738be260f671bc534422b59e5f3b7450dc54c9e208147759b04510058e0",
     "documents": [
@@ -1888,7 +1672,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T23:01:52+00:00",
+    "last_seen": "2026-12-02T23:14:24+00:00",
     "link_checked_at": "2026-11-27T15:35:50+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1940,9 +1724,9 @@
     "verified": false
   },
   {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
+    "adequacy_basis": "Revisione documentale individuale",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
     "adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "fonti_requisiti_da_confrontare"
@@ -1955,21 +1739,46 @@
     "amount_source": null,
     "applicant_comparison_counts": {
       "compatibile": 0,
-      "da_verificare": 0,
+      "da_verificare": 3,
       "potenzialmente_incompatibile": 0
     },
-    "applicant_requirement_comparison": [],
+    "applicant_requirement_comparison": [
+      {
+        "category": "partenariato",
+        "reason": "Disponibilità dichiarata al partenariato, ma partner e accordi idonei non ancora confermati",
+        "requirement": "Da due a quattro enti eleggibili; accordo formale e capofila in Italia, esclusi atenei, enti pubblici ed enti esteri.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "status": "da_verificare"
+      },
+      {
+        "category": "capacita_operativa",
+        "reason": "Confronto non conclusivo: requisito, profilo o documentazione insufficienti",
+        "requirement": "Progetto di ricerca o anticipazione territoriale con competenze scientifiche e conoscenza del contesto raccomandate.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "status": "da_verificare"
+      },
+      {
+        "category": "territorio",
+        "reason": "Sede dichiarata: Torino, Piemonte; verificare se la regola riguarda sede legale, operativa o sede del partner",
+        "requirement": "Competenze scientifiche e territoriali raccomandate, sede operativa nel Nord Ovest preferenziale.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "status": "da_verificare"
+      }
+    ],
     "application_eligibility_verified": false,
     "application_next_actions": [
-      "Recuperare bando integrale e requisiti ufficiali di candidatura",
-      "Confrontare le fonti ufficiali che riportano requisiti differenti"
+      "Valutare se esiste un progetto coerente prima di investire nella candidatura",
+      "Verificare requisiti e accordi di partenariato",
+      "Verificare sede e ambito territoriale",
+      "Confrontare le fonti ufficiali che riportano requisiti differenti",
+      "Verificare requisiti generali del Regolamento e disponibilità di una rete scientifica, budget e progetto pertinente. I PDF non sono stati integralmente riconciliati."
     ],
-    "application_path": "integrare_verifica_documentale",
-    "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
+    "application_path": "bassa_priorita_progettuale",
+    "application_path_reason": "Adeguatezza progettuale BASSA; mantenere l'opportunità consultabile e verificare soltanto eventuali motivi concreti per rivalutarla",
     "application_windows": [],
-    "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T23:01:52+00:00",
-    "assessment_confidence": "alta",
+    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
+    "assessment_checked_at": "2026-12-02",
+    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
     "assessment_document_diagnostics": [
       {
         "fields": [
@@ -1994,19 +1803,31 @@
     "assessment_document_discrepancies": [
       {
         "field": "requirements_excerpt",
+        "first_excerpt": "Specificazione dei requisiti soggettivi e oggettivi indispensabili per la presentazione di richieste  1. Sono esclusi dall'accesso a contributi da parte della Compagnia di San Paolo - nella forma di erogazione o sovvenzione o qualsivoglia altro contributo a fondo perduto - gl i enti aventi",
+        "first_fingerprint": "db138480d301e50f7aac136bff6ec1980339d0ad0d7135f47a0a373bbcb1c0c6",
         "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
+        "other_excerpt": "locale rappresenta una condizione essenziale per rafforzare la competitività, la resilienza , l’inclusività e la sostenibilità dello sviluppo dei territori, in particolare quelli dell’Italia del Nord Ovest. Per rispondere a tali sfide, il presente bando della Fondazione Compagnia di San Paolo (di seguito anche “la Fondazione” o “la Compagnia”) si propone di stimolare iniziative orientate alla produzione",
+        "other_fingerprint": "3ec64f9a8f6b3873938e7fb0e509e31f7a82d70e3ebd9c32026b9fba0a5ea2e3",
         "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
         "status": "testi_diversi_da_verificare"
       },
       {
         "field": "programme_objectives_excerpt",
+        "first_excerpt": "- enti territoriali aventi finalità di carattere generale, quali comuni, regioni, città metropolitane, comunità montane, unioni di comuni o enti senza fini di lucro da essi parteci pati, limitatamente a iniziative connotate da particolare rilievo esclusivamente nel la sfera dei settori rilevanti;",
+        "first_fingerprint": "a223599bd2eb3edbf314a0e1790f5e0c62d67a3dd41b805bd11a5699fce56efd",
         "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
+        "other_excerpt": "La strategia della Fondazione Compagnia di San Paolo e le finalità generali del bando La Compagnia presta particolare attenzione ai grandi cambiamenti globali e alla loro traduzione in opportunità di sviluppo per i territori , in particolare quelli del Nord Ovest (Piemonte, Liguria, Valle",
+        "other_fingerprint": "47e1d5bf20f6950bea623cb19f54641e996a321f2ed5ae34bd59c1d8e58a6e85",
         "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
         "status": "testi_diversi_da_verificare"
       },
       {
         "field": "beneficiaries_excerpt",
+        "first_excerpt": "beneficiari finali, delle modalità del perseguimento, nonché dei risultati attesi e delle modalità della loro verifica.  6. Non potranno essere considerate ammissibili:",
+        "first_fingerprint": "d748f93d1fcfc26a0e7c7da0111be87f523cfef0c40077d2eef5dd05d5e7b4f9",
         "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
+        "other_excerpt": "Soggetti ammissibili Sono ammessi a partecipare al presente bando esclusivamente enti senza fini di lucro , italiani o esteri, ammissibili al sostegno della Fondazione Compagnia di San Paolo, organizzati in partenariati composti da un minimo di due a un massimo di quattro soggetti tra: atenei, enti pubblici,",
+        "other_fingerprint": "daa785590aa40fd015ebee58f72a6b088210156239a71a6f9c50092ccf7d1f35",
         "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
         "status": "testi_diversi_da_verificare"
       }
@@ -2031,27 +1852,34 @@
     "assessment_evidence_count": 4,
     "assessment_evidence_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
     "assessment_field_sources": {
-      "requirements_excerpt": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
+      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+      "requirements_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
     },
-    "assessment_gaps": [],
-    "assessment_label": "ALTA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_gaps": [
+      "Verificare requisiti generali del Regolamento e disponibilità di una rete scientifica, budget e progetto pertinente. I PDF non sono stati integralmente riconciliati."
+    ],
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "revisione individuale della fonte",
     "assessment_missing_fields": [],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione, produzione audiovisiva e digitale. Temi presenti solo nel titolo: educazione, scuole e giovani.",
-    "assessment_review_status": "EVIDENZE RACCOLTE",
+    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
+    "assessment_reason": "La divulgazione è prevista come parte di ricerca e previsione strategica, ma non basta un corso di opera o una piattaforma culturale autonoma; eventuale ruolo da verificare in rete scientifica.",
+    "assessment_review_status": "REVISIONE DOCUMENTALE",
+    "assessment_reviewed_at": "2026-12-02",
     "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "beneficiaries_excerpt": "Sono ammessi a partecipare al presente bando esclusivamente enti senza fini di lucro, italiani o esteri, ammissibili al sostegno della Fondazione Compagnia di San Paolo, organizzati in partenariati composti da un minimo di due a un massimo di quattro soggetti tra: atenei, enti pubblici, centri di ricerca, think tank, organizzazioni internazionali, enti del terzo settore. Gli enti esteri, gli enti pubblici e gli atenei non possono essere capofila.",
+    "beneficiaries_excerpt": "Partenariati di 2–4 enti non profit ammissibili, italiani o esteri; capofila in Italia, non ateneo, ente pubblico o ente estero.",
     "beneficiaries_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
     "closure_confirmed": false,
     "deadline": "2027-03-01",
     "deadline_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "deadline_verified_at": "2026-12-02T23:01:59+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:14:30+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:01:59+00:00",
+    "detail_checked_at": "2026-12-02T23:14:30+00:00",
     "detail_version": 9,
+    "document_policy_attempted": "c1e3974a997958966df4c77fa99190682390bb12346e9dae74ba8c19b492ae14",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -2077,27 +1905,48 @@
       "Confrontare la categoria dei beneficiari con lo statuto e i requisiti di Opera+",
       "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
     ],
-    "eligibility_condition_reason": "I beneficiari citano associazioni/enti non profit; gli altri requisiti restano da verificare",
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
     "eligibility_condition_sources": [
-      "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-      "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
+      "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
     ],
-    "eligibility_condition_status": "compatibilita_documentata",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Da due a quattro enti eleggibili; accordo formale e capofila in Italia, esclusi atenei, enti pubblici ed enti esteri.",
+        "field": "revisione_documentale",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "status": "requisito_documentato_da_verificare"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto di ricerca o anticipazione territoriale con competenze scientifiche e conoscenza del contesto raccomandate.",
+        "field": "revisione_documentale",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "status": "requisito_documentato_da_verificare"
+      },
+      {
+        "category": "territorio",
+        "excerpt": "Competenze scientifiche e territoriali raccomandate, sede operativa nel Nord Ovest preferenziale.",
+        "field": "requirements_excerpt",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "status": "requisito_documentato_da_verificare"
+      }
+    ],
+    "eligibility_specific_unchecked": 3,
     "first_seen": "2026-11-30T17:26:39+00:00",
-    "funded_activities_excerpt": "Sono considerati ammissibili tutti gli oneri direttamente connessi alla realizzazione dell’iniziativa e le spese generali di struttura riferibili al progetto (overhead massimo ammissibile 10% del contributo richiesto). Sono invece escluse le spese derivanti dall’attività ordinaria dell’ente e quelle relative alla realizzazione di opere edilizie o infrastrutturali (comprese quelle di natura digitale non direttamente collegate alla realizzazione del progetto).",
+    "funded_activities_excerpt": "Analisi di scenario, ricerca policy-oriented, mappe di rischio, raccomandazioni e formazione o divulgazione legate ai risultati; spese ordinarie escluse.",
     "funder_id": "sanpaolo",
     "funding_status": "APERTO",
     "id": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche",
     "issuer": "Fondazione Compagnia di San Paolo",
-    "last_seen": "2026-12-02T23:01:52+00:00",
+    "last_seen": "2026-12-02T23:14:24+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "sanpaolo-contributi",
-    "programme_objectives_excerpt": "Il bando intende promuovere la mobilitazione coordinata di competenze multidisciplinari e la costruzione di reti di collaborazione tra soggetti non profit italiani ed esteri: università pubbliche e private, enti pubblici, think tank, enti del terzo settore, organizzazioni internazionali e altri soggetti qualificati, valorizzando la dimensione internazionale quale strumento interpretativo dei cambiamenti in atto.",
+    "programme_objectives_excerpt": "Accrescere capacità di anticipazione, resilienza e innovazione dei territori mediante analisi delle trasformazioni globali.",
     "project_ideas": [
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
@@ -2108,10 +1957,27 @@
     "public_id_aliases": [],
     "relevance": 45,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "Specificazione dei requisiti soggettivi e oggettivi indispensabili per la presentazione di richieste  1. Sono esclusi dall'accesso a contributi da parte della Compagnia di San Paolo - nella forma di erogazione o sovvenzione o qualsivoglia altro contributo a fondo perduto - gl i enti aventi",
+    "requirement_coverage_status": "confronti_documentati",
+    "requirement_evidence_count": 3,
+    "requirements_excerpt": "Massimo 110.000 euro e 75% del budget, cofinanziamento minimo 25%, durata fino a 18 mesi e avvio entro 3 mesi dalla delibera; domanda e allegati in inglese via ROL entro 1 marzo 2027 ore 12; atto formale di collaborazione. Competenze scientifiche e territoriali raccomandate, sede operativa nel Nord Ovest preferenziale.",
     "resolved_url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Da due a quattro enti eleggibili; accordo formale e capofila in Italia, esclusi atenei, enti pubblici ed enti esteri.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
+      },
+      {
+        "category": "cofinanziamento",
+        "excerpt": "Copertura minima del 25% con risorse proprie, partner o altre fonti.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto di ricerca o anticipazione territoriale con competenze scientifiche e conoscenza del contesto raccomandate.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
+      }
+    ],
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
@@ -2297,11 +2163,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-    "deadline_verified_at": "2026-12-02T23:02:36+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:15:14+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:36+00:00",
+    "detail_checked_at": "2026-12-02T23:15:14+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Opera+ non appartiene ai soggetti pubblici cui è riservata la candidatura diretta.",
     "document_policy_attempted": "deec82c6a4acdffdf7d72b0a0d62e7f64b6699813a6eb6ebb521b92a8b3ed3e1",
@@ -2565,11 +2431,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-    "deadline_verified_at": "2026-12-02T23:02:39+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:15:19+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:39+00:00",
+    "detail_checked_at": "2026-12-02T23:15:19+00:00",
     "detail_version": 9,
     "direct_application_blocker": "La candidatura diretta è riservata agli enti pubblici individuati; Opera+ è un'associazione culturale privata.",
     "document_policy_attempted": "ed24323015a1fd1684862aaf391796bd32062a902aa15f3c36d214ff6c4e504d",
@@ -2798,11 +2664,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-30",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "deadline_verified_at": "2026-12-02T23:02:25+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
+    "deadline_verified_at": "2026-12-02T23:14:59+00:00",
+    "detail_attempted_at": "2026-12-02T23:14:24+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:02:25+00:00",
+    "detail_checked_at": "2026-12-02T23:14:59+00:00",
     "detail_version": 9,
     "direct_application_blocker": "La candidatura è riservata agli enti locali piemontesi indicati, non ad associazioni culturali private.",
     "document_policy_attempted": "724b6529da404e9a35d2a4c7fea853ff0b05d77d0525154d6f370aa13db346cb",
@@ -2867,7 +2733,7 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-02T23:01:52+00:00",
+    "last_seen": "2026-12-02T23:14:24+00:00",
     "link_checked_at": "2026-12-02T20:31:22+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2908,474 +2774,6 @@
     "title": "Per saperne di più su Possesso responsabile di animali da compagnia - Finanziamenti ai Comuni",
     "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Il bando CERV-2026-CITIZENS-VALUES NON finanzia direttamente un progetto didattico culturale di un piccolo ente: seleziona intermediari per assegnare e gestire sovvenzioni a terzi, con budget progettuale di 2,5–6 milioni di euro ed esperienza documentata di almeno tre anni nella formazione/capacity building delle OSC e gestione di contributi. Opera+ è stata costituita il 23/04/2026 e dichiara nessuna attività precedente: non ha i requisiti dichiarati per candidarsi come intermediario singolo. Possibile futura partecipazione a bandi a cascata indetti dagli intermediari selezionati, non equivalenti alla presente call.",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 2,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "esperienza_pregressa",
-        "reason": "Nessuna attività precedente dichiarata: verificare se il bando richiede progetti già realizzati o ammette nuovi enti",
-        "requirement": "Intermediario con almeno tre anni di esperienza documentata nel rafforzamento delle organizzazioni della società civile e nella gestione di sovvenzioni.",
-        "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
-        "status": "da_verificare"
-      },
-      {
-        "category": "capacita_operativa",
-        "reason": "Confronto non conclusivo: requisito, profilo o documentazione insufficienti",
-        "requirement": "Capacità di finanziare e assistere organizzazioni terze, non semplice proposta di corso culturale diretto.",
-        "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-11-19",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Non considerare la presente call come sovvenzione diretta per corsi Opera+; monitorare eventuali futuri bandi a cascata degli intermediari finanziati.",
-      "Per consorzi: verificare separatamente requisiti di esperienza aggregata nel documento ufficiale e possibilità di partecipazione, senza assumerla."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "Il bando CERV-2026-CITIZENS-VALUES NON finanzia direttamente un progetto didattico culturale di un piccolo ente: seleziona intermediari per assegnare e gestire sovvenzioni a terzi, con budget progettuale di 2,5–6 milioni di euro ed esperienza documentata di almeno tre anni nella formazione/capacity building delle OSC e gestione di contributi. Opera+ è stata costituita il 23/04/2026 e dichiara nessuna attività precedente: non ha i requisiti dichiarati per candidarsi come intermediario singolo. Possibile futura partecipazione a bandi a cascata indetti dagli intermediari selezionati, non equivalenti alla presente call.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-11-19",
-    "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
-    "beneficiaries_excerpt": "Proponenti: organizzazioni della società civile legalmente costituite UE che operano da intermediari; devono dimostrare almeno 3 anni di esperienza comprovata nel capacity building delle OSC e esperienza recente nella gestione di sovvenzioni. Le OSC locali possono essere eventuali destinatarie di bandi a cascata successivi, non richiedenti diretti della presente call.",
-    "beneficiaries_source": "https://infobandi.csvnet.it/supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue/?utm_source=rss&utm_medium=rss&utm_campaign=supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue",
-    "catalog_fingerprint": "7782d151e36f6cc3ad65250ee81fdc97e3f9b8ebbbb532ddefa50f86afd7b9f5",
-    "catalog_tracking_version": 3,
-    "catalog_updated_at": "2026-11-18T20:25:45+00:00",
-    "closure_confirmed": false,
-    "deadline": "2027-02-24",
-    "deadline_source": "https://www.fundingprogrammesportal.gov.cy/en/call/cerv-2026-citizens-values-en-2026/",
-    "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:03:43+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue/?utm_source=rss&utm_medium=rss&utm_campaign=supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue"
-      },
-      {
-        "label": "Fonte ufficiale della verifica",
-        "url": "https://www.fundingprogrammesportal.gov.cy/en/call/cerv-2026-citizens-values-en-2026/"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "esperienza_pregressa",
-        "excerpt": "Intermediario con almeno tre anni di esperienza documentata nel rafforzamento delle organizzazioni della società civile e nella gestione di sovvenzioni.",
-        "field": "revisione_documentale",
-        "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
-        "status": "requisito_documentato_da_verificare"
-      },
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Capacità di finanziare e assistere organizzazioni terze, non semplice proposta di corso culturale diretto.",
-        "field": "revisione_documentale",
-        "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 2,
-    "first_seen": "2026-11-16T18:50:43+00:00",
-    "funded_activities_excerpt": "Obbligatori sia sostegno finanziario a terze OSC, con selezione/assegnazione/monitoraggio dei contributi, sia capacity building. Progetti intermediari da 2,5 a 6 milioni euro, durata 36–48 mesi.",
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue/?utm_source=rss&utm_medium=rss&utm_campaign=supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-23T16:29:17+00:00",
-    "link_checked_at": "2026-11-16T19:29:54+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opening_date": "2026-10-27",
-    "opening_evidence": "https://www.fundingprogrammesportal.gov.cy/en/call/cerv-2026-citizens-values-en-2026/",
-    "opportunity_type": "non classificato",
-    "programme_objectives_excerpt": "Rafforzare organizzazioni della società civile a tutela dei valori UE attraverso intermediari che finanziano e accompagnano terzi.",
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
-      "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 149,
-    "public_id_aliases": [],
-    "relevance": 40,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 2,
-    "requirements_excerpt": "CERV-2026-CITIZENS-VALUES: esperienza recente di almeno 3 anni nella capacità di rafforzare OSC e dimostrata esperienza nella gestione e assegnazione di contributi; finanziamento 2,5–6 milioni euro; sostegno finanziario a terzi obbligatorio.",
-    "resolved_url": "https://infobandi.csvnet.it/supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue/?utm_source=rss&utm_medium=rss&utm_campaign=supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue",
-    "reviewed_official_at": "2026-11-17",
-    "reviewed_official_basis": "official_active_application_window",
-    "reviewed_requirements": [
-      {
-        "category": "esperienza_pregressa",
-        "excerpt": "Intermediario con almeno tre anni di esperienza documentata nel rafforzamento delle organizzazioni della società civile e nella gestione di sovvenzioni.",
-        "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES"
-      },
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Capacità di finanziare e assistere organizzazioni terze, non semplice proposta di corso culturale diretto.",
-        "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES"
-      }
-    ],
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda); Coerenza con contenuti culturali digitali (titolo).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "Apertura dichiarata da ente o portale istituzionale; verifica valida per periodo limitato",
-    "status_evidence": "https://www.fundingprogrammesportal.gov.cy/en/call/cerv-2026-citizens-values-en-2026/",
-    "themes": [
-      "innovazione e contenuti digitali"
-    ],
-    "title": "Supporto a organizzazioni della società civile per promuovere i valori dell’UE Il bando intende selezionare un numero limitato di intermediari negli Stati membri dell’UE, in grado di rafforzare le capacità di un ampio nu",
-    "type_reason": "Informazioni insufficienti per determinare la tipologia",
-    "url": "https://infobandi.csvnet.it/supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue/?utm_source=rss&utm_medium=rss&utm_campaign=supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali ",
-    "adequacy_verification_flags": [
-      "candidatura_diretta_non_dimostrata"
-    ],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 0,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-11-19",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Per Opera+ verificare solo un eventuale contributo progettuale non da capofila presso un ente idoneo con manifestazione quinquennale.",
-      "Non usare l'eventuale pertinenza di opera lirica storica per inferire automaticamente una rievocazione storica ammissibile.",
-      "La scheda del portale aggregatore non sostituisce il bando ministeriale; candidatura autonoma non praticabile sulla base dei requisiti documentati."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "Il Fondo Nazionale per la Rievocazione Storica finanzia manifestazioni di rievocazione storica continuative da almeno cinque anni e specifici enti il cui scopo statutario sia la tutela e la trasmissione della memoria storica. Opera+ è nata nel 2026, senza eventi pregressi, e i corsi lirici non sono rievocazioni storiche quinquennali: la precedente MEDIA non era motivata. Un eventuale ruolo non principale in un evento organizzato da un ente idoneo richiederebbe verifica separata.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-11-19",
-    "assessment_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
-    "beneficiaries_excerpt": "Enti locali, soggetti pubblici e specifici enti di rievocazione storica, tra cui APS, ONLUS e fondazioni con finalità statutarie di tutela e trasmissione della memoria storica.",
-    "beneficiaries_source": "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/?utm_source=rss&utm_medium=rss&utm_campaign=bando-2027-del-fondo-nazionale-per-la-rievocazione-storica",
-    "closure_confirmed": false,
-    "deadline": "2027-01-31",
-    "deadline_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
-    "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:03:43+00:00",
-    "detail_version": 9,
-    "direct_application_blocker": "Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali documentati.",
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/?utm_source=rss&utm_medium=rss&utm_campaign=bando-2027-del-fondo-nazionale-per-la-rievocazione-storica"
-      },
-      {
-        "label": "Fonte ufficiale della verifica",
-        "url": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
-    "first_seen": "2026-11-18T15:25:49+00:00",
-    "funded_activities_excerpt": "Manifestazioni di rievocazione storica realizzate con continuità da almeno cinque anni.",
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/?utm_source=rss&utm_medium=rss&utm_campaign=bando-2027-del-fondo-nazionale-per-la-rievocazione-storica",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-29T14:33:41+00:00",
-    "link_checked_at": "2026-11-18T15:25:49+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opening_date": "2026-11-03",
-    "opening_evidence": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
-    "opportunity_type": "non classificato",
-    "programme_objectives_excerpt": "Sostegno al Fondo Nazionale per la Rievocazione Storica, disciplina del D.M. 20 marzo 2025 n. 75.",
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 254,
-    "public_id_aliases": [],
-    "relevance": 20,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "ostacolo_documentato",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "Piattaforma DOS-Cultura fino alle ore 16:00 del 31 gennaio 2027; dimostrare manifestazioni continuative da almeno cinque anni, soggetto giuridico/forma ammessa e documentazione secondo D.M. 75/2025.",
-    "resolved_url": "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/?utm_source=rss&utm_medium=rss&utm_campaign=bando-2027-del-fondo-nazionale-per-la-rievocazione-storica",
-    "reviewed_official_at": "2026-11-17",
-    "reviewed_official_basis": "official_active_application_window",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "Apertura dichiarata da ente o portale istituzionale; verifica valida per periodo limitato",
-    "status_evidence": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
-    "themes": [],
-    "title": "Bando 2027 del “Fondo Nazionale per la rievocazione storica” Il Fondo, con una dotazione di 2 milioni di euro, finanzia manifestazioni che ricostruiscono eventi storici significativi presentati da enti locali, soggetti p",
-    "type_reason": "Informazioni insufficienti per determinare la tipologia",
-    "url": "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/?utm_source=rss&utm_medium=rss&utm_campaign=bando-2027-del-fondo-nazionale-per-la-rievocazione-storica",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "L'iniziativa JUST-2027-JTRA finanzia formazione transnazionale di professionisti della giustizia sulle norme UE. Non riguarda la divulgazione musicale o i corsi sull'opera.",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 2,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "capacita_operativa",
-        "reason": "Confronto non conclusivo: requisito, profilo o documentazione insufficienti",
-        "requirement": "Progetto di formazione transnazionale di professionisti della giustizia in diritto civile, penale o diritti fondamentali dell'Unione.",
-        "source": "https://european-training-platform.e-justice.europa.eu/about-platform",
-        "status": "da_verificare"
-      },
-      {
-        "category": "partenariato",
-        "reason": "Disponibilità dichiarata al partenariato, ma partner e accordi idonei non ancora confermati",
-        "requirement": "Verificare soggetti idonei, ruoli e rete transnazionale nel bando JUST-2027-JTRA, non assumere che un generico corso online sia ammissibile.",
-        "source": "https://european-training-platform.e-justice.europa.eu/about-platform",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-11-19",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://european-training-platform.e-justice.europa.eu/about-platform",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Il portale ufficiale descrive la finalità transnazionale della formazione dei professionisti della giustizia, ma non documenta integralmente le condizioni giuridiche degli enti ammessi: consultare il documento JUST-2027-JTRA prima di giudicare la candidatura.",
-      "Un corso sull'opera non è formazione giudiziaria."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "L'iniziativa JUST-2027-JTRA finanzia formazione transnazionale di professionisti della giustizia sulle norme UE. Non riguarda la divulgazione musicale o i corsi sull'opera.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-11-19",
-    "assessment_source": "https://european-training-platform.e-justice.europa.eu/about-platform",
-    "beneficiaries_excerpt": "La fonte consultata non chiarisce qui tutti i requisiti giuridici dei candidati.",
-    "beneficiaries_source": null,
-    "closure_confirmed": false,
-    "deadline": "2027-03-04",
-    "deadline_source": "https://european-training-platform.e-justice.europa.eu/about-platform",
-    "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:03:44+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/?utm_source=rss&utm_medium=rss&utm_campaign=bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia"
-      },
-      {
-        "label": "Fonte ufficiale della verifica",
-        "url": "https://european-training-platform.e-justice.europa.eu/about-platform"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Controllare se il partenariato è obbligatorio e con quali caratteristiche",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://european-training-platform.e-justice.europa.eu/about-platform"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto di formazione transnazionale di professionisti della giustizia in diritto civile, penale o diritti fondamentali dell'Unione.",
-        "field": "revisione_documentale",
-        "source": "https://european-training-platform.e-justice.europa.eu/about-platform",
-        "status": "requisito_documentato_da_verificare"
-      },
-      {
-        "category": "partenariato",
-        "excerpt": "Verificare soggetti idonei, ruoli e rete transnazionale nel bando JUST-2027-JTRA, non assumere che un generico corso online sia ammissibile.",
-        "field": "revisione_documentale",
-        "source": "https://european-training-platform.e-justice.europa.eu/about-platform",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 2,
-    "first_seen": "2026-11-16T18:50:43+00:00",
-    "funded_activities_excerpt": "Progetti transnazionali di formazione di professionisti del diritto e strumenti per enti formatori.",
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/?utm_source=rss&utm_medium=rss&utm_campaign=bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-29T14:33:41+00:00",
-    "link_checked_at": "2026-11-16T19:13:14+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opening_date": "2026-10-28",
-    "opening_evidence": "https://european-training-platform.e-justice.europa.eu/about-platform",
-    "opportunity_type": "finanziamento potenziale",
-    "programme_objectives_excerpt": "Formazione giudiziaria UE, diritto civile e penale e diritti fondamentali.",
-    "project_ideas": [
-      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
-      "Progetti culturali con scuole, teatri, enti locali o altri partner"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 145,
-    "public_id_aliases": [],
-    "relevance": 45,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 2,
-    "requirements_excerpt": "Proposta coerente con la formazione giudiziaria transnazionale; scadenza 4 marzo 2027.",
-    "resolved_url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/?utm_source=rss&utm_medium=rss&utm_campaign=bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia",
-    "reviewed_official_at": "2026-11-17",
-    "reviewed_official_basis": "official_active_application_window",
-    "reviewed_requirements": [
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto di formazione transnazionale di professionisti della giustizia in diritto civile, penale o diritti fondamentali dell'Unione.",
-        "source": "https://european-training-platform.e-justice.europa.eu/about-platform"
-      },
-      {
-        "category": "partenariato",
-        "excerpt": "Verificare soggetti idonei, ruoli e rete transnazionale nel bando JUST-2027-JTRA, non assumere che un generico corso online sia ammissibile.",
-        "source": "https://european-training-platform.e-justice.europa.eu/about-platform"
-      }
-    ],
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con partecipazione territoriale e inclusione (contenuto della scheda); Possibilità progettuale in partenariato (contenuto della scheda).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "Apertura dichiarata da ente o portale istituzionale; verifica valida per periodo limitato",
-    "status_evidence": "https://european-training-platform.e-justice.europa.eu/about-platform",
-    "themes": [
-      "formazione e giovani"
-    ],
-    "title": "Bando per attività formative rivolte ai professionisti della giustizia Il bando è dedicato al sostegno di progetti per la formazione dei professionisti della giustizia in materia di diritto civile, diritto penale e dirit",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/?utm_source=rss&utm_medium=rss&utm_campaign=bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia",
     "verified": false
   }
 ]
