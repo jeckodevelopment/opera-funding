@@ -61,7 +61,7 @@
       "https://www.erasmusplus.it/wp-content/uploads/2026/10/PUB_PERVENUTI_120_1_2026_ADU_1791880507886.pdf",
       "https://www.erasmusplus.it/wp-content/uploads/2026/08/PUB_Esiti_delle_candidature_121_1_ADU_2026_.pdf"
     ],
-    "note": "Prima pagina di entrambi i PDF ufficiali verificata: elenchi di candidature ed esiti, non avvisi di candidatura.",
+    "note": "Prima pagina di entrambi i PDF ufficiali verificata: elenchi di candidature ed esiti, non avvisi di candidatura. Ricontrollo PDF KA121 p. 1: usare intestazioni brevi e indipendenti dall'ordine delle colonne; nessuna modifica alle condizioni di candidatura.",
     "outcome_signatures": {
       "https://www.erasmusplus.it/wp-content/uploads/2026/10/PUB_PERVENUTI_120_1_2026_ADU_1791880507886.pdf": [
         "candidature pervenute alla scadenza",
@@ -71,8 +71,8 @@
       ],
       "https://www.erasmusplus.it/wp-content/uploads/2026/08/PUB_Esiti_delle_candidature_121_1_ADU_2026_.pdf": [
         "esiti azione chiave 1",
+        "ka121-adu",
         "codice progetto",
-        "tipologia accreditamento",
         "contributo"
       ]
     }
@@ -95,7 +95,15 @@
       "https://www.fondazionecrt.it/wp-content/uploads/2021/12/bando-talenti-per-la-comunita-2021.pdf",
       "https://www.fondazionecrt.it/wp-content/uploads/2021/10/2022-tpc-elenco-40-selezionati-def.pdf"
     ],
-    "note": "Ordine da etichette ufficiali: bando prima dell'elenco candidati. Elenco non recuperato durante questa revisione."
+    "note": "Pagina ufficiale: corso gratuito per operatori di comunità. PDF esiti, p. 1 consultata: elenco dei candidati ammessi, non bando; verificare firme correnti.",
+    "outcome_signatures": {
+      "https://www.fondazionecrt.it/wp-content/uploads/2021/10/2022-tpc-elenco-40-selezionati-def.pdf": [
+        "elenco dei candidati ammessi a partecipare",
+        "talenti per la comunità",
+        "nome",
+        "cognome"
+      ]
+    }
   },
   {
     "page": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
@@ -382,5 +390,45 @@
       "https://fpct.it/wp-content/uploads/2025/02/Prot.844.2025_Esiti_Manifestazione_Interesse_Logo_verso_Torino_2033.pdf"
     ],
     "note": "Indice e archivio ufficiale: percorsi con scuole per co-creazione del logo. Esito senza testo e allegati non accessibili conservati."
+  },
+  {
+    "page": "https://bandi.comune.torino.it/avviso/invito-presentare-progetti-iniziative-varie-anno-2027-circoscrizione-7",
+    "public_id": 8,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/13_Avviso_Eventi_Culturali_2027.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/DD-6059-2026.pdf"
+    ],
+    "note": "Pagina ufficiale: 17 avvisi tematici; il tredicesimo è Eventi culturali 2027, verificato alle sezioni 1-5. Priorità alla specifica procedura culturale e all'atto di approvazione; non assimilare gli altri temi agli stessi requisiti."
+  },
+  {
+    "page": "https://bandi.comune.torino.it/avviso/terzo-avviso-pubblico-concessione-lerogazione-contributi-ordinari-altri-benefici-economici",
+    "public_id": 11,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/DD_proroga_termine_Terzo_Avviso.pdf"
+    ],
+    "note": "Avviso operativo pp. 1-3 consultato; proroga al 19 ottobre 2026 indicata nella pagina ufficiale. Distinguere oggetto e beneficiari dalla mera proroga."
+  },
+  {
+    "page": "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-2027",
+    "public_id": 9,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4573/Linee_Guida_2027.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4573/DELCI7-55-2026.pdf"
+    ],
+    "note": "Pagina ufficiale: indirizzi programmatici, rimando agli avvisi specifici. Non è un autonomo sportello."
+  },
+  {
+    "page": "https://spettacolo.cultura.gov.it/contributi-fnsv-fondo-nazionale-per-lo-spettacolo-dal-vivo/",
+    "public_id": 170,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2025/01/D.M.-23-dicembre-2024-n.-463.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/02/DM-25-ottobre-2021-FUS-2022-2024-e-modifiche-al-DM-27-luglio-2017.pdf"
+    ],
+    "note": "Pagina normativa MiC: dare precedenza al decreto del triennio 2025-2027 e al precedente triennio. Contenuto del decreto non verificato in questa sessione; mantenere gli errori dei PDF storici."
   }
 ]

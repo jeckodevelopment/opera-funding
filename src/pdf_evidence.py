@@ -207,7 +207,15 @@ def merge_document_observations(previous, current):
     observed={d["url"]:d for d in fresh.get(diagnostic_key) or []
               if isinstance(d,dict) and d.get("url")}
     diagnostics.update(observed)
-    discrepancies=list(fresh.get(discrepancy_key) or [])
+    def pair_key(d):
+        return (d.get("field"),frozenset((d.get("first_source"),d.get("other_source"))))
+
+    discrepancies=[]
+    keys=set()
+    for d in fresh.get(discrepancy_key) or []:
+        if isinstance(d,dict) and pair_key(d) not in keys:
+            discrepancies.append(d)
+            keys.add(pair_key(d))
     for d in old.get(discrepancy_key) or []:
         if not isinstance(d,dict):
             continue
@@ -227,8 +235,9 @@ def merge_document_observations(previous, current):
             and primary.get("status")=="evidenze_estratte"
             and field in (primary.get("fields") or [])
             for primary,form in ((first,other),(other,first))))
-        if not compared and not form_compared and d not in discrepancies:
+        if not compared and not form_compared and pair_key(d) not in keys:
             discrepancies.append(d)
+            keys.add(pair_key(d))
     result={}
     if diagnostics or diagnostic_key in old or diagnostic_key in fresh:
         result[diagnostic_key]=list(diagnostics.values())
