@@ -2446,13 +2446,13 @@
     "source_id": "piemonte",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
     "evidence_url": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
-    "reviewed_at": "2026-12-02",
+    "reviewed_at": "2026-12-03",
     "assessment_label": "BASSA AFFINITÀ",
     "assessment_reason": "Possibile coerenza culturale in collaborazione con un ecomuseo, ma la domanda è riservata al gestore riconosciuto; non presumere tale ruolo per Opera+.",
     "programme_objectives_excerpt": "Sostenere la gestione e valorizzazione del patrimonio materiale e immateriale degli ecomusei regionali.",
     "funded_activities_excerpt": "Programmi annuali di gestione e valorizzazione partecipata del patrimonio, con attività culturali, educative e inclusive nel territorio.",
     "beneficiaries_excerpt": "Gestori pubblici o privati senza scopo di lucro degli ecomusei piemontesi riconosciuti ai sensi della normativa regionale.",
-    "requirements_excerpt": "Programma 2026 di almeno 6.000 euro; copertura con risorse ulteriori almeno 50%; richiesta da 3.000 a 50.000 euro; accordi formalizzati con eventuali attuatori; domanda PEC entro 5 ottobre 2026.",
+    "requirements_excerpt": "Programma 2026 di almeno 6.000 euro; copertura con risorse ulteriori almeno 50%; richiesta da 3.000 a 50.000 euro; accordi formalizzati con eventuali attuatori; domanda PEC entro 5 ottobre 2026. Per i gestori privati l'integrazione 2026 prevista è dell'1,79% entro il limite del 2% e delle risorse disponibili (avviso p. 3).",
     "assessment_gaps": [
       "Verificare eventuale ruolo con gestore riconosciuto; consultati §§3–4 del bando, non tutti gli allegati."
     ],
@@ -2505,15 +2505,16 @@
     "source_id": "piemonte",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
     "evidence_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-    "reviewed_at": "2026-12-02",
+    "reviewed_at": "2026-12-03",
     "assessment_label": "BASSA AFFINITÀ",
     "assessment_reason": "Possibile interesse solo nell'ambito di un progetto di inclusione lavorativa con ente pubblico e soggetto attuatore idoneo; un corso culturale autonomo non costituisce il PPU.",
     "programme_objectives_excerpt": "Favorire l'inserimento lavorativo temporaneo delle persone disoccupate e l'inclusione sociale.",
-    "funded_activities_excerpt": "Esperienze lavorative retribuite in attività di interesse collettivo, realizzate da enti pubblici in partenariato con imprese private che assumono i partecipanti a tempo determinato.",
+    "funded_activities_excerpt": "Esperienze lavorative retribuite in attività di interesse collettivo, realizzate da enti pubblici in partenariato con imprese private che assumono i partecipanti a tempo determinato. Il §2.3 include valorizzazione del patrimonio culturale e artistico, anche archivi e beni librari, e digitalizzazione della PA; gli interventi devono essere straordinari e temporanei.",
     "beneficiaries_excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi che rientrano nella definizione di amministrazione pubblica.",
     "requirements_excerpt": "Candidatura telematica dell'ente pubblico; progetto con partenariato e inserimenti lavorativi; seconda finestra prorogata al 18 dicembre 2026 ore 16.",
     "assessment_gaps": [
-      "Non presumere ammissibilità come soggetto attuatore; verificare il testo integrale e le regole del partenariato."
+      "Non presumere ammissibilità come soggetto attuatore; verificare il testo integrale e le regole del partenariato.",
+      "Ambito culturale esplicitamente ammesso (§2.3), ma non finanziamento di un corso autonomo. La DD 529 proroga il termine e lascia invariate le altre disposizioni della DD 460 e allegati."
     ],
     "direct_application_blocker": "La candidatura diretta è riservata agli enti pubblici individuati; Opera+ è un'associazione culturale privata.",
     "reviewed_requirements": [
@@ -2525,7 +2526,7 @@
     ],
     "reviewed_field_sources": {
       "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
       "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
       "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0"
     }
@@ -2535,15 +2536,16 @@
     "source_id": "piemonte",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
     "evidence_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-    "reviewed_at": "2026-12-02",
+    "reviewed_at": "2026-12-03",
     "assessment_label": "BASSA AFFINITÀ",
     "assessment_reason": "L'inclusione culturale può essere approfondita solo in un progetto di inserimento lavorativo con soggetti abilitati; non è finanziamento di un corso autonomo.",
     "programme_objectives_excerpt": "Favorire l'inclusione sociale e lavorativa delle persone disoccupate con disabilità.",
-    "funded_activities_excerpt": "Esperienze di lavoro temporaneo retribuite in attività collettive, presso imprese partner degli enti pubblici che assumono i partecipanti a tempo determinato.",
+    "funded_activities_excerpt": "Esperienze di lavoro temporaneo retribuite in attività collettive, presso imprese partner degli enti pubblici che assumono i partecipanti a tempo determinato. Il §2.3 include valorizzazione del patrimonio culturale e artistico, anche archivi e beni librari, e digitalizzazione della PA; gli interventi devono essere straordinari e temporanei.",
     "beneficiaries_excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi qualificati come amministrazioni pubbliche.",
     "requirements_excerpt": "Progetto con ente pubblico e impresa partner, candidatura telematica; seconda finestra prorogata al 18 dicembre 2026 ore 16.",
     "assessment_gaps": [
-      "Non presumere ammissibilità come soggetto attuatore; verificare il testo integrale e le regole del partenariato."
+      "Non presumere ammissibilità come soggetto attuatore; verificare il testo integrale e le regole del partenariato.",
+      "Ambito culturale esplicitamente ammesso (§2.3), ma non finanziamento di un corso autonomo. La DD 529 proroga il termine e lascia invariate le altre disposizioni della DD 460 e allegati."
     ],
     "direct_application_blocker": "Opera+ non appartiene ai soggetti pubblici cui è riservata la candidatura diretta.",
     "reviewed_requirements": [
@@ -2555,7 +2557,7 @@
     ],
     "reviewed_field_sources": {
       "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
       "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
       "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita"
     }
@@ -2565,13 +2567,13 @@
     "source_id": "piemonte",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "evidence_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "reviewed_at": "2026-12-02",
+    "reviewed_at": "2026-12-03",
     "assessment_label": "BASSA AFFINITÀ",
     "assessment_reason": "L'educazione al benessere animale non coincide con la missione lirica; non risulta un progetto specifico di Opera+.",
     "programme_objectives_excerpt": "Promuovere il possesso responsabile di animali da compagnia e il benessere animale.",
     "funded_activities_excerpt": "Campagne educative e informative sulla relazione uomo-animale, adozioni responsabili, prevenzione del randagismo e del maltrattamento.",
     "beneficiaries_excerpt": "Enti locali piemontesi singoli o associati, escluse Province, Città metropolitana di Torino e beneficiari della misura analoga 2025 indicati nell'avviso.",
-    "requirements_excerpt": "Istanza con progetto, quadro economico, modulo A firmato digitalmente e avallo ASL competente; chiusura 30 ottobre 2026.",
+    "requirements_excerpt": "Istanza con progetto, quadro economico, modulo A firmato digitalmente e avallo ASL competente; chiusura 30 ottobre 2026. Progetto di almeno 5.000 euro, cofinanziamento minimo 20%, contributo massimo 80% e comunque non oltre 5.000 euro; confermati dalla DD 1912 del 2 dicembre 2026, pp. 1–2.",
     "assessment_gaps": [
       "Pagina istituzionale consultata; conservare i limiti documentali e verificare integralmente gli allegati applicabili."
     ],
@@ -2587,7 +2589,7 @@
       "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
       "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
       "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-      "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni"
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A22_1912_2026%20-Possesso%20responsabile%20dei%20cani.pdf"
     }
   },
   {

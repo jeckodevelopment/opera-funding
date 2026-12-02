@@ -566,13 +566,42 @@
       "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata. Riesame 3 dicembre: decisioni puntuali sui passaggi osservati; conferma condizionata alla nuova acquisizione.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf": "7ec78149b50f595f5a5161cd3ed44a6647e2d2e36b5fa1b9f9675030d11eaad9",
+          "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf": "4a716793b6d011314b0e8fb2b59e30d2a36ed2f2e72317120d6ab537d3e4027c"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "I due estratti richiamano lo stesso regolamento UE 2021/2115 e gli obblighi di informazione, pubblicità e visibilità; differiscono per interruzione di pagina e intestazione dell'atto. La proroga non annulla tali obblighi."
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf": "cd5ab8d178bc79a457db698aea1f5fbe035c96fe28bb942ac9f38b210c25f63d",
+          "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf": "4d7fdb4ee5b3fa9507a9f195e67cee3b3ab7b4048b756aa5213594f5ee22dda1"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "La graduatoria provvisoria descrive il punteggio minimo e le domande già presentate; la proroga richiama obiettivi amministrativi della Giunta prima del dispositivo. Non sono finalità concorrenti della misura, né una nuova finestra di domanda."
+      },
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf": "f824d5775046a80901b2440648e62ba359288cfd0a73e79a96cacfa941227085",
+          "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf": "0ccbd2348e1f68533949ed64554d09cfff3dc6f1bd59edd7da417beb29013961"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "I due estratti richiamano lo stesso regolamento UE 2021/2115 e gli obblighi di informazione, pubblicità e visibilità; differiscono per interruzione di pagina e intestazione dell'atto. La proroga non annulla tali obblighi."
+      }
     ]
   },
   {
@@ -583,12 +612,50 @@
       "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
       "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata. Riesame 3 dicembre: decisioni puntuali sui passaggi osservati; conferma condizionata alla nuova acquisizione.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
       "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
       "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf": "7b804f56da07f9c7911245a10b427d5eb8b15d02f4ee91796c36d1f467eff84a",
+          "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf": "b604b248092437445270c541142b818a98c3711fcd256d0d7355c73bb99a1fcd"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'atto di concessione attesta gli adempimenti sugli aiuti di Stato e i codici COR; l'atto di approvazione ne descrive il presupposto legale. Nessuna deroga al regime de minimis."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf": "07379f30393722af91db2a7ba4e3ba7149acc4a63a5f3d34d1eeabf1e7b0665e",
+          "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf": "1a600e6a169bd0de2e34d39ed5b722d26e18398afb535f5e6bbf80070b8bbf5b"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'atto di concessione attesta CUP e regolarità contributiva dei soggetti già istruiti; l'atto di approvazione richiama la registrazione RNA e il regime de minimis. Non sono definizioni concorrenti dei richiedenti."
+      },
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf": "af2527d94d92c6caa451bb3445da2053547364d0e4a729f115eebe2a20ba4da0",
+          "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf": "b604b248092437445270c541142b818a98c3711fcd256d0d7355c73bb99a1fcd"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'allegato operativo definisce anzianità e periodicità della pubblicazione; l'atto di approvazione tratta registrazione RNA e codici COR. Condizioni di natura distinta, entrambe applicabili."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf": "55ac2add30b76e0bf71f1e410ab040659fc8ac4001657db4a1b6b29906755d08",
+          "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf": "1a600e6a169bd0de2e34d39ed5b722d26e18398afb535f5e6bbf80070b8bbf5b"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'allegato operativo identifica operatori editoriali, iscrizione ROC e struttura minima; l'atto di approvazione tratta registrazione e aiuti de minimis, senza sostituire i requisiti soggettivi."
+      }
     ]
   },
   {
@@ -599,13 +666,42 @@
       "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata. Riesame 3 dicembre: decisioni puntuali sui passaggi osservati; conferma condizionata alla nuova acquisizione.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf",
       "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf",
       "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf": "c971ba7c051e3123a2f2827beb6d12115de521317ae8d7fcf985693f1db6fc20",
+          "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf": "18b57e8c2050e2971fa74d3e0ecb12e3f83e7194312017fe988e07bc946f234e"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Tabelle di esito distinte per gestori pubblici e privati: elenchi di beneficiari effettivi differenti per definizione, non condizioni alternative di ammissibilità."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf": "a757356c5bd38e7f3601e0f022fb5b829e56ee970f7269c77246940c11a83235",
+          "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf": "ef47d19082dbfcc60b2f2f7546d8e468efe33e72eabbc1e67695e913a0aa4570"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Avviso e determinazione richiamano la stessa DGR 5-902/2025: 2% è il limite massimo subordinato alle risorse. L'avviso, p. 3, quantifica espressamente l'integrazione effettiva per il 2026 all'1,79% (2.416,50 euro). Conservare il limite del 2%, non presentarlo come importo garantito."
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf": "cb554a0285c87cb1d9e0a7958eba31ff886319630a3b5dbd2c942dc17e7e34e3",
+          "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf": "5a51981be1519d4f0a6c0d77599afb7a31111fc305c09081be6dfb6f65c82cff"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "La premessa dell'avviso descrive patrimonio e storia locale; l'atto di approvazione sviluppa la stessa finalità in termini di sostenibilità e partecipazione delle comunità."
+      }
     ]
   },
   {
@@ -616,12 +712,68 @@
       "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata. Riesame 3 dicembre: decisioni puntuali sui passaggi osservati; conferma condizionata alla nuova acquisizione.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf": "bf52be430cd13d06699aded3dca2b90116e8911c1490dc6ac6c272ea3a2566bc",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf": "04637e7dc0665dbac06bd62ab4e191efa545214e4ebd34922ccef4e32455313b"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "La proroga motiva il tempo necessario agli accordi di partenariato; la DD 460 approva la seconda finestra e le modifiche. La DD 529 p. 2 lascia espressamente invariate le altre disposizioni della DD 460 e allegati."
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf": "83aba8017e6eaf7f3335166490343353f3e96818a19e8a7e87557692739cec9a",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf": "c95213b4f5e991e88001254209472908232ac41e313309d081a59420ca1777ad"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "La proroga motiva la maggiore partecipazione e qualità dei progetti, la DD 460 richiama le due misure e i fondi di riferimento; non cambia la finalità di inserimento lavorativo."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf": "5ccbbfe6ecb9a0b4eea24a0dd9df588e665af0093501de5982c25b106799072c",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf": "ac8bd6b0eebcc65badae5fb874a69ad599913f785061100421f1f0f9d114c7ba"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Entrambi sono richiami procedurali ai potenziali beneficiari e alle finestre; non definiscono categorie di richiedenti alternative. Rimangono le categorie dell'avviso e le condizioni della DD 460."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf": "1a5f905aba0b9b444203e952ce123656982d21299f71b6204626938b74d96a0e",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf": "5ccbbfe6ecb9a0b4eea24a0dd9df588e665af0093501de5982c25b106799072c"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'estrazione dal bando ha intercettato l'indice, non il testo del paragrafo 4; la proroga motiva le difficoltà degli enti. La pagina istituzionale identifica i soggetti pubblici richiedenti e il bando conserva la distinzione tra proponenti e destinatari."
+      },
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf": "9cd26a54a72390912454b5e8e214bc576a3479e0c074a0cf546afd124f5ceb8c",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf": "bf52be430cd13d06699aded3dca2b90116e8911c1490dc6ac6c272ea3a2566bc"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il primo passaggio è il frontespizio con segnaposto della determina originaria, non un requisito; la DD 529 motiva la proroga per gli accordi di partenariato. Restano applicabili il testo collegato dalla pagina ufficiale e la DD 460."
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf": "7494a3651b80a8dc70f4639117ba011fbffb85eff25a8e38f648f287cc8b3792",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf": "83aba8017e6eaf7f3335166490343353f3e96818a19e8a7e87557692739cec9a"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'estratto dal bando è l'indice del capitolo 2; la proroga ne richiama le finalità senza modificarle. Il paragrafo 2.2 a p. 5 conferma inserimento lavorativo e contrasto alla disoccupazione."
+      }
     ]
   },
   {
@@ -632,12 +784,68 @@
       "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata. Riesame 3 dicembre: decisioni puntuali sui passaggi osservati; conferma condizionata alla nuova acquisizione.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf": "bf52be430cd13d06699aded3dca2b90116e8911c1490dc6ac6c272ea3a2566bc",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf": "04637e7dc0665dbac06bd62ab4e191efa545214e4ebd34922ccef4e32455313b"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "La proroga motiva il tempo necessario agli accordi di partenariato; la DD 460 approva la seconda finestra e le modifiche. La DD 529 p. 2 lascia espressamente invariate le altre disposizioni della DD 460 e allegati."
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf": "83aba8017e6eaf7f3335166490343353f3e96818a19e8a7e87557692739cec9a",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf": "c95213b4f5e991e88001254209472908232ac41e313309d081a59420ca1777ad"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "La proroga motiva la maggiore partecipazione e qualità dei progetti, la DD 460 richiama le due misure e i fondi di riferimento; non cambia la finalità di inserimento lavorativo."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf": "5ccbbfe6ecb9a0b4eea24a0dd9df588e665af0093501de5982c25b106799072c",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf": "ac8bd6b0eebcc65badae5fb874a69ad599913f785061100421f1f0f9d114c7ba"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Entrambi sono richiami procedurali ai potenziali beneficiari e alle finestre; non definiscono categorie di richiedenti alternative. Rimangono le categorie dell'avviso e le condizioni della DD 460."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf": "80831f351ce64f782acd7797d9c7efcbb4c874440922936b3b6ff8fa2c8527f5",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf": "5ccbbfe6ecb9a0b4eea24a0dd9df588e665af0093501de5982c25b106799072c"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'estrazione dal bando ha intercettato l'indice, non il testo del paragrafo 4; la proroga motiva le difficoltà degli enti. La pagina istituzionale identifica i soggetti pubblici richiedenti e il bando conserva la distinzione tra proponenti e destinatari."
+      },
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf": "0d10e3a6351bf91b970997d76b95ee415d98027c3c8f7987487ad91a09342a41",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf": "bf52be430cd13d06699aded3dca2b90116e8911c1490dc6ac6c272ea3a2566bc"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il bando definisce la realizzazione di PPU tramite partenariati pubblico-privati; la proroga cita il tempo necessario a formalizzare gli accordi. I due passaggi sono complementari."
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf": "151a00403ec0a061432b94646504a1fb06a065dab316e7e5b97e63e0b80f9a7e",
+          "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf": "83aba8017e6eaf7f3335166490343353f3e96818a19e8a7e87557692739cec9a"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'estratto dal bando è l'indice del capitolo 2; la proroga ne richiama le finalità senza modificarle. Il paragrafo 2.2 a p. 5 conferma inserimento lavorativo e contrasto alla disoccupazione."
+      }
     ]
   },
   {
@@ -648,12 +856,40 @@
       "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
     ],
-    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata.",
+    "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale. Acquisire gli estratti delle coppie già diagnosticate entro la quota ordinaria; nessuna decisione di equivalenza senza evidenza osservata. Riesame 3 dicembre: decisioni puntuali sui passaggi osservati; conferma condizionata alla nuova acquisizione. Allegato A della DD 1912/2026 verificato visivamente: elenco istanze ammesse, non requisiti; riconoscere solo se le firme testuali sono presenti nella nuova lettura.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf",
       "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
-    ]
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf": "4d8179fa9c7a432f65db262335ea393730c8b66d7e91a289db3d208a33d54a83",
+          "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf": "654702c621e91ff649564a373f6e0ae8fabba3a55b4dfc2c490e93ddbcbb3e26"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Avviso e atto di approvazione descrivono tutela degli animali e prevenzione mediante benessere animale e approccio One Health; finalità complementari."
+      },
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf": "3aacbf1026bd288c31f4c60ee4e7178c71ed9980bc5ccef44e97711742c7d463",
+          "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf": "51a24af42ef39ded196e7efedef29648915e8ee4573e3a99a68b320c3b29dab0"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "L'avviso rinvia alle condizioni e alle modalità dell'art. 7; la determina specifica partenariati, minimo 5.000 euro e cofinanziamento almeno 20%. Confermati anche dalla DD 1912/2026 pp. 1–2: nessuna condizione viene rimossa."
+      }
+    ],
+    "outcome_signatures": {
+      "https://bandi.regione.piemonte.it/system/files/DD-A22-1912-2026-Allegato_A_Elenco_istanze_ammesse.pdf": [
+        "elenco istanze ammesse",
+        "comune",
+        "importo progetto",
+        "importo contributo"
+      ]
+    }
   },
   {
     "page": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
