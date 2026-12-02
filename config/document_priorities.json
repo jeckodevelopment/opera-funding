@@ -33,7 +33,7 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Linee-guida-Medtech_FAQ.pdf"
     ],
-    "note": "Linee guida Medtech, pagine 5-6, specifiche della procedura; il regolamento istituzionale 2024 resta allegato di riferimento. FAQ da verificare, non approvata editorialmente."
+    "note": "Linee guida Medtech pp. 5-6 e FAQ p. 1 consultate; confermato il partenariato minimo tra atenei distinti. Regolamento istituzionale generale verificato all'art. 1; resta applicabile agli ulteriori beneficiari. Differenze testuali non chiuse automaticamente."
   },
   {
     "page": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
@@ -216,5 +216,93 @@
       "https://bandi.regione.piemonte.it/system/files/DD-A10-581-2026-TESTO_ATTO_ver_per_pubbl_timbrato.pdf"
     ],
     "note": "Etichette ufficiali: testo dell'avviso prima dell'esito e delle commissioni."
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
+    "public_id": 180,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Testo-Bando-SMGG-13.04.2026.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni-FAQ.pdf"
+    ],
+    "note": "Pagina ufficiale: testo della procedura di finanziamento prima della FAQ; statuto/regolamento e selezione esperti rimangono allegati distinti."
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
+    "public_id": 182,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP-Bando-uso-responsabile-e-sicuro-dellAI-nelleconomia-sociale.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_FAQ_vF.pdf"
+    ],
+    "note": "Ordine da allegati ufficiali: testo della call prima della FAQ, non il documento separato per la formazione. Diagnosi precedente conservata."
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
+    "public_id": 184,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Call-for-Partnership_-Mobilita-sostenibile-2026.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Call-for-Partnership_-Mobilita-sostenibile-Allegato_-2026.pdf"
+    ],
+    "note": "Pagina ufficiale: allegato obbligatorio per la candidatura; PDF pp. 2-3 conferma scheda anagrafica da compilare, non secondo avviso.",
+    "reviewed_form_fields": {
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Call-for-Partnership_-Mobilita-sostenibile-Allegato_-2026.pdf": {
+        "primary": "https://www.compagniadisanpaolo.it/wp-content/uploads/Call-for-Partnership_-Mobilita-sostenibile-2026.pdf",
+        "fields": [
+          "requirements_excerpt",
+          "programme_objectives_excerpt"
+        ],
+        "signatures": [
+          "anagrafica",
+          "sede legale",
+          "sede operativa",
+          "legale rappresentante"
+        ]
+      }
+    }
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/",
+    "public_id": 187,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-csp-LBS26-.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/ESITI_La-Bella-Stagione-2026.pdf"
+    ],
+    "note": "Pagina ufficiale: testo della call prima degli esiti; requisiti soggettivi ed esperienza documentati in HTML."
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-i-festival-partecipativi-2027/",
+    "public_id": 190,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Linee-Guida-Festival-Partecipativi-2027.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Fac-simile-del-questionario-Approfondimento-sulla-dimensione-partecipativa-del-festival.pdf"
+    ],
+    "note": "PDF ufficiali: questionario ROL sulle edizioni precedenti, confermato alle pp. 1-2, non nuova definizione degli obiettivi.",
+    "reviewed_form_fields": {
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Fac-simile-del-questionario-Approfondimento-sulla-dimensione-partecipativa-del-festival.pdf": {
+        "primary": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Linee-Guida-Festival-Partecipativi-2027.pdf",
+        "fields": [
+          "programme_objectives_excerpt"
+        ],
+        "signatures": [
+          "il questionario",
+          "piattaforma rol",
+          "precedenti edizioni"
+        ]
+      }
+    }
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-nuovi-spazi-di-partecipazione-attiva/",
+    "public_id": 191,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Testo-LG-Nuovi-spazi_DEF-.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/FAQ-LG-Nuovi-spazi-di-partecipazione-attiva.pdf"
+    ],
+    "note": "Pagina ufficiale e FAQ pp. 1-2: titolo di gestione o co-progettazione già avviata, RUNTS non obbligatorio; nessuna chiusura automatica delle differenze FAQ."
   }
 ]

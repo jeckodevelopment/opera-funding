@@ -128,7 +128,22 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
             except Exception:
                 diagnostics.append({"url":url,"status":"pdf_non_interpretabile"})
                 continue
-            if not extracted:
+            # For explicitly reviewed form fields, a verified questionnaire
+            # is not an independent statement of the call's operative rules.
+            # Only suppress a comparison against the configured primary field
+            # if it was actually extracted in this same inspection.
+            form=policy.get("reviewed_form_fields",{}).get(url,{})
+            scoped_fields=[]
+            if form and form.get("signatures"):
+                if pdf_text_status(bytes(data),form["signatures"])=="modulo_accessorio_verificato":
+                    scoped_fields=[field for field in form.get("fields",[])
+                                   if field_sources.get(field)==form.get("primary")]
+                    extracted={k:v for k,v in extracted.items() if k not in scoped_fields}
+            if scoped_fields and not extracted:
+                diagnostics.append({"url":url,"status":"modulo_accessorio_verificato",
+                                    "reviewed_form_fields":scoped_fields,
+                                    "primary_source":form["primary"]})
+            elif not extracted:
                 # Could be image-only, or a text PDF without recognized facts.
                 # Do not assert it was scanned without checking text extraction.
                 signatures=policy.get("form_signatures",{}).get(url,())
@@ -141,8 +156,12 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
                     status=pdf_text_status(bytes(data))
                 diagnostics.append({"url":url,"status":status})
             else:
-                diagnostics.append({"url":url,"status":"evidenze_estratte",
-                                    "fields":sorted(k for k,v in extracted.items() if v)})
+                diagnostic={"url":url,"status":"evidenze_estratte",
+                            "fields":sorted(k for k,v in extracted.items() if v)}
+                if scoped_fields:
+                    diagnostic.update(reviewed_form_fields=scoped_fields,
+                                      primary_source=form["primary"])
+                diagnostics.append(diagnostic)
             for field, value in extracted.items():
                 if not value:
                     continue
@@ -198,7 +217,17 @@ def merge_document_observations(previous, current):
         compared=(field and first.get("status")==other.get("status")=="evidenze_estratte"
                   and field in (first.get("fields") or [])
                   and field in (other.get("fields") or []))
-        if not compared and d not in discrepancies:
+        # A reviewed application form can be non-comparable for an exact
+        # primary/field only after both current observations confirm the role.
+        # Unreviewed form fields, FAQ and failed downloads are never cleared.
+        form_compared=bool(field and any(
+            form.get("status") in ("modulo_accessorio_verificato","evidenze_estratte")
+            and form.get("primary_source")==primary.get("url")
+            and field in (form.get("reviewed_form_fields") or [])
+            and primary.get("status")=="evidenze_estratte"
+            and field in (primary.get("fields") or [])
+            for primary,form in ((first,other),(other,first))))
+        if not compared and not form_compared and d not in discrepancies:
             discrepancies.append(d)
     result={}
     if diagnostics or diagnostic_key in old or diagnostic_key in fresh:

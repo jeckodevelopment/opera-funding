@@ -174,5 +174,34 @@ class PdfEvidenceMergeTests(unittest.TestCase):
         self.assertEqual(merge_document_observations(old,current)[key],[d])
 
 
+    def test_scoped_verified_form_does_not_override_primary_or_hide_other_differences(self):
+        from pdf_evidence import merge_document_observations
+        base="https://example.org/"
+        primary,form=base+"call.pdf",base+"questionnaire.pdf"
+        policy={"preferred":[primary,form],"reviewed_form_fields":{
+            form:{"primary":primary,"fields":["programme_objectives_excerpt"],
+                  "signatures":["questionario","piattaforma"]}}}
+        documents=[{"url":form},{"url":primary}]
+        session=Mock()
+        session.get.side_effect=[response(primary),response(form)]
+        first={"programme_objectives_excerpt":"Finalità operative", "requirements_excerpt":"Due partner"}
+        second={"programme_objectives_excerpt":"Domanda sugli obiettivi", "requirements_excerpt":"Tre partner"}
+        with patch("pdf_evidence.document_priorities",return_value={base.rstrip("/"):policy}), patch(
+                "pdf_evidence.pdf_extract_evidence",side_effect=[first,second]), patch(
+                "pdf_evidence.pdf_text_status",return_value="modulo_accessorio_verificato"):
+            facts=official_pdf_evidence(documents,base,session,lambda u,s:True)
+        key="assessment_document_discrepancies"
+        d={"first_source":primary,"other_source":form,"field":"programme_objectives_excerpt",
+           "status":"testi_diversi_da_verificare"}
+        self.assertEqual(facts["programme_objectives_excerpt"],first["programme_objectives_excerpt"])
+        self.assertEqual([x["field"] for x in facts[key]],["requirements_excerpt"])
+        merged=merge_document_observations({key:[d]},facts)
+        self.assertNotIn(d,merged[key])
+        self.assertEqual(len(merged[key]),1)
+        # A stale role observation cannot clear an old discrepancy.
+        facts["assessment_document_diagnostics"][1]={"url":form,"status":"download_non_riuscito"}
+        self.assertIn(d,merge_document_observations({key:[d]},facts)[key])
+
+
 if __name__ == "__main__":
     unittest.main()
