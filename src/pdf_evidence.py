@@ -106,7 +106,7 @@ def reviewed_passage_comparison(policy, field, first_url, first_value, other_url
 
 
 def comparison_document_order(documents, policy, previous):
-    """Inspect an unrecorded discrepancy pair within the existing two-PDF cap.
+    """Inspect a reviewed pending or unrecorded pair within the existing two-PDF cap.
 
     Only explicitly selected page policies opt in, and only already attached
     documents are reordered. Preserve earlier diagnostics until a fresh comparison.
@@ -115,15 +115,26 @@ def comparison_document_order(documents, policy, previous):
         return documents
     attached={d.get("url") for d in documents if isinstance(d,dict)}
     preferred=set(policy.get("comparison_documents",[]))
+    candidates=[]
     for discrepancy in (previous or {}).get("assessment_document_discrepancies") or []:
         if not isinstance(discrepancy,dict):
             continue
-        if discrepancy.get("first_excerpt") and discrepancy.get("other_excerpt"):
-            continue
         pair=[discrepancy.get("first_source"),discrepancy.get("other_source")]
-        if len(set(pair))==2 and all(u in attached and u in preferred for u in pair):
-            ranks={u:i for i,u in enumerate(pair)}
-            return sorted(documents,key=lambda d:ranks.get(d.get("url") if isinstance(d,dict) else None,2))
+        if len(set(pair))!=2 or not all(u in attached and u in preferred for u in pair):
+            continue
+        first=discrepancy.get("first_excerpt")
+        other=discrepancy.get("other_excerpt")
+        if not first or not other:
+            candidates.append((1,pair))
+        elif reviewed_passage_comparison(policy,discrepancy.get("field"),
+                                         pair[0],first,pair[1],other) is not None:
+            # Previously reviewed but not yet reconfirmed in a fresh scan.
+            # Otherwise a third attached PDF can remain blocked indefinitely.
+            candidates.append((0,pair))
+    if candidates:
+        _,pair=min(candidates,key=lambda candidate:candidate[0])
+        ranks={u:i for i,u in enumerate(pair)}
+        return sorted(documents,key=lambda d:ranks.get(d.get("url") if isinstance(d,dict) else None,2))
     return documents
 
 

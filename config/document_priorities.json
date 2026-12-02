@@ -663,11 +663,40 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
     ],
-    "note": "Testo operativo e documento complementare già allegati. Acquisire coppie esatte, conservare discrepanze finché non riconciliate.",
+    "note": "Testo operativo e documento complementare già allegati. Acquisire coppie esatte, conservare discrepanze finché non riconciliate. Riesame del 3 dicembre: decisioni limitate ai passaggi osservati; restano applicabili le condizioni generali e specifiche.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf": "36915e0941a3c0bb8d22d22b968dd7913ac84e2f69d751621156448dcf8abc47",
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf": "c3087b597524233158a3d12385f36730ccb0f1d007c072521876a37275a42a03"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Entrambi i passaggi descrivono lo studio CLES e la pianificazione della Fondazione: il bando richiama le finalità generali e l'allegato approfondisce il contesto della ricerca, senza introdurre finalità concorrenti."
+      },
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf": "ca98f0e36e97a362afa3340656ab2bc2715e0ab44ef21a08426342ba65792892",
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf": "73f8d828ef81a88cbb43077a0748e7d20ddb624b03899020dfc69fbd5437b5ca"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il primo passaggio rinvia al documento programmatico e allo studio; il secondo ne descrive i fattori abilitanti del lavoro culturale. Nessuno dei due stabilisce condizioni alternative per la domanda; i requisiti operativi restano nel bando."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf": "183a10db89382258f7a554dd0dd0ab07b4ba47afd87bf8a20989fe503d815bed",
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf": "6a2f54cbd7bdcf50eab92b5f902f682c48c30132e516efd307fc1f765ccf1570"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il bando definisce gli enti richiedenti non profit; l'allegato descrive la rete formativa F.i.Re. e i destinatari dei suoi interventi. I soggetti della rete non sono una lista alternativa di richiedenti ammissibili."
+      }
     ]
   },
   {
@@ -678,11 +707,40 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
     ],
-    "note": "Testo operativo e documento complementare già allegati. Acquisire coppie esatte, conservare discrepanze finché non riconciliate.",
+    "note": "Testo operativo e documento complementare già allegati. Acquisire coppie esatte, conservare discrepanze finché non riconciliate. Riesame del 3 dicembre: decisioni limitate ai passaggi osservati; restano applicabili le condizioni generali e specifiche.",
     "capture_comparison_passages": true,
     "comparison_documents": [
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf"
+    ],
+    "reviewed_passage_pairs": [
+      {
+        "field": "requirements_excerpt",
+        "passages": {
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf": "db138480d301e50f7aac136bff6ec1980339d0ad0d7135f47a0a373bbcb1c0c6",
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf": "3ec64f9a8f6b3873938e7fb0e509e31f7a82d70e3ebd9c32026b9fba0a5ea2e3"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il regolamento generale introduce le esclusioni soggettive; il bando descrive la resilienza territoriale e le finalità della misura. Restano applicabili tutte le esclusioni regolamentari; il passaggio della call non le modifica."
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "passages": {
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf": "a223599bd2eb3edbf314a0e1790f5e0c62d67a3dd41b805bd11a5699fce56efd",
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf": "47e1d5bf20f6950bea623cb19f54641e996a321f2ed5ae34bd59c1d8e58a6e85"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il regolamento identifica una categoria di enti territoriali e i limiti delle iniziative; il bando descrive gli obiettivi strategici territoriali. Sono disposizioni di funzione diversa e cumulative."
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "passages": {
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf": "d748f93d1fcfc26a0e7c7da0111be87f523cfef0c40077d2eef5dd05d5e7b4f9",
+          "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf": "daa785590aa40fd015ebee58f72a6b088210156239a71a6f9c50092ccf7d1f35"
+        },
+        "reviewed_at": "2026-12-03",
+        "reason": "Il regolamento richiama i beneficiari finali e la verifica dei risultati; il bando individua i soggetti giuridici non profit richiedenti e il partenariato da due a quattro enti. Destinatari finali e proponenti non coincidono; le esclusioni generali restano applicabili."
+      }
     ]
   },
   {
