@@ -5,7 +5,7 @@ from datetime import date, datetime, timezone
 from bs4 import BeautifulSoup
 from classify import parse_deadline
 from pdf_dates import pdf_deadline_from_documents
-from pdf_evidence import official_pdf_evidence, merge_document_observations
+from pdf_evidence import official_pdf_evidence, merge_document_observations, document_policy_token
 from structured import structured_facts
 from evidence import official_evidence
 
@@ -195,6 +195,10 @@ def enrich(item, source, session, eligible_to_fetch):
                 if key in pdf_sources:
                     parsed.setdefault("assessment_field_sources", {})[key] = pdf_sources[key]
         parsed.update(merge_document_observations(item,pdf_facts))
+        token=document_policy_token(url)
+        if token:
+            # Records an attempt under this policy, never a successful review.
+            item["document_policy_attempted"]=token
         if pdf_facts.get("assessment_evidence_source") and not parsed.get("assessment_evidence_source"):
             parsed["assessment_evidence_source"] = pdf_facts.get("assessment_evidence_source")
         parsed["detail_checked_at"]=datetime.now(timezone.utc).isoformat(timespec="seconds")

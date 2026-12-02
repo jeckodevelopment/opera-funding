@@ -1,6 +1,7 @@
 """Bounded official PDF assessment evidence. No OCR and no document archive."""
 import re
 import json
+from hashlib import sha256
 from functools import lru_cache
 from pathlib import Path
 from io import BytesIO
@@ -44,6 +45,11 @@ def document_priorities():
     path=Path(__file__).resolve().parents[1]/"config/document_priorities.json"
     return {entry["page"].rstrip("/"):entry
             for entry in json.loads(path.read_text(encoding="utf-8"))}
+
+
+def document_policy_token(source_url):
+    policy=document_priorities().get((source_url or "").rstrip("/"))
+    return sha256(json.dumps(policy,sort_keys=True,ensure_ascii=False).encode("utf-8")).hexdigest() if policy else None
 
 
 def reviewed_document_order(documents, source_url):
