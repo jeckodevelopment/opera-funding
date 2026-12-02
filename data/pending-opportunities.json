@@ -122,10 +122,10 @@
     "closure_confirmed": false,
     "deadline": null,
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:11+00:00",
+    "detail_checked_at": "2026-12-02T22:28:04+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -217,146 +217,6 @@
     "verified": false
   },
   {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Il Fondo di Beneficenza ammette enti senza fini di lucro legalmente costituiti, con sede in Italia e iscritti ad almeno un registro pubblico: il RUNTS non è obbligatorio in sé, secondo le FAQ ufficiali. Il codice fiscale di Opera+ non dimostra un'iscrizione a un registro pubblico; occorre verificare l'esistenza di un registro idoneo, statuto, atto costitutivo e procedure contabili. Sono pertinenti progetti con impatto sociale documentabile, non un corso di divulgazione privo di destinatari e risultati sociali definiti.",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 1,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "natura_giuridica",
-        "reason": "Forma giuridica dichiarata: associazione culturale non riconosciuta; verificare la categoria ammessa e gli eventuali registri",
-        "requirement": "Enti senza fini di lucro legalmente costituiti, con sede italiana, iscritti ad almeno un registro pubblico e dotati di atto costitutivo, statuto e procedure contabili.",
-        "source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-11-19",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Verificare se Opera+ è già iscritta ad almeno un registro pubblico idoneo; il codice fiscale da solo non basta e la richiesta RUNTS in corso non equivale a iscrizione.",
-      "Documentare statuto, atto costitutivo e procedure contabili; verificare le Linee guida 2025–2026 e il plafond disponibile.",
-      "Progettare un intervento di inclusione/accessibilità culturale con destinatari, risultati sociali e budget, non il solo corso online."
-    ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "Il Fondo di Beneficenza ammette enti senza fini di lucro legalmente costituiti, con sede in Italia e iscritti ad almeno un registro pubblico: il RUNTS non è obbligatorio in sé, secondo le FAQ ufficiali. Il codice fiscale di Opera+ non dimostra un'iscrizione a un registro pubblico; occorre verificare l'esistenza di un registro idoneo, statuto, atto costitutivo e procedure contabili. Sono pertinenti progetti con impatto sociale documentabile, non un corso di divulgazione privo di destinatari e risultati sociali definiti.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-11-19",
-    "assessment_source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
-    "beneficiaries_excerpt": "Enti senza fini di lucro legalmente costituiti, con sede italiana, iscritti ad almeno un registro pubblico e dotati di atto costitutivo, statuto e procedure contabili. Le FAQ precisano che il RUNTS non è obbligatorio.",
-    "beneficiaries_source": null,
-    "closure_confirmed": false,
-    "deadline": "2026-12-31",
-    "deadline_source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
-    "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:33+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/"
-      },
-      {
-        "label": "Fonte ufficiale della verifica",
-        "url": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "natura_giuridica",
-        "excerpt": "Enti senza fini di lucro legalmente costituiti, con sede italiana, iscritti ad almeno un registro pubblico e dotati di atto costitutivo, statuto e procedure contabili.",
-        "field": "beneficiaries_excerpt",
-        "source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 1,
-    "first_seen": "2026-11-16T18:50:43+00:00",
-    "funded_activities_excerpt": "Liberalità territoriali fino a 5.000 euro e liberalità centrali superiori a 5.000 euro per progetti coerenti con regolamento e linee guida.",
-    "funding_status": "DA VERIFICARE",
-    "id": "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo",
-    "issuer": "Vol.To",
-    "last_seen": "2026-12-02T22:21:56+00:00",
-    "link_checked_at": "2026-11-16T19:13:14+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "finanziamento potenziale",
-    "programme_objectives_excerpt": "Erogazioni liberali per iniziative non profit, valutate in base al potenziale impatto sociale.",
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 177,
-    "public_id_aliases": [],
-    "relevance": 20,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 1,
-    "requirements_excerpt": "Iscrizione ad almeno un registro pubblico (non necessariamente RUNTS) da documentare; atto di costituzione, statuto e procedure contabili; progetto coerente con Linee guida e valutato per impatto sociale. Liberalità territoriali fino a 5.000 euro e centrali oltre 5.000 euro. Domande sociali durante l'anno, fondi soggetti a esaurimento.",
-    "resolved_url": "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
-    "reviewed_official_at": "2026-11-17",
-    "reviewed_official_basis": "official_rolling_application_process",
-    "rolling_confirmed": false,
-    "rolling_evidence": null,
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (titolo).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "Richieste su base continuativa nel 2026; stato basato su verifica ufficiale datata",
-    "status_evidence": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
-    "themes": [],
-    "title": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo Scadenza: 31 Dicembre 2026 Ente promotore: Gruppo Intesa SanPaolo Territorio: Italia Ambito: Vari",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
-    "verified": false
-  },
-  {
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "MEDIA",
     "adequacy_level": 2,
@@ -384,7 +244,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": null,
     "assessment_document_discrepancies": null,
@@ -412,7 +272,7 @@
     "deadline": "2026-11-30",
     "deadline_source": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
     "deadline_verified_at": "2026-11-29T14:37:08+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
     "detail_checked_at": "2026-11-29T14:37:08+00:00",
@@ -594,11 +454,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-07",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T22:23:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:51+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:00+00:00",
+    "detail_checked_at": "2026-12-02T22:28:51+00:00",
     "detail_version": 9,
     "document_policy_attempted": "77d5915cb26dbb1325ab1d88a648d613d8c25aa79bc046e27a5bf3199d32910a",
     "documents": [
@@ -648,7 +508,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:21:56+00:00",
+    "last_seen": "2026-12-02T22:27:52+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -732,7 +592,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -757,7 +617,7 @@
     "closure_confirmed": true,
     "deadline": "2023-03-09",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -780,11 +640,11 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2023-coop",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T22:21:56+00:00",
+    "last_seen": "2026-12-02T22:27:52+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
-    "official_status_checked_at": "2026-12-02T22:21:56+00:00",
+    "official_status_checked_at": "2026-12-02T22:27:52+00:00",
     "opening_date": "2022-11-17",
     "opening_evidence": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
     "opportunity_type": "non classificato",
@@ -938,11 +798,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T22:22:57+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:48+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:57+00:00",
+    "detail_checked_at": "2026-12-02T22:28:48+00:00",
     "detail_version": 9,
     "document_policy_attempted": "b93fc171e079420bfe704ee28faa2d05029ef0a6007fecbf625520c15f59b667",
     "documents": [
@@ -1004,7 +864,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:21:56+00:00",
+    "last_seen": "2026-12-02T22:27:52+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1090,7 +950,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1159,11 +1019,11 @@
     "closure_confirmed": false,
     "deadline": "2026-09-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:22:33+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:26+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:33+00:00",
+    "detail_checked_at": "2026-12-02T22:28:26+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1281,7 +1141,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1351,11 +1211,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-02",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:22:36+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:28+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:36+00:00",
+    "detail_checked_at": "2026-12-02T22:28:28+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1482,7 +1342,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1538,11 +1398,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:22:38+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:30+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:38+00:00",
+    "detail_checked_at": "2026-12-02T22:28:30+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1752,11 +1612,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
-    "deadline_verified_at": "2026-12-02T22:22:55+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:46+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:55+00:00",
+    "detail_checked_at": "2026-12-02T22:28:46+00:00",
     "detail_version": 9,
     "document_policy_attempted": "75d1366666cdb301e8fbfb52926926aaf7c25ed9505a08869e0cd9c17e088fc7",
     "documents": [
@@ -1814,7 +1674,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:21:56+00:00",
+    "last_seen": "2026-12-02T22:27:52+00:00",
     "link_checked_at": "2026-11-27T15:35:50+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1894,7 +1754,7 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "alta",
     "assessment_document_diagnostics": [
       {
@@ -1972,11 +1832,11 @@
     "closure_confirmed": false,
     "deadline": "2027-03-01",
     "deadline_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "deadline_verified_at": "2026-12-02T22:22:02+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:27:58+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:02+00:00",
+    "detail_checked_at": "2026-12-02T22:27:58+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2017,7 +1877,7 @@
     "funding_status": "APERTO",
     "id": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche",
     "issuer": "Fondazione Compagnia di San Paolo",
-    "last_seen": "2026-12-02T22:21:56+00:00",
+    "last_seen": "2026-12-02T22:27:52+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2091,7 +1951,7 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2174,11 +2034,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-    "deadline_verified_at": "2026-12-02T22:22:40+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:32+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:40+00:00",
+    "detail_checked_at": "2026-12-02T22:28:32+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2293,7 +2153,7 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2376,11 +2236,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-    "deadline_verified_at": "2026-12-02T22:22:42+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:34+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:42+00:00",
+    "detail_checked_at": "2026-12-02T22:28:34+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2501,7 +2361,7 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2539,11 +2399,11 @@
     "closure_confirmed": false,
     "deadline": "2027-02-26",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "deadline_verified_at": "2026-12-02T22:22:43+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:36+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:43+00:00",
+    "detail_checked_at": "2026-12-02T22:28:36+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2626,152 +2486,6 @@
     "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
-      "stato_candidatura_non_verificato",
-      "evidenza_mancante:funded_activities_excerpt",
-      "evidenza_mancante:requirements_excerpt",
-      "fonte_ente_erogatore_non_verificata"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 2,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "territorio",
-        "reason": "Sede dichiarata: Torino, Piemonte; verificare se la regola riguarda sede legale, operativa o sede del partner",
-        "requirement": "rivolto alle piccole e medie organizzazioni non profit (bilancio medio degli ultimi due anni inferiore o uguale a 1,5 milioni di euro), legalmente costituite da almeno 2 anni e con sede legale in Italia, con almeno 2 anni di esperienza nella prevenzione e nel contrasto",
-        "source": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-        "status": "da_verificare"
-      },
-      {
-        "category": "anzianita",
-        "reason": "Alla data del controllo l'anzianità dichiarata è inferiore al minimo: verificare la data di riferimento del bando e l'atto costitutivo",
-        "requirement": "rivolto alle piccole e medie organizzazioni non profit (bilancio medio degli ultimi due anni inferiore o uguale a 1,5 milioni di euro), legalmente costituite da almeno 2 anni e con sede legale in Italia, con almeno 2 anni di esperienza nella prevenzione e nel contrasto",
-        "source": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
-    "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 2,
-    "assessment_evidence_source": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Attività finanziabili non documentate.",
-      "Vincoli di candidatura non documentati."
-    ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili",
-      "Vincoli e requisiti"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-    "beneficiaries_excerpt": "rivolto alle piccole e medie organizzazioni non profit (bilancio medio degli ultimi due anni inferiore o uguale a 1,5 milioni di euro), legalmente costituite da almeno 2 anni e con sede legale in Italia, con almeno 2 anni di esperienza nella prevenzione e nel contrasto",
-    "beneficiaries_source": null,
-    "closure_confirmed": false,
-    "deadline": null,
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:34+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Confrontare la categoria dei beneficiari con lo statuto e i requisiti di Opera+",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "territorio",
-        "excerpt": "rivolto alle piccole e medie organizzazioni non profit (bilancio medio degli ultimi due anni inferiore o uguale a 1,5 milioni di euro), legalmente costituite da almeno 2 anni e con sede legale in Italia, con almeno 2 anni di esperienza nella prevenzione e nel contrasto",
-        "field": "beneficiaries_excerpt",
-        "source": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-        "status": "requisito_documentato_da_verificare"
-      },
-      {
-        "category": "anzianita",
-        "excerpt": "rivolto alle piccole e medie organizzazioni non profit (bilancio medio degli ultimi due anni inferiore o uguale a 1,5 milioni di euro), legalmente costituite da almeno 2 anni e con sede legale in Italia, con almeno 2 anni di esperienza nella prevenzione e nel contrasto",
-        "field": "beneficiaries_excerpt",
-        "source": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 2,
-    "first_seen": "2026-12-02T00:22:56+00:00",
-    "funded_activities_excerpt": null,
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-    "issuer": "Vol.To",
-    "last_seen": "2026-12-02T22:21:56+00:00",
-    "link_checked_at": "2026-12-02T00:22:56+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "finanziamento potenziale",
-    "programme_objectives_excerpt": "L’obiettivo è promuovere approcci intersezionali e fondati sui diritti, rafforzando sistemi di tutela inclusivi e accessibili.",
-    "project_ideas": [],
-    "project_potential": "valutazione al censimento",
-    "public_id": 334,
-    "public_id_aliases": [],
-    "relevance": 20,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 2,
-    "requirements_excerpt": null,
-    "resolved_url": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "stato non confermato",
-    "themes": [],
-    "title": "Bando CoPower per contrastare la violenza di genere – seconda fase Sostegno a progetti realizzati in Italia da organizzazioni non profit per prevenire e contrastare la violenza di genere attraverso servizi di tutela e pr",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
       "evidenza_mancante:funded_activities_excerpt",
       "documenti_con_anomalie"
     ],
@@ -2792,7 +2506,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
+    "assessment_checked_at": "2026-12-02T22:27:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2839,11 +2553,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-30",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "deadline_verified_at": "2026-12-02T22:22:30+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "deadline_verified_at": "2026-12-02T22:28:23+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:22:30+00:00",
+    "detail_checked_at": "2026-12-02T22:28:23+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2898,7 +2612,7 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-02T22:21:56+00:00",
+    "last_seen": "2026-12-02T22:27:52+00:00",
     "link_checked_at": "2026-12-02T20:31:22+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2932,151 +2646,6 @@
     "title": "Per saperne di più su Possesso responsabile di animali da compagnia - Finanziamenti ai Comuni",
     "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Il testo ufficiale Allianz ammette enti non profit legalmente costituiti con sede italiana, anche in partenariato: non prevede un minimo generale esplicito di anni di costituzione. Tuttavia richiede esperienza diretta o adeguatamente documentata nel settore, capacità organizzativa ed economica e un progetto preciso per persone fragili. Opera+ dichiara nessuna attività pregressa: la candidatura come capofila non è dimostrata; si può valutare una collaborazione con ente esperto senza supporre che sia stata già concordata. Nessuna esclusione geografica comunale è prevista.",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 1,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "territorio",
-        "reason": "Sede dichiarata: Torino, Piemonte; verificare se la regola riguarda sede legale, operativa o sede del partner",
-        "requirement": "Enti Non Profit / ETS regolarmente costituiti con sede legale in Italia;",
-        "source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-11-19",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Documentare esperienza pertinente di responsabili e partner: l'associazione non dichiara attività pregresse.",
-      "Formulare intervento di inclusione culturale rivolto a destinatari fragili con obiettivi e budget credibili, anziché finanziare genericamente il corso d'opera.",
-      "Verificare capofila, responsabilità e partenariato prima di candidarsi."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "Il testo ufficiale Allianz ammette enti non profit legalmente costituiti con sede italiana, anche in partenariato: non prevede un minimo generale esplicito di anni di costituzione. Tuttavia richiede esperienza diretta o adeguatamente documentata nel settore, capacità organizzativa ed economica e un progetto preciso per persone fragili. Opera+ dichiara nessuna attività pregressa: la candidatura come capofila non è dimostrata; si può valutare una collaborazione con ente esperto senza supporre che sia stata già concordata. Nessuna esclusione geografica comunale è prevista.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-11-19",
-    "assessment_source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
-    "beneficiaries_excerpt": "Enti Non Profit / ETS regolarmente costituiti con sede legale in Italia; sono ammesse anche proposte in partenariato con capofila e ruoli chiaramente indicati.",
-    "beneficiaries_source": null,
-    "closure_confirmed": false,
-    "deadline": "2026-12-10",
-    "deadline_source": "https://umanamente.allianz.it/",
-    "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:48+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-ideas-2026-di-fondazione-allianz-umanamente"
-      },
-      {
-        "label": "Fonte ufficiale della verifica",
-        "url": "https://umanamente.allianz.it/"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Controllare se il partenariato è obbligatorio e con quali caratteristiche",
-      "Confrontare la categoria dei beneficiari con lo statuto e i requisiti di Opera+",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "territorio",
-        "excerpt": "Enti Non Profit / ETS regolarmente costituiti con sede legale in Italia;",
-        "field": "beneficiaries_excerpt",
-        "source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 1,
-    "first_seen": "2026-11-18T15:25:49+00:00",
-    "funded_activities_excerpt": "Progetti nazionali di uno o due anni: aiuti mirati, inserimento lavorativo, sport inclusivo e attività artistiche/culturali e di sensibilizzazione rivolte a persone fragili. Contributo massimo indicato 150.000 euro.",
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-ideas-2026-di-fondazione-allianz-umanamente",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-29T14:33:41+00:00",
-    "link_checked_at": "2026-11-18T15:25:49+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opening_date": "2026-11-11",
-    "opening_evidence": "https://umanamente.allianz.it/",
-    "opportunity_type": "finanziamento potenziale",
-    "programme_objectives_excerpt": "Sostegno a idee progettuali che aumentano inclusione, autonomia e partecipazione sociale di persone in condizioni di fragilità e svantaggio.",
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
-      "Progetti culturali con scuole, teatri, enti locali o altri partner"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 255,
-    "public_id_aliases": [],
-    "relevance": 40,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 1,
-    "requirements_excerpt": "Dimostrare missione coerente, esperienza diretta o adeguatamente documentata, capacità amministrativa e organizzativa, solidità economica e tutela dei beneficiari; destinatari persone fragili e specifico progetto inclusivo. Termine 10/12/2026 ore 12:00. Il testo ufficiale non indica un minimo generale di anzianità dell'ente.",
-    "resolved_url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-ideas-2026-di-fondazione-allianz-umanamente",
-    "reviewed_official_at": "2026-11-17",
-    "reviewed_official_basis": "official_active_application_window",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (titolo); Possibilità progettuale in partenariato (contenuto della scheda).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "Apertura dichiarata da ente o portale istituzionale; verifica valida per periodo limitato",
-    "status_evidence": "https://umanamente.allianz.it/",
-    "themes": [
-      "accessibilità e partecipazione"
-    ],
-    "title": "Call for ideas 2026 di Fondazione Allianz Umana Mente Sostegno a progetti promossi da enti non profit e del Terzo settore, da realizzare in Italia, per favorire l'inclusione di persone con disabilità e di bambini e giova",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-ideas-2026-di-fondazione-allianz-umanamente",
     "verified": false
   },
   {
@@ -3149,10 +2718,10 @@
     "deadline": "2027-02-24",
     "deadline_source": "https://www.fundingprogrammesportal.gov.cy/en/call/cerv-2026-citizens-values-en-2026/",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:49+00:00",
+    "detail_checked_at": "2026-12-02T22:29:40+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3305,10 +2874,10 @@
     "deadline": "2027-01-31",
     "deadline_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:49+00:00",
+    "detail_checked_at": "2026-12-02T22:29:41+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali documentati.",
     "documents": [
@@ -3381,131 +2950,6 @@
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
-    "adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: Il Challenge 2026 ammette soltanto iniziative già realizzate o in corso con impatto concreto dimostrabile contro l'indifferenza alla discriminazione. Opera+ dichiara nessuna attività svolta e non risulta avere un progett",
-    "adequacy_verification_flags": [
-      "candidatura_diretta_non_dimostrata"
-    ],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 0,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-11-19",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://www.eraseindifference.org/challenge/",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Opera+ dichiara nessun progetto già realizzato: non presentare un progetto solo futuro come già completato.",
-      "Verificare la possibilità di partecipare come partner a un progetto preesistente condotto da altra organizzazione, nel rispetto delle regole del premio.",
-      "Non presentare un progetto ancora da avviare come se avesse già risultati misurabili; verificare solo eventuale progetto effettivamente esistente e documentato."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "Il Challenge premia iniziative già realizzate o in corso con risultati misurabili contro l'indifferenza verso discriminazioni; non finanzia un nuovo corso culturale da progettare. Opera+ dichiara nessuna attività precedente, dunque al momento non può presentare una sua iniziativa preesistente con impatto documentato. La disponibilità di candidature in partnership non elimina l'obbligo di un progetto realmente attuato.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-11-19",
-    "assessment_source": "https://www.eraseindifference.org/challenge/",
-    "beneficiaries_excerpt": "NGO, startup, aziende ed enti pubblici internazionali; ammessi partenariati, con requisiti etici e organizzativi specifici.",
-    "beneficiaries_source": "https://infobandi.csvnet.it/erase-indifference-challenge-2026/?utm_source=rss&utm_medium=rss&utm_campaign=erase-indifference-challenge-2026",
-    "closure_confirmed": false,
-    "deadline": "2026-12-04",
-    "deadline_source": "https://www.eraseindifference.org/challenge/",
-    "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:50+00:00",
-    "detail_version": 9,
-    "direct_application_blocker": "Il Challenge 2026 ammette soltanto iniziative già realizzate o in corso con impatto concreto dimostrabile contro l'indifferenza alla discriminazione. Opera+ dichiara nessuna attività svolta e non risulta avere un progetto già attuato conforme.",
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/erase-indifference-challenge-2026/?utm_source=rss&utm_medium=rss&utm_campaign=erase-indifference-challenge-2026"
-      },
-      {
-        "label": "Fonte ufficiale della verifica",
-        "url": "https://www.eraseindifference.org/challenge/"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://www.eraseindifference.org/challenge/"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
-    "first_seen": "2026-11-16T18:50:43+00:00",
-    "funded_activities_excerpt": "Premi per progetti già realizzati o in corso con risultati concreti documentati; un premio di 20.000 euro e sette premi da 10.000 euro.",
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/erase-indifference-challenge-2026/?utm_source=rss&utm_medium=rss&utm_campaign=erase-indifference-challenge-2026",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-29T14:33:41+00:00",
-    "link_checked_at": "2026-11-16T19:13:14+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "non classificato",
-    "programme_objectives_excerpt": "Riconoscere iniziative innovative che hanno già prodotto impatto osservabile nel contrastare l'indifferenza verso discriminazioni, razzismo, antisemitismo, misoginia o marginalizzazione.",
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 148,
-    "public_id_aliases": [],
-    "relevance": 20,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "ostacolo_documentato",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "Edizione 2026: candidatura entro il 4 dicembre 2026; progetto già in fase operativa o concluso non prima di dicembre 2023 e risultati verificabili; candidatura in inglese; una domanda per team.",
-    "resolved_url": "https://infobandi.csvnet.it/erase-indifference-challenge-2026/?utm_source=rss&utm_medium=rss&utm_campaign=erase-indifference-challenge-2026",
-    "reviewed_official_at": "2026-11-17",
-    "reviewed_official_basis": "official_active_application_window",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "Apertura dichiarata da ente o portale istituzionale; verifica valida per periodo limitato",
-    "status_evidence": "https://www.eraseindifference.org/challenge/",
-    "themes": [],
-    "title": "Erase Indifference Challenge 2026 Le candidature sono aperte a iniziative già realizzate che abbiano dimostrato risultati concreti nel contrastare l’indifferenza di fronte a diverse forme di discriminazione, tra cui razz",
-    "type_reason": "Informazioni insufficienti per determinare la tipologia",
-    "url": "https://infobandi.csvnet.it/erase-indifference-challenge-2026/?utm_source=rss&utm_medium=rss&utm_campaign=erase-indifference-challenge-2026",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
     "adequacy_reason": "L'iniziativa JUST-2027-JTRA finanzia formazione transnazionale di professionisti della giustizia sulle norme UE. Non riguarda la divulgazione musicale o i corsi sull'opera.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
@@ -3569,10 +3013,10 @@
     "deadline": "2027-03-04",
     "deadline_source": "https://european-training-platform.e-justice.europa.eu/about-platform",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
+    "detail_attempted_at": "2026-12-02T22:27:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:50+00:00",
+    "detail_checked_at": "2026-12-02T22:29:42+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3670,387 +3114,6 @@
     "title": "Bando per attività formative rivolte ai professionisti della giustizia Il bando è dedicato al sostegno di progetti per la formazione dei professionisti della giustizia in materia di diritto civile, diritto penale e dirit",
     "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
     "url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/?utm_source=rss&utm_medium=rss&utm_campaign=bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato",
-      "evidenza_mancante:funded_activities_excerpt",
-      "evidenza_mancante:beneficiaries_excerpt",
-      "fonte_ente_erogatore_non_verificata"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 0,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "fonte ufficiale: finalità del bando, vincoli e condizioni",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
-    "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 2,
-    "assessment_evidence_source": "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Beneficiari ammessi non documentati.",
-      "Attività finanziabili non documentate."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili",
-      "Beneficiari ammessi"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Nelle evidenze disponibili non emergono attività finanziabili compatibili con i possibili progetti culturali ed educativi di Opera+. La tipologia della procedura non è ancora accertata. Temi presenti solo nel titolo: educazione, scuole e giovani.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita",
-    "beneficiaries_excerpt": null,
-    "beneficiaries_source": null,
-    "closure_confirmed": false,
-    "deadline": "2026-12-23",
-    "deadline_source": "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita",
-    "deadline_verified_at": "2026-12-02T22:23:51+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:51+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
-    "first_seen": "2026-11-23T16:29:17+00:00",
-    "funded_activities_excerpt": null,
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-29T14:33:41+00:00",
-    "link_checked_at": "2026-11-23T16:29:17+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "non classificato",
-    "programme_objectives_excerpt": "L’obiettivo è coinvolgere persone e gruppi poco sensibili alle questioni ambientali in azioni collettive, partendo da interessi e benefici concreti per la loro vita quotidiana e valorizzando il contributo delle evidenze scientifiche.",
-    "project_ideas": [
-      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 296,
-    "public_id_aliases": [],
-    "relevance": 45,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "I candidati devono presentare la domanda in italiano, completa dei documenti da allegare, attraverso la compilazione del modulo Google al seguente link https://forms.gle/q351Cf2oboa2UoXN8 entro mercoledì 23 dicembre 2026 alle ore 17:00.",
-    "resolved_url": "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "bassa — analisi preliminare del titolo",
-    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo).",
-    "score_explanation_basis": "solo titolo",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "stato non confermato",
-    "themes": [
-      "formazione e giovani"
-    ],
-    "title": "Bando “Natura di prossimità” Il bando mira a supportare piccoli interventi su spazi verdi di prossimità – cortili, aiuole, aree incolte, giardini di scuole e condomini – per coinvolgere persone e istituzioni oggi distant",
-    "type_reason": "Informazioni insufficienti per determinare la tipologia",
-    "url": "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato",
-      "evidenza_mancante:programme_objectives_excerpt",
-      "evidenza_mancante:funded_activities_excerpt",
-      "evidenza_mancante:requirements_excerpt",
-      "fonte_ente_erogatore_non_verificata"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 1,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "territorio",
-        "reason": "Sede dichiarata: Torino, Piemonte; verificare se la regola riguarda sede legale, operativa o sede del partner",
-        "requirement": "Possono candidarsi i seguenti soggetti già costituiti e con sede legale in Italia :",
-        "source": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
-    "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 1,
-    "assessment_evidence_source": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Attività finanziabili non documentate.",
-      "Vincoli di candidatura non documentati."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Finalità del programma",
-      "Attività finanziabili",
-      "Vincoli e requisiti"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Nelle evidenze disponibili non emergono attività finanziabili compatibili con i possibili progetti culturali ed educativi di Opera+. Temi presenti solo nel titolo: educazione, scuole e giovani.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "beneficiaries_excerpt": "Possono candidarsi i seguenti soggetti già costituiti e con sede legale in Italia :",
-    "beneficiaries_source": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "closure_confirmed": false,
-    "deadline": "2026-12-20",
-    "deadline_source": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "deadline_verified_at": "2026-12-02T22:23:51+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:51+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "territorio",
-        "excerpt": "Possono candidarsi i seguenti soggetti già costituiti e con sede legale in Italia :",
-        "field": "beneficiaries_excerpt",
-        "source": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 1,
-    "first_seen": "2026-11-25T16:05:13+00:00",
-    "funded_activities_excerpt": null,
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-30T17:26:39+00:00",
-    "link_checked_at": "2026-11-25T16:05:13+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "call progettuale da verificare",
-    "programme_objectives_excerpt": null,
-    "project_ideas": [
-      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 305,
-    "public_id_aliases": [],
-    "relevance": 45,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 1,
-    "requirements_excerpt": null,
-    "resolved_url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "stato non confermato",
-    "themes": [
-      "formazione e giovani"
-    ],
-    "title": "Premio Edufin Index 2026/2027 | Donne che contano Promosso da Generali Italia e Fondazione Alleanza, il Premio sostiene enti non profit e ETS italiani con progetti concreti di educazione finanziaria e autonomia economica",
-    "type_reason": "Possibile iniziativa progettuale; condizioni economiche da verificare",
-    "url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "evidenza_mancante:programme_objectives_excerpt",
-      "evidenza_mancante:funded_activities_excerpt",
-      "evidenza_mancante:requirements_excerpt",
-      "fonte_ente_erogatore_non_verificata"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 0,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-02T22:21:56+00:00",
-    "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 1,
-    "assessment_evidence_source": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
-    "assessment_field_sources": null,
-    "assessment_gaps": [
-      "Attività finanziabili non documentate.",
-      "Vincoli di candidatura non documentati."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Finalità del programma",
-      "Attività finanziabili",
-      "Vincoli e requisiti"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Nelle evidenze disponibili non emergono attività finanziabili compatibili con i possibili progetti culturali ed educativi di Opera+. Temi presenti solo nel titolo: comunità, inclusione e partecipazione.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
-    "beneficiaries_excerpt": "SOGGETTI AMMISSIBILI — Possono candidarsi singoli individui e organizzazioni (con particolare attenzione a quelle di piccole dimensioni) dei 42 Stati membri del Consiglio d’Europa, tra cui l’Italia, San Marino e Città del Vaticano.",
-    "beneficiaries_source": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
-    "closure_confirmed": false,
-    "deadline": "2022-04-20",
-    "deadline_source": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
-    "deadline_verified_at": "2026-12-02T22:23:34+00:00",
-    "detail_attempted_at": "2026-12-02T22:21:56+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:23:34+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
-    "first_seen": "2026-11-30T17:26:39+00:00",
-    "funded_activities_excerpt": null,
-    "funding_status": "CHIUSO",
-    "id": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
-    "issuer": "Vol.To",
-    "last_seen": "2026-12-02T22:21:56+00:00",
-    "link_checked_at": "2026-11-30T17:26:39+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "finanziamento potenziale",
-    "programme_objectives_excerpt": null,
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
-      "Progetti culturali con scuole, teatri, enti locali o altri partner"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 330,
-    "public_id_aliases": [],
-    "relevance": 20,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": null,
-    "resolved_url": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (titolo); Possibilità progettuale in partenariato (contenuto della scheda).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "chiuso",
-    "status_basis": "scadenza trascorsa",
-    "themes": [],
-    "title": "Premio CEB per la coesione sociale – edizione 2027 Le candidature sono aperte a individui e organizzazioni dei 42 paesi membri della CEB che affrontano questioni sociali urgenti dando un contributo significativo alla coe",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
     "verified": false
   }
 ]
