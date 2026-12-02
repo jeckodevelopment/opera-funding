@@ -35,7 +35,7 @@ def annotate_assessment_coverage(row):
         stage = "NON ESAMINATA"
     issues = []
     for diagnostic in row.get("assessment_document_diagnostics") or []:
-        if isinstance(diagnostic, dict) and diagnostic.get("status") not in ("evidenze_estratte",):
+        if isinstance(diagnostic, dict) and diagnostic.get("status") not in ("evidenze_estratte","modulo_accessorio_verificato"):
             issues.append({"source": diagnostic.get("url"), "reason": diagnostic.get("status")})
     for discrepancy in row.get("assessment_document_discrepancies") or []:
         if isinstance(discrepancy, dict):

@@ -1,5 +1,8 @@
 """Bounded official PDF assessment evidence. No OCR and no document archive."""
 import re
+import json
+from functools import lru_cache
+from pathlib import Path
 from io import BytesIO
 from urllib.parse import urlparse
 from pypdf import PdfReader
@@ -36,14 +39,37 @@ def pdf_extract_evidence(data):
                 return found
     return found
 
-def pdf_text_status(data):
+@lru_cache(maxsize=1)
+def document_priorities():
+    path=Path(__file__).resolve().parents[1]/"config/document_priorities.json"
+    return {entry["page"].rstrip("/"):entry
+            for entry in json.loads(path.read_text(encoding="utf-8"))}
+
+
+def reviewed_document_order(documents, source_url):
+    """Prioritize reviewed, attached official documents; never add a URL."""
+    policy=document_priorities().get(source_url.rstrip("/"),{})
+    preferred=policy.get("preferred",[])
+    ranks={url:i for i,url in enumerate(preferred)}
+    return sorted(documents,key=lambda item:ranks.get(
+        item.get("url") if isinstance(item,dict) else None,len(ranks))),policy
+
+
+def pdf_text_status(data, form_signatures=()):
     """Distinguish image-only PDFs from readable PDFs lacking labeled facts."""
     try:
         reader = PdfReader(BytesIO(data), strict=False)
+        readable=False
         for page in reader.pages[:MAX_PAGES]:
-            if (page.extract_text() or "").strip():
-                return "nessuna_evidenza_estratta"
-        return "testo_non_estratto"
+            text=" ".join((page.extract_text() or "").casefold().split())
+            if text:
+                readable=True
+                if form_signatures and all(signature.casefold() in text
+                                           for signature in form_signatures):
+                    return "modulo_accessorio_verificato"
+                if not form_signatures:
+                    return "nessuna_evidenza_estratta"
+        return "nessuna_evidenza_estratta" if readable else "testo_non_estratto"
     except Exception:
         return "pdf_non_interpretabile"
 
@@ -56,7 +82,8 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
     discrepancies = []
     # Complementary official documents (call and FAQ) may contain different
     # applicant requirements. Keep the first source for conflicting passages.
-    for item in documents:
+    ordered,policy=reviewed_document_order(documents,source_url)
+    for item in ordered:
         url = item.get("url", "") if isinstance(item, dict) else ""
         address = urlparse(url)
         if (address.scheme != "https" or address.hostname != host
@@ -95,7 +122,10 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
             if not extracted:
                 # Could be image-only, or a text PDF without recognized facts.
                 # Do not assert it was scanned without checking text extraction.
-                diagnostics.append({"url":url,"status":pdf_text_status(bytes(data))})
+                signatures=policy.get("form_signatures",{}).get(url,())
+                status=(pdf_text_status(bytes(data),signatures) if signatures
+                        else pdf_text_status(bytes(data)))
+                diagnostics.append({"url":url,"status":status})
             else:
                 diagnostics.append({"url":url,"status":"evidenze_estratte"})
             for field, value in extracted.items():
@@ -109,7 +139,7 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
                     # A reviewer must resolve document priority and meaning.
                     discrepancies.append({"field":field,"first_source":field_sources[field],
                                           "other_source":url,"status":"testi_diversi_da_verificare"})
-            if len(found_fields) == len(LABELS):
+            if len(found_fields) == len(LABELS) and not policy:
                 break
         except Exception:
             diagnostics.append({"url":url,"status":"download_non_riuscito"})
