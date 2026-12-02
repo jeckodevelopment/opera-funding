@@ -186,30 +186,40 @@
     "public_id": 145,
     "source_id": "volto",
     "url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/?utm_source=rss&utm_medium=rss&utm_campaign=bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia",
-    "evidence_url": "https://european-training-platform.e-justice.europa.eu/about-platform",
+    "evidence_url": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra",
     "assessment_label": "BASSA AFFINITÀ",
-    "assessment_reason": "L'iniziativa JUST-2027-JTRA finanzia formazione transnazionale di professionisti della giustizia sulle norme UE. Non riguarda la divulgazione musicale o i corsi sull'opera.",
-    "programme_objectives_excerpt": "Formazione giudiziaria UE, diritto civile e penale e diritti fondamentali.",
-    "funded_activities_excerpt": "Progetti transnazionali di formazione di professionisti del diritto e strumenti per enti formatori.",
-    "beneficiaries_excerpt": "La fonte consultata non chiarisce qui tutti i requisiti giuridici dei candidati.",
-    "requirements_excerpt": "Proposta coerente con la formazione giudiziaria transnazionale; scadenza 4 marzo 2027.",
+    "assessment_reason": "Progetti giudiziari specializzati, non divulgazione musicale. Un eventuale ruolo tecnologico richiederebbe un progetto giudiziario e una rete effettiva.",
+    "programme_objectives_excerpt": "Migliorare le competenze dei professionisti della giustizia nel diritto UE e nei diritti fondamentali.",
+    "funded_activities_excerpt": "Formazione transnazionale, scambi professionali, materiali didattici, strumenti digitali ed e-learning giudiziario.",
+    "beneficiaries_excerpt": "Persone giuridiche pubbliche o private dei paesi ammissibili; almeno un ente pubblico, non profit o organizzazione internazionale nel consorzio o come entità affiliata, secondo le condizioni del bando.",
+    "requirements_excerpt": "JUST-2027-JTRA: almeno due beneficiari di due paesi ammissibili diversi; analisi dei bisogni formativi; contributo minimo 100.000 euro, 90% a forfait, durata ordinaria 12–24 mesi; scadenza 4 marzo 2027 ore 17 Bruxelles.",
     "assessment_gaps": [
-      "Il portale ufficiale descrive la finalità transnazionale della formazione dei professionisti della giustizia, ma non documenta integralmente le condizioni giuridiche degli enti ammessi: consultare il documento JUST-2027-JTRA prima di giudicare la candidatura.",
-      "Un corso sull'opera non è formazione giudiziaria."
+      "La fonte regionale riassume il bando; controllare testo UE integrale e condizioni giuridiche prima di qualsiasi proposta."
     ],
-    "reviewed_at": "2026-11-19",
+    "reviewed_at": "2026-12-02",
     "reviewed_requirements": [
       {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto di formazione transnazionale di professionisti della giustizia in diritto civile, penale o diritti fondamentali dell'Unione.",
-        "source": "https://european-training-platform.e-justice.europa.eu/about-platform"
+        "category": "partenariato",
+        "excerpt": "Consorzio di almeno due beneficiari di due paesi ammissibili distinti.",
+        "source": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra"
       },
       {
-        "category": "partenariato",
-        "excerpt": "Verificare soggetti idonei, ruoli e rete transnazionale nel bando JUST-2027-JTRA, non assumere che un generico corso online sia ammissibile.",
-        "source": "https://european-training-platform.e-justice.europa.eu/about-platform"
+        "category": "capacita_operativa",
+        "excerpt": "Formazione giudiziaria fondata sui bisogni professionali dei destinatari.",
+        "source": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra"
+      },
+      {
+        "category": "cofinanziamento",
+        "excerpt": "Tasso di finanziamento del 90%.",
+        "source": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra"
       }
-    ]
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra",
+      "funded_activities_excerpt": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra",
+      "beneficiaries_excerpt": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra",
+      "requirements_excerpt": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra"
+    }
   },
   {
     "public_id": 19,
@@ -2578,6 +2588,113 @@
       "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
       "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
       "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni"
+    }
+  },
+  {
+    "public_id": 276,
+    "source_id": "volto",
+    "url": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
+    "evidence_url": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Finalità esclusivamente sociali e radicamento nel Comune; la formazione lirica generica non soddisfa da sola il bando. Edizione conclusa.",
+    "programme_objectives_excerpt": "Sostenere inclusione, solidarietà e welfare locale a favore delle persone vulnerabili.",
+    "funded_activities_excerpt": "Attività sociali ordinarie del 2026 oppure un progetto aggiuntivo specifico per fasce fragili e integrazione, da concludere entro il 31 dicembre 2026.",
+    "beneficiaries_excerpt": "Associazioni ed enti non profit operanti direttamente in ambito sociale con sede a Nichelino oppure attività sul territorio da almeno tre anni; reti ammesse. Escluse ASD, SSD e APS a finalità prevalentemente sportiva.",
+    "requirements_excerpt": "Una domanda per ente o rete, moduli A/B/C, consegna al protocollo o PEC entro il 30 novembre 2026 ore 16. Contributo massimo 7.000 euro e 90% della spesa effettiva; dotazione 60.000 euro.",
+    "assessment_gaps": [
+      "Verificare statuto, sede o radicamento effettivo e condizioni integrali del bando in una futura edizione; nessuna ammissibilità certificata."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "territorio",
+        "excerpt": "Sede a Nichelino o attività sul territorio comunale da almeno tre anni.",
+        "source": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Attività diretta in ambito sociale e progetto conforme alle finalità dell'articolo 1.",
+        "source": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf"
+      },
+      {
+        "category": "cofinanziamento",
+        "excerpt": "Contributo massimo del 90% delle spese effettive.",
+        "source": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf",
+      "funded_activities_excerpt": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf",
+      "beneficiaries_excerpt": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf",
+      "requirements_excerpt": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf"
+    }
+  },
+  {
+    "public_id": 285,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
+    "evidence_url": "https://culture.ec.europa.eu/pl/news/creative-europe-call-for-cooperation-projects-open",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "Cooperazione culturale europea potenzialmente pertinente a progetti lirici transnazionali, ma questa edizione è chiusa e richiedeva una rete ampia.",
+    "programme_objectives_excerpt": "Rafforzare la creazione e la circolazione culturale transnazionale e sperimentare nuove pratiche.",
+    "funded_activities_excerpt": "Iniziative di cooperazione e produzione culturale fra organizzazioni di paesi diversi; progetti esclusivamente audiovisivi esclusi.",
+    "beneficiaries_excerpt": "Organizzazioni dei settori culturali e creativi dei paesi partecipanti a Europa Creativa.",
+    "requirements_excerpt": "Categoria large scale CREA-CULT-2023-COOP-3: almeno 10 enti di 10 paesi ammissibili distinti. Termine prorogato al 9 marzo 2023; non confondere con altre annualità.",
+    "assessment_gaps": [
+      "Documento integrale della call non recuperato; verificare altri requisiti, coordinatore e condizioni economiche nel testo originale. Conservare il link storico generico e l'ID, senza assimilare alle edizioni 2022 o 2024."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Almeno 10 enti da 10 diversi paesi ammissibili.",
+        "source": "https://www.regione.liguria.it/homepage-fondi-europei/come-fare-per/notizie-europa/item/36208-europa-creativa-cultura-bando-per-progetti-di-cooperazione-europea-crea-cult-2023-coop.html"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://culture.ec.europa.eu/pl/news/creative-europe-call-for-cooperation-projects-open",
+      "funded_activities_excerpt": "https://culture.ec.europa.eu/pl/news/creative-europe-call-for-cooperation-projects-open",
+      "beneficiaries_excerpt": "https://culture.ec.europa.eu/pl/news/creative-europe-call-for-cooperation-projects-open",
+      "requirements_excerpt": "https://www.regione.liguria.it/homepage-fondi-europei/come-fare-per/notizie-europa/item/36208-europa-creativa-cultura-bando-per-progetti-di-cooperazione-europea-crea-cult-2023-coop.html"
+    }
+  },
+  {
+    "public_id": 331,
+    "source_id": "sanpaolo",
+    "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+    "evidence_url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La divulgazione è prevista come parte di ricerca e previsione strategica, ma non basta un corso di opera o una piattaforma culturale autonoma; eventuale ruolo da verificare in rete scientifica.",
+    "programme_objectives_excerpt": "Accrescere capacità di anticipazione, resilienza e innovazione dei territori mediante analisi delle trasformazioni globali.",
+    "funded_activities_excerpt": "Analisi di scenario, ricerca policy-oriented, mappe di rischio, raccomandazioni e formazione o divulgazione legate ai risultati; spese ordinarie escluse.",
+    "beneficiaries_excerpt": "Partenariati di 2–4 enti non profit ammissibili, italiani o esteri; capofila in Italia, non ateneo, ente pubblico o ente estero.",
+    "requirements_excerpt": "Massimo 110.000 euro e 75% del budget, cofinanziamento minimo 25%, durata fino a 18 mesi e avvio entro 3 mesi dalla delibera; domanda e allegati in inglese via ROL entro 1 marzo 2027 ore 12; atto formale di collaborazione. Competenze scientifiche e territoriali raccomandate, sede operativa nel Nord Ovest preferenziale.",
+    "assessment_gaps": [
+      "Verificare requisiti generali del Regolamento e disponibilità di una rete scientifica, budget e progetto pertinente. I PDF non sono stati integralmente riconciliati."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Da due a quattro enti eleggibili; accordo formale e capofila in Italia, esclusi atenei, enti pubblici ed enti esteri.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
+      },
+      {
+        "category": "cofinanziamento",
+        "excerpt": "Copertura minima del 25% con risorse proprie, partner o altre fonti.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto di ricerca o anticipazione territoriale con competenze scientifiche e conoscenza del contesto raccomandate.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+      "requirements_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
     }
   }
 ]
