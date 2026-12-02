@@ -29,6 +29,26 @@ def apply_reviewed_facts(rows, facts, now):
             evidence=urlparse(fact["official_url"])
             if evidence.scheme!="https" or not evidence.hostname:
                 continue
+            # A rolling call can be explicitly closed without a published date.
+            # Do not manufacture a deadline, and do not override newer live
+            # evidence of a reopened window from the same official page.
+            if fact["evidence"]=="official_closed_application_window":
+                checked=str(row.get("detail_checked_at") or "")[:10]
+                if (row.get("source_open_confirmed") is True
+                        and row.get("status_evidence")==fact["official_url"]
+                        and checked>=fact.get("reviewed_at","2026-11-17")):
+                    break
+                row.update(closure_confirmed=True,source_open_confirmed=False,
+                           rolling_confirmed=False,rolling_evidence=None,status="chiuso",
+                           reviewed_official_at=fact.get("reviewed_at","2026-11-17"),
+                           reviewed_official_basis=fact["evidence"],
+                           status_evidence=fact["official_url"],
+                           status_basis="Chiusura esplicita nella pagina ufficiale; data di chiusura non pubblicata")
+                docs=list(row.get("documents") or [])
+                if not any(d.get("url")==fact["official_url"] for d in docs):
+                    docs.append({"label":"Fonte ufficiale della verifica","url":fact["official_url"]})
+                row["documents"]=docs
+                break
             deadline=date.fromisoformat(fact["deadline"]) if fact.get("deadline") else None
             if deadline is None and not fact.get("rolling"):
                 continue
