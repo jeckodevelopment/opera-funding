@@ -207,5 +207,42 @@ class ExactDeadlineCorrectionTests(unittest.TestCase):
             self.assertEqual(rec["reviewed_official_at"],"2026-12-02")
             self.assertEqual(rec["deadline_source"],fact["official_url"])
 
+class PendingIssuerReconciliationTests(unittest.TestCase):
+    def test_scoped_closed_rolling_call_does_not_invent_date_or_override_reopening(self):
+        fact=next(f for f in FACTS if f["evidence"]=="official_closed_application_window")
+        r=row(fact)
+        r.update(rolling_confirmed=True,source_open_confirmed=True)
+        apply_reviewed_facts([r],FACTS,"2026-12-02T23:00:00+00:00")
+        self.assertTrue(r["closure_confirmed"])
+        self.assertIsNone(r["deadline"])
+        self.assertFalse(r["rolling_confirmed"])
+        self.assertEqual(effective_status(r,date(2026,12,2)),"CHIUSO")
+        reopened=row(fact)
+        reopened.update(source_open_confirmed=True,rolling_confirmed=True,
+                        status_evidence=fact["official_url"],rolling_evidence=fact["official_url"],
+                        detail_checked_at="2026-12-03T08:00:00+00:00")
+        apply_reviewed_facts([reopened],FACTS,"2026-12-03T08:00:00+00:00")
+        self.assertEqual(effective_status(reopened,date(2026,12,3)),"APERTO")
+
+    def test_renewed_csvnet_windows_and_closed_primary_sources(self):
+        selected=[f for f in FACTS if f.get("reviewed_at")=="2026-12-02"
+                  and f["match_path"].split("/")[-1] in {
+                    "supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue",
+                    "bando-2027-del-fondo-nazionale-per-la-rievocazione-storica",
+                    "bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia",
+                    "bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026",
+                    "CREA-CULT-2023-COOP"}]
+        self.assertEqual(len(selected),5)
+        for f in selected:
+            with self.subTest(path=f["match_path"]):
+                r=row(f)
+                apply_reviewed_facts([r],FACTS,"2026-12-02T23:00:00+00:00")
+                expected="APERTO" if f["evidence"]=="official_active_application_window" else "CHIUSO"
+                self.assertEqual(effective_status(r,date(2026,12,2)),expected)
+                self.assertEqual(r["deadline_source"],f["official_url"])
+                if expected=="APERTO":
+                    apply_reviewed_facts([r],FACTS,"2026-12-10T00:00:00+00:00")
+                    self.assertFalse(r["source_open_confirmed"])
+
 if __name__=="__main__":
     unittest.main()
