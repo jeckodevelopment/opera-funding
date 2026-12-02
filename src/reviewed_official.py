@@ -8,8 +8,18 @@ from urllib.parse import urlparse
 
 def apply_reviewed_facts(rows, facts, now):
     today=date.fromisoformat(now[:10])
+    # Keep historical snapshots reproducible: prefer the latest available review.
+    ordered=sorted(facts,key=lambda f:f.get("reviewed_at","2026-11-17"),reverse=True)
     for row in rows:
-        for fact in facts:
+        # A current issuer/API observation must not be overwritten by a snapshot.
+        if (row.get("issuer_verified_at")==now and row.get("issuer_official_url")
+                or row.get("source_id")=="eufunding"
+                and row.get("official_status_checked_at")==now
+                and row.get("status_evidence")==row.get("url")):
+            continue
+        for fact in ordered:
+            if date.fromisoformat(fact.get("reviewed_at","2026-11-17"))>today:
+                continue
             if row.get("source_id")!=fact["source_id"]:
                 continue
             url=urlparse(row.get("url") or "")
@@ -29,10 +39,10 @@ def apply_reviewed_facts(rows, facts, now):
             if deadline:
                 row["deadline"]=deadline.isoformat()
                 row["deadline_source"]=fact["official_url"]
-            row["reviewed_official_at"]="2026-11-17"
+            row["reviewed_official_at"]=fact.get("reviewed_at","2026-11-17")
             row["reviewed_official_basis"]=fact["evidence"]
             row["status_evidence"]=fact["official_url"]
-            row["deadline_verified_at"]=now
+            row["deadline_verified_at"]=row["reviewed_official_at"]+"T00:00:00+00:00"
             if fact.get("opening_date"):
                 row["opening_date"]=fact["opening_date"]
                 row["opening_evidence"]=fact["official_url"]
