@@ -82,7 +82,52 @@ def pdf_text_status(data, form_signatures=(), outcome_signatures=()):
     except Exception:
         return "pdf_non_interpretabile"
 
-def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
+def passage_fingerprint(value):
+    """Fingerprint exactly the extracted passage, ignoring case and whitespace."""
+    return sha256(" ".join(value.casefold().split()).encode("utf-8")).hexdigest()
+
+
+def reviewed_passage_comparison(policy, field, first_url, first_value, other_url, other_value):
+    """A human-reviewed pair is valid only for the exact observed passages."""
+    if not first_value or not other_value:
+        return None
+    observed={first_url:passage_fingerprint(first_value),
+              other_url:passage_fingerprint(other_value)}
+    if len(observed)!=2:
+        return None
+    for decision in policy.get("reviewed_passage_pairs",[]):
+        if (decision.get("field")==field
+                and decision.get("passages")==observed
+                and decision.get("reviewed_at")
+                and decision.get("reason")):
+            return {"field":field,"passages":observed,
+                    "reviewed_at":decision["reviewed_at"],"reason":decision["reason"]}
+    return None
+
+
+def comparison_document_order(documents, policy, previous):
+    """Inspect an unrecorded discrepancy pair within the existing two-PDF cap.
+
+    Only explicitly selected page policies opt in, and only already attached
+    documents are reordered. Preserve earlier diagnostics until a fresh comparison.
+    """
+    if not policy.get("capture_comparison_passages"):
+        return documents
+    attached={d.get("url") for d in documents if isinstance(d,dict)}
+    preferred=set(policy.get("comparison_documents",[]))
+    for discrepancy in (previous or {}).get("assessment_document_discrepancies") or []:
+        if not isinstance(discrepancy,dict):
+            continue
+        if discrepancy.get("first_excerpt") and discrepancy.get("other_excerpt"):
+            continue
+        pair=[discrepancy.get("first_source"),discrepancy.get("other_source")]
+        if len(set(pair))==2 and all(u in attached and u in preferred for u in pair):
+            ranks={u:i for i,u in enumerate(pair)}
+            return sorted(documents,key=lambda d:ranks.get(d.get("url") if isinstance(d,dict) else None,2))
+    return documents
+
+
+def official_pdf_evidence(documents, source_url, session, allowed_to_fetch, previous=None):
     host = urlparse(source_url).hostname
     inspected = 0
     found_fields = {}
@@ -92,6 +137,7 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
     # Complementary official documents (call and FAQ) may contain different
     # applicant requirements. Keep the first source for conflicting passages.
     ordered,policy=reviewed_document_order(documents,source_url)
+    ordered=comparison_document_order(ordered,policy,previous)
     for item in ordered:
         url = item.get("url", "") if isinstance(item, dict) else ""
         address = urlparse(url)
@@ -171,8 +217,19 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
                 elif " ".join(found_fields[field].casefold().split()) != " ".join(value.casefold().split()):
                     # Different passages are NOT necessarily contradictory.
                     # A reviewer must resolve document priority and meaning.
-                    discrepancies.append({"field":field,"first_source":field_sources[field],
-                                          "other_source":url,"status":"testi_diversi_da_verificare"})
+                    first_url=field_sources[field]
+                    first_value=found_fields[field]
+                    reviewed=reviewed_passage_comparison(policy,field,first_url,first_value,url,value)
+                    if reviewed is not None:
+                        diagnostics[-1].setdefault("reviewed_passage_comparisons",[]).append(reviewed)
+                        continue
+                    discrepancy={"field":field,"first_source":first_url,
+                                 "other_source":url,"status":"testi_diversi_da_verificare"}
+                    if policy.get("capture_comparison_passages"):
+                        discrepancy.update(first_excerpt=first_value[:650],other_excerpt=value[:650],
+                                           first_fingerprint=passage_fingerprint(first_value),
+                                           other_fingerprint=passage_fingerprint(value))
+                    discrepancies.append(discrepancy)
             if len(found_fields) == len(LABELS) and not policy:
                 break
         except Exception:

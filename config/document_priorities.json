@@ -438,7 +438,12 @@
     "preferred": [
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
     ],
-    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione."
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4800/DD-7343-2026_Determina_Avviso_Contributi_2027.pdf"
+    ]
   },
   {
     "page": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
@@ -448,7 +453,13 @@
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
     ],
-    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione."
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf"
+    ]
   },
   {
     "page": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
@@ -458,7 +469,12 @@
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
       "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf"
     ],
-    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione."
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione. Riesame del 2 dicembre: acquisire i passaggi esatti delle coppie già segnalate; non risolvere una difformità per il solo ruolo del documento.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf"
+    ]
   },
   {
     "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",

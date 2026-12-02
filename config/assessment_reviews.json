@@ -1533,9 +1533,10 @@
     "programme_objectives_excerpt": "Interventi di interesse collettivo, inclusi cultura ed educazione, da svolgere nella comunità locale.",
     "funded_activities_excerpt": "Progetti culturali, educativi, sociali o di altra natura coerenti con gli indirizzi 2027, da realizzare nell'anno solare.",
     "beneficiaries_excerpt": "Associazioni iscritte all'apposito registro con sede o attività nel Comune; comitati formalmente costituiti, altri soggetti non profit con personalità giuridica e organismi non profit anche senza sede cittadina per progetti riguardanti la comunità locale.",
-    "requirements_excerpt": "Domanda digitale dal 23 novembre 2026 al 7 gennaio 2027; progetto e preventivo; contributo massimo 80% delle spese previste al netto delle entrate. Esclusi soggetti con pendenze amministrative o legati a partiti. Valutazione di ricaduta locale, esperienza, volontariato e collaborazione.",
+    "requirements_excerpt": "Domanda digitale dal 23 novembre 2026 al 7 gennaio 2027; progetto e preventivo; contributo massimo 80% delle spese previste al netto delle entrate. Esclusi soggetti con pendenze amministrative o legati a partiti. Valutazione di ricaduta locale, esperienza, volontariato e collaborazione. Dieci criteri fino a 6 punti ciascuno, soglia 30/60. Per partenariati scolastici occorre la lettera di adesione firmata dal dirigente scolastico.",
     "assessment_gaps": [
-      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate."
+      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate.",
+      "L'esperienza specifica pregressa è un criterio di valutazione (fino a 6 punti), non una soglia autonoma accertata. Non duplicare giustificativi fra circoscrizioni."
     ],
     "reviewed_field_sources": {
       "programme_objectives_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
@@ -1557,6 +1558,11 @@
       {
         "category": "cofinanziamento",
         "excerpt": "Contributo fino all'80% delle spese preventivate al netto delle entrate.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
+      },
+      {
+        "category": "partenariato",
+        "excerpt": "Per progetti con partenariato scolastico, lettera di adesione sottoscritta dal dirigente scolastico.",
         "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
       }
     ]

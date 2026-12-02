@@ -189,7 +189,7 @@ def enrich(item, source, session, eligible_to_fetch):
             if deadline:
                 parsed["deadline"] = deadline
                 parsed["deadline_source"] = document_url
-        pdf_facts = official_pdf_evidence(parsed["documents"], url, session, eligible_to_fetch)
+        pdf_facts = official_pdf_evidence(parsed["documents"], url, session, eligible_to_fetch, previous=item)
         pdf_sources = pdf_facts.get("assessment_field_sources") or {}
         for key, value in pdf_facts.items():
             if key in ("assessment_evidence_source", "assessment_field_sources",
