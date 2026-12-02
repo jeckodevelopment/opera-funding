@@ -165,13 +165,47 @@ class SnapshotPrecedenceTests(unittest.TestCase):
         self.assertTrue(issuer["source_open_confirmed"])
 
     def test_erasmus_new_facts_not_applied_before_review(self):
-        facts=[f for f in FACTS if f.get("reviewed_at")=="2026-12-02" and f["source_id"]=="volto"]
+        facts=[f for f in FACTS if f.get("reviewed_at")=="2026-12-02" and f["source_id"]=="volto"
+               and f["official_url"].startswith("https://erasmus-plus.ec.europa.eu/programme-guide/")]
         self.assertEqual(len(facts),5)
         rows=[row(f) for f in facts]
         apply_reviewed_facts(rows,facts,"2026-12-01T00:00:00+00:00")
         self.assertTrue(all(not r.get("source_open_confirmed") for r in rows))
         apply_reviewed_facts(rows,facts,"2026-12-02T00:00:00+00:00")
         self.assertTrue(all(r["source_open_confirmed"] for r in rows))
+
+
+class ExactDeadlineCorrectionTests(unittest.TestCase):
+    def test_ceb_2027_repairs_only_known_stale_date(self):
+        fact=next(f for f in FACTS if f.get("replace_inferred_deadline")=="2022-04-20")
+        rec=row(fact,"2022-04-20")
+        rec.update(status="chiuso",closure_confirmed=False)
+        apply_reviewed_facts([rec],FACTS,"2026-12-02T22:00:00+00:00")
+        self.assertEqual(rec["deadline"],"2027-01-14")
+        self.assertEqual(effective_status(rec,date(2026,12,2)),"APERTO")
+        apply_reviewed_facts([rec],FACTS,"2026-12-10T00:00:00+00:00")
+        self.assertEqual(effective_status(rec,date(2026,12,10)),"DA VERIFICARE")
+        conflicting=row(fact,"2027-01-20")
+        apply_reviewed_facts([conflicting],FACTS,"2026-12-02T22:00:00+00:00")
+        self.assertEqual(conflicting["deadline"],"2027-01-20")
+        closed=row(fact,"2022-04-20")
+        closed["closure_confirmed"]=True
+        apply_reviewed_facts([closed],FACTS,"2026-12-02T22:00:00+00:00")
+        self.assertEqual(closed["deadline"],"2022-04-20")
+        self.assertTrue(closed["closure_confirmed"])
+
+    def test_new_private_reviews_are_dated_and_expire(self):
+        selected=[f for f in FACTS if f.get("reviewed_at")=="2026-12-02"
+                  and f["source_id"]=="volto" and f["match_path"].split("/")[-1] in {
+                    "erase-indifference-challenge-2026","call-for-ideas-2026-di-fondazione-allianz-umanamente","linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo","bando-natura-di-prossimita","premio-edufin-index-2026-2027-donne-che-contano","premio-ceb-per-la-coesione-sociale-edizione-2027","bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase"
+                  }]
+        self.assertEqual(len(selected),7)
+        for fact in selected:
+            rec=row(fact)
+            apply_reviewed_facts([rec],[fact],"2026-12-02T22:00:00+00:00")
+            self.assertEqual(effective_status(rec,date(2026,12,2)),"APERTO")
+            self.assertEqual(rec["reviewed_official_at"],"2026-12-02")
+            self.assertEqual(rec["deadline_source"],fact["official_url"])
 
 if __name__=="__main__":
     unittest.main()

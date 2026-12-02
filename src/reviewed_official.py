@@ -33,8 +33,17 @@ def apply_reviewed_facts(rows, facts, now):
             if deadline is None and not fact.get("rolling"):
                 continue
             # Preserve fresher live facts and do not overwrite contradictory dates.
+            # A correction may name the exact wrong historical date. It is not
+            # permission to replace any subsequently published deadline.
+            corrected_inferred_date=bool(
+                deadline and fact.get("replace_inferred_deadline")
+                and row.get("deadline")==fact["replace_inferred_deadline"]
+                and not row.get("closure_confirmed")
+                and fact.get("opening_date")
+                and date.fromisoformat(fact["opening_date"])<=today<=deadline)
             if (deadline and row.get("deadline") and row["deadline"]!=deadline.isoformat()
-                    and not fact.get("supersede_inferred_deadline")):
+                    and not fact.get("supersede_inferred_deadline")
+                    and not corrected_inferred_date):
                 continue
             if deadline:
                 row["deadline"]=deadline.isoformat()
@@ -51,6 +60,10 @@ def apply_reviewed_facts(rows, facts, now):
                                 and fact["evidence"]!="official_expired_application_deadline")
             row["source_open_confirmed"]=open_confirmed
             row["closure_confirmed"]=bool(deadline and today>deadline)
+            if corrected_inferred_date:
+                # The old closed status was derived from the replaced date,
+                # not an official decision to close the current edition.
+                row["status"]="aperto (verifica ufficiale datata)" if open_confirmed else "non verificato"
             if fact.get("rolling"):
                 row["rolling_confirmed"]=bool(open_confirmed)
                 row["rolling_evidence"]=fact["official_url"] if open_confirmed else None

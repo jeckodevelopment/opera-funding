@@ -391,5 +391,82 @@
     "deadline": "2026-07-09",
     "evidence": "official_expired_application_deadline",
     "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/erase-indifference-challenge-2026",
+    "official_url": "https://www.eraseindifference.org/challenge/",
+    "deadline": "2026-12-04",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-04",
+    "opening_date": "2026-10-30"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/call-for-ideas-2026-di-fondazione-allianz-umanamente",
+    "official_url": "https://umanamente.allianz.it/",
+    "deadline": "2026-12-10",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09",
+    "opening_date": "2026-11-11"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "volontariatotorino.it",
+    "match_path": "/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo",
+    "official_url": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
+    "deadline": "2026-12-31",
+    "evidence": "official_rolling_application_process",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09",
+    "rolling": true
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/bando-natura-di-prossimita",
+    "official_url": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+    "deadline": "2026-12-23",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/premio-edufin-index-2026-2027-donne-che-contano",
+    "official_url": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+    "deadline": "2026-12-20",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09",
+    "opening_date": "2026-10-05"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/premio-ceb-per-la-coesione-sociale-edizione-2027",
+    "official_url": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/",
+    "deadline": "2027-01-14",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09",
+    "opening_date": "2026-12-01",
+    "replace_inferred_deadline": "2022-04-20"
+  },
+  {
+    "source_id": "volto",
+    "match_host": "infobandi.csvnet.it",
+    "match_path": "/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
+    "official_url": "https://www.oxfamitalia.org/copower/",
+    "deadline": "2027-03-01",
+    "evidence": "official_active_application_window",
+    "reviewed_at": "2026-12-02",
+    "review_valid_until": "2026-12-09",
+    "opening_date": "2026-12-01"
   }
 ]
