@@ -40,21 +40,25 @@
       "source_id": "torino",
       "url": "https://bandi.comune.torino.it/avviso/terzo-avviso-pubblico-concessione-lerogazione-contributi-ordinari-altri-benefici-economici",
       "disposition": "bando_storico_con_limiti_documentali",
-      "motive": "Bando comunale storico; differenza testuale fra atti amministrativi e avviso non equivale a contraddizione, richiede priorità documentale",
+      "motive": "Bando comunale storico: il rilievo corrente riguarda la determina di proroga del termine rispetto al testo operativo; non costituisce da solo una divergenza giuridica risolta.",
       "observed_issue_signatures": [
-        "testi_diversi_da_verificare|https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf|programme_objectives_excerpt"
-      ]
+        "testi_diversi_da_verificare|https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/DD_proroga_termine_Terzo_Avviso.pdf|programme_objectives_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 15,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-pubblico-manifestazione-interesse-utile-allindividuazione-operatori-economici-invitare",
       "disposition": "riferimento_non_finanziamento",
-      "motive": "Manifestazione per affidamento di componentistica ad operatori economici, non contributo culturale",
+      "motive": "Manifestazione per affidamento di componentistica: procedura di acquisizione, non finanziamento. Restano quattro confronti documentali registrati, inclusi campi ripetuti su coppie diverse.",
       "observed_issue_signatures": [
         "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DD-A17_494_2026%20-%20File%20primario%20-%20DD-A17-494-2026.pdf|programme_objectives_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DD-A17_494_2026%20-%20File%20primario%20-%20DD-A17-494-2026.pdf|programme_objectives_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DD-A17_494_2026%20-%20File%20primario%20-%20DD-A17-494-2026.pdf|requirements_excerpt",
         "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DD-A17_494_2026%20-%20File%20primario%20-%20DD-A17-494-2026.pdf|requirements_excerpt"
-      ]
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 16,
@@ -93,22 +97,27 @@
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027",
       "disposition": "bando_storico_con_limiti_documentali",
-      "motive": "Bando servizio civile regionale 2027: confronto fra approvazione e allegati, da preservare come limite storico",
+      "motive": "Bando regionale di servizio civile: confronto fra atto di approvazione e allegati, da conservare come limite storico; non si attesta la riconciliazione del testo.",
       "observed_issue_signatures": [
-        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/Bando%20Enti%20-%20All.%20A.pdf|programme_objectives_excerpt"
-      ]
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/dda2200001617_11300.pdf|programme_objectives_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 27,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/sostegno-progetti-favore-dei-minori-vittime-violenza-assistita-azione-5",
       "disposition": "bando_storico_con_limiti_documentali",
-      "motive": "Sostegno a progetti sui minori: atti di approvazione e testo del bando hanno sezioni diverse",
+      "motive": "Bando storico per sostegno ai minori: i sei rilievi riguardano il confronto fra deliberazione, determina e testo operativo. Si conservano tutti i confronti.",
       "observed_issue_signatures": [
         "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_2.pdf|beneficiaries_excerpt",
         "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_2.pdf|programme_objectives_excerpt",
-        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_2.pdf|requirements_excerpt"
-      ]
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_2.pdf|requirements_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/dgr_03149_990_05102026_2.pdf|beneficiaries_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/dgr_03149_990_05102026_2.pdf|programme_objectives_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/dgr_03149_990_05102026_2.pdf|requirements_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 124,
@@ -177,10 +186,12 @@
       "source_id": "culturatorino",
       "url": "https://fpct.it/bandi-avvisi/avviso-esplorativo-per-lacquisizione-di-manifestazioni-di-interesse-per-la-stipulazione-di-un-contratto-di-licenza-duso-del-marchio-exposed-torino-foto-festival/",
       "disposition": "riferimento_non_finanziamento",
-      "motive": "Licenza d'uso di un marchio, non contributo o finanziamento culturale",
+      "motive": "Procedura per licenza d'uso del marchio EXPOSED: avviso e allegato contrattuale, non erogazione di contributi a candidati.",
       "observed_issue_signatures": [
+        "nessuna_evidenza_estratta|https://fpct.it/wp-content/uploads/2026/06/ALLEGATO-C_CONTRATTO.docx.pdf|",
         "nessuna_evidenza_estratta|https://fpct.it/wp-content/uploads/2026/06/AVVISO-PUBBLICO-MANIFESTAZIONE-DINTERESSE.docx.pdf|"
-      ]
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 131,
@@ -197,11 +208,11 @@
       "source_id": "culturatorino",
       "url": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
       "disposition": "bando_storico_con_limiti_documentali",
-      "motive": "Avviso Bruno Caccia e graduatoria: la mancata estrazione del testo ufficiale non può essere sanata tramite l'esito",
+      "motive": "Avviso storico di promozione della legalità: permane un documento senza evidenza estratta; non si certifica il contenuto integrale.",
       "observed_issue_signatures": [
-        "nessuna_evidenza_estratta|https://fpct.it/wp-content/uploads/2026/02/Graduatoria_Bruno-Caccia-2026.pdf|",
         "nessuna_evidenza_estratta|https://fpct.it/wp-content/uploads/2026/03/Avviso_BrunoCaccia2026.pdf|"
-      ]
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 133,
@@ -282,11 +293,12 @@
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/",
       "disposition": "bando_storico_con_limiti_documentali",
-      "motive": "La Bella Stagione 2026: testo del bando e PDF secondari contengono passaggi differenti",
+      "motive": "Bando La Bella Stagione 2026 concluso; il rilievo corrente riguarda il documento di esito, non un nuovo avviso di candidatura.",
       "observed_issue_signatures": [
-        "testi_diversi_da_verificare|https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-csp-LBS26-.pdf|programme_objectives_excerpt"
+        "testi_diversi_da_verificare|https://www.compagniadisanpaolo.it/wp-content/uploads/ESITI_La-Bella-Stagione-2026.pdf|programme_objectives_excerpt"
       ],
-      "catalog_title": "La Bella Stagione 2026"
+      "catalog_title": "La Bella Stagione 2026",
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 191,
@@ -346,30 +358,39 @@
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-4-2026-agenzia-accoglienza-promozione-turistica-locale-turismo-torino-provincia-scrl",
       "disposition": "riferimento_non_finanziamento",
-      "motive": "Nomina di componenti di organi di agenzia turistica, non finanziamento",
+      "motive": "Nomina del presidente del consiglio di amministrazione: atto e allegato di ammissione alla procedura, non finanziamento a progetti.",
       "observed_issue_signatures": [
-        "nessuna_evidenza_estratta|https://bandi.regione.piemonte.it/system/files/DGR_3289_2026%20-%20Allegato%20N%C2%B0%201%20-%20DGR-3289-2026-All_1-amm_TTO_cda.pdf|"
-      ]
+        "nessuna_evidenza_estratta|https://bandi.regione.piemonte.it/system/files/DGR_3289_2026%20-%20Allegato%20N%C2%B0%201%20-%20DGR-3289-2026-All_1-amm_TTO_cda.pdf|",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/DGR_3289_2026%20-%20File%20primario%20-%20DGR-3289-2026.pdf|programme_objectives_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 256,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/formazione-individuale-continua-permanente-2023-2027-avviso-aggiornato",
       "disposition": "bando_storico_con_limiti_documentali",
-      "motive": "Formazione continua: FAQ e note operative sono complementari e necessitano verifica gerarchia atti",
+      "motive": "Avviso storico di formazione individuale: quattro differenze con le FAQ di aggiornamento; conservare i rilievi senza assumere equivalenza fra i testi.",
       "observed_issue_signatures": [
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/FAQ_aggiornamento_febbraio_2026.pdf|beneficiaries_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/FAQ_aggiornamento_febbraio_2026.pdf|programme_objectives_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/FAQ_aggiornamento_febbraio_2026.pdf|requirements_excerpt",
         "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/FAQ_aggiornamento_febbraio_2026.pdf|requirements_excerpt"
-      ]
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 267,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari",
       "disposition": "riferimento_non_finanziamento",
-      "motive": "Selezione di intermediari bancari per provvista BEI, non contributo a progetti culturali",
+      "motive": "Selezione degli intermediari bancari per provvista BEI: procedura riservata agli intermediari, non erogazione diretta a progetti culturali. Conservare i confronti.",
       "observed_issue_signatures": [
-        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/Avviso_banche_REV9_rettifica.pdf|requirements_excerpt"
-      ]
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/Avviso_banche_REV9_rettifica.pdf|requirements_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/D.D.%204%20settembre%202026%2C%20n.%20381%20BUR.pdf|programme_objectives_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/D.D.%204%20settembre%202026%2C%20n.%20381%20BUR.pdf|requirements_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 268,
@@ -387,12 +408,13 @@
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento",
       "disposition": "bando_storico_con_limiti_documentali",
-      "motive": "Mercati rionali: documenti di graduatoria e atti originari descrivono fasi distinte",
+      "motive": "Bando storico per investimenti nei mercati rionali: i rilievi correnti riguardano la graduatoria, non una nuova apertura né una definizione completa dei requisiti.",
       "observed_issue_signatures": [
-        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/D.D.%20n.%20354%20-%2027%20Luglio%202026.pdf|beneficiaries_excerpt",
-        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/D.D.%20n.%20354%20-%2027%20Luglio%202026.pdf|programme_objectives_excerpt",
-        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/D.D.%20n.%20354%20-%2027%20Luglio%202026.pdf|requirements_excerpt"
-      ]
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/D.D.%20n.%20660%20-%2010%20Novembre%202026%20Graduatoria%20mercati%20Rionali.pdf|beneficiaries_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/D.D.%20n.%20660%20-%2010%20Novembre%202026%20Graduatoria%20mercati%20Rionali.pdf|programme_objectives_excerpt",
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/D.D.%20n.%20660%20-%2010%20Novembre%202026%20Graduatoria%20mercati%20Rionali.pdf|requirements_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
     },
     {
       "public_id": 270,
@@ -413,6 +435,79 @@
       "observed_issue_signatures": [
         "testo_non_estratto|https://bandi.regione.piemonte.it/system/files/AVVISO%20DSS.pdf|"
       ]
+    },
+    {
+      "public_id": 8,
+      "source_id": "torino",
+      "url": "https://bandi.comune.torino.it/avviso/invito-presentare-progetti-iniziative-varie-anno-2027-circoscrizione-7",
+      "disposition": "bando_storico_con_limiti_documentali",
+      "motive": "Avviso circoscrizionale 2027 chiuso il 26 novembre 2026; il PDF della determina non ha testo estraibile. La valutazione del settore culturale deriva dalla precedente revisione dell'avviso specifico, non dalla lettura integrale della determina.",
+      "observed_issue_signatures": [
+        "testo_non_estratto|https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/DD-6059-2026.pdf|"
+      ],
+      "reviewed_at": "2026-12-03"
+    },
+    {
+      "public_id": 23,
+      "source_id": "piemonte",
+      "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-142016-art-20-contributi-iniziative-comunicazione-promo-pubblicita-nellambito-manifestazioni",
+      "disposition": "bando_storico_con_limiti_documentali",
+      "motive": "Bando turistico 2026 chiuso il 24 novembre; permane un confronto con le FAQ. Non si attesta l'equivalenza dei requisiti.",
+      "observed_issue_signatures": [
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/faq%20art%2020_20%20novembre%20%281%29.pdf|requirements_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
+    },
+    {
+      "public_id": 170,
+      "source_id": "mic",
+      "url": "https://spettacolo.cultura.gov.it/contributi-fnsv-fondo-nazionale-per-lo-spettacolo-dal-vivo/",
+      "disposition": "riferimento_non_finanziamento",
+      "motive": "Pagina ministeriale generale sul FNSV e sulla normativa, non una singola edizione candidabile. Quattro download non riusciti restano visibili; nessuna attestazione di lettura.",
+      "observed_issue_signatures": [
+        "download_non_riuscito|https://spettacolo.cultura.gov.it/wp-content/uploads/2014/09/DM_1-luglio-2014_FUS.pdf|",
+        "download_non_riuscito|https://spettacolo.cultura.gov.it/wp-content/uploads/2022/02/DM-25-ottobre-2021-FUS-2022-2024-e-modifiche-al-DM-27-luglio-2017.pdf|",
+        "download_non_riuscito|https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Legge-30-aprile-1985.-n.-163___-ATTO-COMPLETO-___.pdf|",
+        "download_non_riuscito|https://spettacolo.cultura.gov.it/wp-content/uploads/2025/01/D.M.-23-dicembre-2024-n.-463.pdf|"
+      ],
+      "reviewed_at": "2026-12-03"
+    },
+    {
+      "public_id": 180,
+      "source_id": "sanpaolo",
+      "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
+      "disposition": "bando_storico_con_limiti_documentali",
+      "motive": "Bando salute mentale chiuso il 15 giugno 2026. Restano rilievi sul regolamento generale e differenze rispetto alle FAQ, senza dichiarare i PDF integralmente verificati.",
+      "observed_issue_signatures": [
+        "nessuna_evidenza_estratta|https://www.compagniadisanpaolo.it/wp-content/uploads/Regolamento-AI_marzo-2020.pdf|",
+        "testi_diversi_da_verificare|https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni-FAQ.pdf|beneficiaries_excerpt",
+        "testi_diversi_da_verificare|https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni-FAQ.pdf|programme_objectives_excerpt",
+        "testi_diversi_da_verificare|https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni-FAQ.pdf|requirements_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
+    },
+    {
+      "public_id": 320,
+      "source_id": "piemonte",
+      "url": "https://bandi.regione.piemonte.it/concorsi-incarichi-stage/concorso-pubblico-assunzioni-tempo-indeterminato-area-istruttori-bando-n-221-istruttore",
+      "disposition": "riferimento_non_finanziamento",
+      "motive": "Concorso pubblico n. 221 per assunzione di istruttori amministrativo-contabili; il calendario delle prove riguarda reclutamento, non finanziamento a progetti.",
+      "observed_issue_signatures": [
+        "testi_diversi_da_verificare|https://bandi.regione.piemonte.it/system/files/Avviso%20e%20istruzioni%20ai%20candidati%20con%20calendario%20221.pdf|requirements_excerpt"
+      ],
+      "reviewed_at": "2026-12-03"
+    },
+    {
+      "public_id": 332,
+      "source_id": "piemonte",
+      "url": "https://bandi.regione.piemonte.it/concorsi-incarichi-stage/avviso-selezione-pubblica-incarico-dirigenziale-tempo-determinato",
+      "disposition": "riferimento_non_finanziamento",
+      "motive": "Selezione per incarico dirigenziale a tempo determinato per titoli e colloquio; atti ed esiti relativi al reclutamento, non contributi. Restano due documenti senza evidenze estratte.",
+      "observed_issue_signatures": [
+        "nessuna_evidenza_estratta|https://bandi.regione.piemonte.it/system/files/DD-A10-581-2026-TESTO_ATTO_ver_per_pubbl_timbrato.pdf|",
+        "nessuna_evidenza_estratta|https://bandi.regione.piemonte.it/system/files/Rep__DD-A10_29_09_2026_0000437_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A10-437-2026-All_1-Allegato_A%29_timbrato.pdf|"
+      ],
+      "reviewed_at": "2026-12-03"
     }
   ]
 }
