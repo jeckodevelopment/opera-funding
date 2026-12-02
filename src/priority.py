@@ -66,7 +66,7 @@ def check_priority(item, source, session, eligible, now, previous=None):
             if verified_alternative is not None:
                 facts=verified_alternative
         details=extract(response.text,response.url)
-        pdf_facts=official_pdf_evidence(details["documents"],response.url,session,eligible)
+        pdf_facts=official_pdf_evidence(details["documents"],response.url,session,eligible,previous=previous)
         for field in ("programme_objectives_excerpt","funded_activities_excerpt",
                       "beneficiaries_excerpt","requirements_excerpt"):
             if not details.get(field) and pdf_facts.get(field):
