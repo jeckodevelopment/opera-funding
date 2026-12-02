@@ -13,6 +13,7 @@ on:
       - 'src/funder_registry.py'
       - 'config/funders.json'
       - 'src/scan_integrity.py'
+      - 'src/scan_due.py'
       - 'src/notify.py'
       - 'src/catalog.py'
       - 'src/issuer_sources.py'
@@ -59,6 +60,9 @@ on:
     - cron: '41 5 * * *'
     - cron: '23 6 * * *'
     - cron: '11 7 * * *'
+    # Afternoon/evening recovery for dropped morning events and pending emails.
+    - cron: '47 13 * * *'
+    - cron: '37 19 * * *'
 permissions:
   contents: write
 concurrency:
@@ -79,13 +83,12 @@ jobs:
         run: |
           git fetch origin main
           git reset --hard origin/main
+      - run: pip install -r requirements.txt
       - name: Check daily scan freshness (Europe/Rome)
         id: due
         env:
           GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: python src/scan_due.py >> "$GITHUB_OUTPUT"
-      - run: pip install -r requirements.txt
-        if: steps.due.outputs.run_scan == 'true'
       - name: Scan funding sources
         id: scan
         if: steps.due.outputs.run_scan == 'true'
@@ -109,9 +112,11 @@ jobs:
             git rebase origin/main
             git push origin HEAD:main
           fi
+      # On a freshness skip, the gate has validated the already-published
+      # catalogue on main. Retry outstanding delivery without a new scan.
       - name: Notify on newly published relevant calls
         id: notify
-        if: steps.publish.outcome == 'success'
+        if: ${{ success() && (steps.publish.outcome == 'success' || steps.due.outputs.run_scan == 'false') }}
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           FUNDING_ALERT_RECIPIENT: ${{ secrets.FUNDING_ALERT_RECIPIENT }}
@@ -119,10 +124,13 @@ jobs:
       # Persist per-recipient delivery receipts even on partial sender failure.
       # An interrupted digest must not resend successfully delivered messages.
       - name: Commit notification delivery ledger
-        if: ${{ always() && !cancelled() && steps.publish.outcome == 'success' && steps.notify.outcome != 'skipped' }}
+        if: ${{ always() && !cancelled() && (steps.notify.outcome == 'success' || steps.notify.outcome == 'failure') }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ ! -f data/notification-state.json ]; then
+            exit 0
+          fi
           git add data/notification-state.json
           if ! git diff --cached --quiet; then
             git commit -m "data: persist funding notification deliveries"
