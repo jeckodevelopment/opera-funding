@@ -37,3 +37,7 @@ Sette schede verificate #148, #177, #255, #296, #305, #330, #334. #148, #177 e #
 - #305: https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/
 - #330: https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/
 - #334: https://www.oxfamitalia.org/copower/
+
+## Quinta tranche — ultimo bando aperto senza revisione individuale
+
+#275: pagina ufficiale Regione Piemonte ( https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026 ) e bando integrale ( https://bandi.regione.piemonte.it/system/files/BANDO%202026.pdf ; pp. 1–5, verifica visiva pp. 1 e 5). Beneficiari circoscritti alle organizzazioni di protezione civile iscritte all'elenco territoriale e ai gruppi degli enti locali; gli interventi riguardano dotazioni operative. Revisione di adeguatezza bassa e ostacolo documentato alla candidatura diretta di Opera+. Nessun cambiamento a scadenza, ID, regole di ammissione o diagnostica; applicazione nel prossimo scan.
