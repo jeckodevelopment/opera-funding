@@ -166,3 +166,35 @@ class ReviewedExclusionTests(unittest.TestCase):
         changed=dict(row,url="https://example.org/new",id="https://example.org/new")
         self.assertEqual(len(split_new_catalogue([changed],set())[0]),1)
 
+
+
+class HistoricalEuropeanReviewTests(unittest.TestCase):
+    def test_exact_historical_evidence_can_pass_gate_without_changing_deadline(self):
+        from assessment_reviews import apply_assessment_reviews
+        from reviewed_official import apply_reviewed_facts
+        from status import annotate
+        from adequacy import apply_adequacy
+        root=Path(__file__).resolve().parents[1]
+        reviews=json.loads((root/"config/assessment_reviews.json").read_text())
+        facts=json.loads((root/"config/reviewed_official_facts.json").read_text())
+        ids={282,283,284,286,287,288,289,290,291,292,293,294,295,304,324}
+        reviewed=[r for r in reviews if r["public_id"] in ids]
+        self.assertEqual(len(reviewed),len(ids))
+        for review in reviewed:
+            with self.subTest(public_id=review["public_id"]):
+                url=review["url"]
+                rec={"id":url.lower(),"url":url,"source_id":"eufunding",
+                     "public_id":review["public_id"],"title":"Historical Creative Europe call",
+                     "opportunity_type":"non classificato","link_status":"raggiungibile"}
+                apply_reviewed_facts([rec],facts,"2026-12-02T22:00:00+00:00")
+                deadline=rec["deadline"]
+                apply_assessment_reviews([rec],reviews)
+                from datetime import date
+                annotate(rec,date(2026,12,2))
+                apply_adequacy(rec)
+                self.assertEqual(rec["funding_status"],"CHIUSO")
+                self.assertEqual(rec["deadline"],deadline)
+                self.assertEqual(admission_reasons(rec),[])
+                self.assertTrue(all(rec.get(k) for k in ("programme_objectives_excerpt","funded_activities_excerpt","beneficiaries_excerpt","requirements_excerpt")))
+                self.assertEqual(rec["assessment_source"],review["evidence_url"])
+                self.assertTrue(rec["assessment_reviewed_at"])

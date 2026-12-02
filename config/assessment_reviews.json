@@ -1773,5 +1773,441 @@
       "beneficiaries_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
       "requirements_excerpt": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff"
     }
+  },
+  {
+    "public_id": 282,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-INNOVLAB",
+    "evidence_url": "https://www.fundingprogrammesportal.gov.cy/en/call/innovation-lab/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "Un progetto di innovazione didattica culturale potrebbe avere affinità, ma servono trasferibilità all'audiovisivo, consorzio e finalità specifiche del 2021.",
+    "programme_objectives_excerpt": "Sperimentare soluzioni digitali innovative riutilizzabili in più settori culturali e creativi.",
+    "funded_activities_excerpt": "Progettazione e test di strumenti digitali per audiovisivo e almeno un altro settore, con attenzione nel 2021 a sostenibilità e strumenti educativi contro la disinformazione.",
+    "beneficiaries_excerpt": "Enti pubblici o privati costituiti nei Paesi ammissibili di Europa Creativa.",
+    "requirements_excerpt": "Consorzio di almeno tre beneficiari, almeno due dei quali provenienti da Paesi partecipanti differenti; competenze intersettoriali incluso audiovisivo. Scadenza 5 ottobre 2021.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Minimo tre beneficiari, almeno due di Paesi differenti, con competenze anche audiovisive.",
+        "source": "https://www.fundingprogrammesportal.gov.cy/en/call/innovation-lab/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/innovation-lab/",
+      "funded_activities_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/innovation-lab/",
+      "beneficiaries_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/innovation-lab/",
+      "requirements_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/innovation-lab/"
+    }
+  },
+  {
+    "public_id": 283,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-JOURPART",
+    "evidence_url": "https://ec14-20.europacriativa.eu/calls/callsandresult/152",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La produzione di contenuti culturali non coincide con il giornalismo professionale richiesto dalla misura.",
+    "programme_objectives_excerpt": "Rafforzare sostenibilità economica, innovazione e cooperazione del giornalismo professionale.",
+    "funded_activities_excerpt": "Reti di professionisti, sperimentazione di modelli economici e formati giornalistici, sviluppo di competenze e distribuzione delle notizie.",
+    "beneficiaries_excerpt": "Organizzazioni operanti nell'ecosistema dei media informativi, in partenariati transnazionali.",
+    "requirements_excerpt": "Almeno tre partner di tre Paesi partecipanti, domanda del coordinatore; durata massima 24 mesi e cofinanziamento fino all'80%. Termine 26 agosto 2021.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Almeno tre partner di tre Paesi partecipanti.",
+        "source": "https://ec14-20.europacriativa.eu/calls/callsandresult/152"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://ec14-20.europacriativa.eu/calls/callsandresult/152",
+      "funded_activities_excerpt": "https://ec14-20.europacriativa.eu/calls/callsandresult/152",
+      "beneficiaries_excerpt": "https://ec14-20.europacriativa.eu/calls/callsandresult/152",
+      "requirements_excerpt": "https://ec14-20.europacriativa.eu/calls/callsandresult/152"
+    }
+  },
+  {
+    "public_id": 284,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2022-MEDIALITERACY",
+    "evidence_url": "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "Possibile affinità con strumenti didattici digitali, solo se l'obiettivo è l'alfabetizzazione ai media e non la semplice conoscenza dell'opera lirica.",
+    "programme_objectives_excerpt": "Sviluppare capacità critica dei cittadini rispetto ai media e contrastare la disinformazione.",
+    "funded_activities_excerpt": "Materiali multilingue, strumenti interattivi, scambio di pratiche e innovazione nell'alfabetizzazione mediatica.",
+    "beneficiaries_excerpt": "Enti profit e non profit, autorità, organizzazioni internazionali, enti di ricerca, educativi e media con competenze pertinenti.",
+    "requirements_excerpt": "Minimo tre enti di tre Paesi ammissibili; almeno due delle aree tematiche indicate dalla call; scadenza 6 aprile 2022.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Minimo tre enti di tre Paesi ammissibili.",
+        "source": "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy/",
+      "funded_activities_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy/",
+      "beneficiaries_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy/",
+      "requirements_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy/"
+    }
+  },
+  {
+    "public_id": 286,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-CINNET",
+    "evidence_url": "https://www.fundingprogrammesportal.gov.cy/en/call/networks-of-european-cinemas/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Opera+ non risulta una rete di sale cinematografiche; l'organizzazione di eventi lirici non sostituisce tale requisito.",
+    "programme_objectives_excerpt": "Ampliare il pubblico cinematografico europeo e la circolazione di film europei non nazionali.",
+    "funded_activities_excerpt": "Reti di sale, attività di promozione e sostegno alle sale aderenti, iniziative collaborative e innovative.",
+    "beneficiaries_excerpt": "Reti europee di sale cinematografiche, costituite come soggetti giuridici nei Paesi ammissibili.",
+    "requirements_excerpt": "Il richiedente deve essere una rete di cinema; criteri specifici di rete nel documento della call (p. 9). Tasso indicato 95%; scadenza 28 luglio 2022.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Il richiedente deve essere una rete europea di sale cinematografiche.",
+        "source": "https://www.fundingprogrammesportal.gov.cy/en/call/networks-of-european-cinemas/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/networks-of-european-cinemas/",
+      "funded_activities_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/networks-of-european-cinemas/",
+      "beneficiaries_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/networks-of-european-cinemas/",
+      "requirements_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/networks-of-european-cinemas/"
+    }
+  },
+  {
+    "public_id": 287,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMDIST",
+    "evidence_url": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La divulgazione lirica e i corsi online non dimostrano l'esercizio professionale della distribuzione cinematografica.",
+    "programme_objectives_excerpt": "Rafforzare la circolazione transnazionale di film europei recenti non nazionali.",
+    "funded_activities_excerpt": "Reinvestimento in acquisizione di diritti, coproduzione, promozione e distribuzione dei film ammissibili.",
+    "beneficiaries_excerpt": "Società europee di distribuzione cinematografica attive commercialmente e stabilite nei Paesi MEDIA ammissibili.",
+    "requirements_excerpt": "Attività commerciale di distribuzione cinematografica nei Paesi MEDIA, requisiti specifici dei distributori alle pp. 9–10 della call. Scadenza 5 aprile 2022.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Attività commerciale come distributore cinematografico europeo.",
+        "source": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution/",
+      "funded_activities_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution/",
+      "beneficiaries_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution/",
+      "requirements_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution/"
+    }
+  },
+  {
+    "public_id": 288,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMOVE",
+    "evidence_url": "https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Non è un finanziamento per la realizzazione di corsi o per la promozione lirica in sé: occorre un agente di vendita cinematografica.",
+    "programme_objectives_excerpt": "Aumentare la circolazione internazionale di film europei non nazionali.",
+    "funded_activities_excerpt": "Campagne coordinate di distribuzione cinematografica e online in più Paesi, incluse promozione e accessibilità.",
+    "beneficiaries_excerpt": "Agenti di vendita cinematografica europei stabiliti nei Paesi MEDIA e conformi ai requisiti di proprietà.",
+    "requirements_excerpt": "Coordinamento della campagna da parte dell'agente di vendita del film; distribuzione transnazionale dei film ammissibili; tasso indicato 90%. Finestra censita chiusa il 15 marzo 2022.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Richiedente agente di vendita cinematografica europeo.",
+        "source": "https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/",
+      "funded_activities_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/",
+      "beneficiaries_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/",
+      "requirements_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/"
+    }
+  },
+  {
+    "public_id": 289,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMSALES",
+    "evidence_url": "https://kreatywna-europa.eu/wp-content/uploads/2022/02/call-fiche_crea-media-2022-filmsales_en.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La misura è riservata alla filiera commerciale cinematografica, non alla divulgazione musicale.",
+    "programme_objectives_excerpt": "Rafforzare la circolazione transnazionale di film europei recenti non nazionali.",
+    "funded_activities_excerpt": "Reinvestire fondi parametrati ai risultati commerciali in acquisizione, promozione e distribuzione internazionale di film europei.",
+    "beneficiaries_excerpt": "Agenti europei di vendita cinematografica che operano commercialmente per conto dei produttori nei Paesi MEDIA.",
+    "requirements_excerpt": "Mandato scritto del produttore per ogni film dichiarato o sostenuto; soggetto giuridico e condizioni MEDIA di sede e proprietà. Termine 14 giugno 2022.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Agente di vendita europeo con mandato scritto del produttore.",
+        "source": "https://kreatywna-europa.eu/wp-content/uploads/2022/02/call-fiche_crea-media-2022-filmsales_en.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://kreatywna-europa.eu/wp-content/uploads/2022/02/call-fiche_crea-media-2022-filmsales_en.pdf",
+      "funded_activities_excerpt": "https://kreatywna-europa.eu/wp-content/uploads/2022/02/call-fiche_crea-media-2022-filmsales_en.pdf",
+      "beneficiaries_excerpt": "https://kreatywna-europa.eu/wp-content/uploads/2022/02/call-fiche_crea-media-2022-filmsales_en.pdf",
+      "requirements_excerpt": "https://kreatywna-europa.eu/wp-content/uploads/2022/02/call-fiche_crea-media-2022-filmsales_en.pdf"
+    }
+  },
+  {
+    "public_id": 290,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-MARKETNET",
+    "evidence_url": "https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Un festival o corso lirico non equivale a un mercato professionale audiovisivo con effetti sulla circolazione e vendita delle opere.",
+    "programme_objectives_excerpt": "Favorire scambi professionali e visibilità commerciale delle opere audiovisive europee.",
+    "funded_activities_excerpt": "Mercati fisici e digitali, eventi professionali e networking audiovisivo orientati a contenuti e tecnologie.",
+    "beneficiaries_excerpt": "Soggetti giuridici pubblici o privati nei Paesi ammissibili, con capacità operativa pertinente alle attività audiovisive.",
+    "requirements_excerpt": "Progetto di mercato o networking professionale audiovisivo; presentazione elettronica delle sezioni A, B e C, parte B massimo 70 pagine. Scadenza 28 giugno 2022.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Progetto di mercato o networking per professionisti audiovisivi.",
+        "source": "https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf",
+      "funded_activities_excerpt": "https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf",
+      "beneficiaries_excerpt": "https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf",
+      "requirements_excerpt": "https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf"
+    }
+  },
+  {
+    "public_id": 291,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2023-DEVVGIM",
+    "evidence_url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/cultura/attivita-culturali-spettacolo/europa-creativa-sviluppo-videogame-e-contenuti-immersivi-RLA12022034202",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Una piattaforma di formazione lirica non coincide con lo sviluppo commerciale di un'opera narrativa interattiva.",
+    "programme_objectives_excerpt": "Rafforzare la competitività internazionale delle imprese europee di videogiochi e contenuti immersivi.",
+    "funded_activities_excerpt": "Sviluppo di videogiochi ed esperienze interattive immersive con possibilità di diffusione globale e conservazione della proprietà intellettuale.",
+    "beneficiaries_excerpt": "Produttori di videogiochi, studi XR e società di produzione audiovisiva.",
+    "requirements_excerpt": "Progetto destinato allo sviluppo di un'opera interattiva narrativa; capacità produttiva ed esperienza commerciale documentate secondo call. Scadenza 1 marzo 2023.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni.",
+      "Requisiti integrati dal riepilogo AMCC della stessa edizione; fonte regionale per beneficiari, obiettivi e scadenza."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Attività come produttore di videogiochi, studio XR o società audiovisiva.",
+        "source": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/cultura/attivita-culturali-spettacolo/europa-creativa-sviluppo-videogame-e-contenuti-immersivi-RLA12022034202"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/cultura/attivita-culturali-spettacolo/europa-creativa-sviluppo-videogame-e-contenuti-immersivi-RLA12022034202",
+      "funded_activities_excerpt": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/cultura/attivita-culturali-spettacolo/europa-creativa-sviluppo-videogame-e-contenuti-immersivi-RLA12022034202",
+      "beneficiaries_excerpt": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/cultura/attivita-culturali-spettacolo/europa-creativa-sviluppo-videogame-e-contenuti-immersivi-RLA12022034202",
+      "requirements_excerpt": "https://a-mcc.eu/en/funding/calls/video-game-and-immersive-content-development-crea-media-2023-devvgim/"
+    }
+  },
+  {
+    "public_id": 292,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2025-FILMDIST",
+    "evidence_url": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution-4/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La divulgazione lirica e i corsi online non dimostrano l'esercizio professionale della distribuzione cinematografica.",
+    "programme_objectives_excerpt": "Rafforzare la circolazione transnazionale di film europei recenti non nazionali.",
+    "funded_activities_excerpt": "Reinvestimento in acquisizione di diritti, coproduzione, promozione e distribuzione dei film ammissibili.",
+    "beneficiaries_excerpt": "Società europee di distribuzione cinematografica attive commercialmente e stabilite nei Paesi MEDIA ammissibili.",
+    "requirements_excerpt": "Titolarità dei diritti per la distribuzione cinematografica nel territorio, gestione diretta della distribuzione e delle relative spese; singolo beneficiario. Tasso 70%; scadenza 24 aprile 2025.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Diritti di distribuzione cinematografica e gestione diretta delle operazioni e dei costi.",
+        "source": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution-4/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution-4/",
+      "funded_activities_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution-4/",
+      "beneficiaries_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution-4/",
+      "requirements_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution-4/"
+    }
+  },
+  {
+    "public_id": 293,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-CODEV",
+    "evidence_url": "https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "I corsi e programmi didattici non sono opere ammesse a questa edizione; manca la prova di un partenariato fra produttori indipendenti.",
+    "programme_objectives_excerpt": "Sostenere lo sviluppo congiunto di opere audiovisive europee indipendenti.",
+    "funded_activities_excerpt": "Cosviluppo di opere di finzione, animazione e documentario creativo per cinema, televisione o piattaforme digitali.",
+    "beneficiaries_excerpt": "Produttori audiovisivi indipendenti con sede nei Paesi MEDIA e requisiti di proprietà.",
+    "requirements_excerpt": "Consorzio di almeno due produttori in due Paesi; coordinatore con opera precedente distribuita commercialmente in almeno tre territori esteri dal 2019; diritti sul progetto; programmi didattici esclusi. Scadenza 25 febbraio 2026.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Due produttori indipendenti di due Paesi diversi.",
+        "source": "https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026",
+      "funded_activities_excerpt": "https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026",
+      "beneficiaries_excerpt": "https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026",
+      "requirements_excerpt": "https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026"
+    }
+  },
+  {
+    "public_id": 294,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-DEVMINISLATE",
+    "evidence_url": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Il perimetro territoriale esclude l'Italia e la misura non finanzia programmi didattici; nessuna candidatura autonoma dell'associazione italiana.",
+    "programme_objectives_excerpt": "Rafforzare le società indipendenti di produzione audiovisiva nei Paesi a bassa capacità produttiva.",
+    "funded_activities_excerpt": "Sviluppo di due o tre opere destinate a sfruttamento commerciale: finzione, animazione o documentari creativi.",
+    "beneficiaries_excerpt": "Società indipendenti di produzione audiovisiva dei Paesi LCC A o B partecipanti a MEDIA; Italia non compresa nell'elenco pubblicato.",
+    "requirements_excerpt": "Singolo richiedente; esperienza documentata dal 2019 con almeno un'opera distribuita commercialmente in tre Paesi esteri; esclusi programmi educativi. Scadenza 22 settembre 2026.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "territorio",
+        "excerpt": "Richiedente stabilito in un Paese LCC A o B, elenco che non include l'Italia.",
+        "source": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate",
+      "funded_activities_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate",
+      "beneficiaries_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate",
+      "requirements_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate"
+    }
+  },
+  {
+    "public_id": 295,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-FILMDIST",
+    "evidence_url": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La divulgazione lirica e i corsi online non dimostrano l'esercizio professionale della distribuzione cinematografica.",
+    "programme_objectives_excerpt": "Rafforzare la circolazione transnazionale di film europei recenti non nazionali.",
+    "funded_activities_excerpt": "Reinvestimento in acquisizione di diritti, coproduzione, promozione e distribuzione dei film ammissibili.",
+    "beneficiaries_excerpt": "Società europee di distribuzione cinematografica attive commercialmente e stabilite nei Paesi MEDIA ammissibili.",
+    "requirements_excerpt": "Distribuzione cinematografica commerciale come attività principale; singolo beneficiario; reinvestimento in coproduzione, diritti o promozione di film europei non nazionali. Massimo 1 milione di euro; scadenza 23 aprile 2026.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Distribuzione cinematografica commerciale come attività principale del soggetto o della divisione.",
+        "source": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution",
+      "funded_activities_excerpt": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution",
+      "beneficiaries_excerpt": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution",
+      "requirements_excerpt": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution"
+    }
+  },
+  {
+    "public_id": 304,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2025-LIT",
+    "evidence_url": "https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Non basta riprodurre libretti d'opera o organizzare corsi: occorre un progetto editoriale e distributivo sulle opere letterarie ammissibili.",
+    "programme_objectives_excerpt": "Promuovere la circolazione della narrativa europea, diversità linguistica e lettura.",
+    "funded_activities_excerpt": "Traduzioni, pubblicazione, promozione e distribuzione di narrativa europea, collaborazione fra operatori del libro.",
+    "beneficiaries_excerpt": "Enti giuridici attivi nell'editoria e nella filiera libraria dei Paesi ammissibili.",
+    "requirements_excerpt": "Minimo cinque traduzioni per progetti piccoli, undici per medi, ventuno per grandi (solo consorzi); contratti con traduttori professionisti. Scadenza 11 febbraio 2025.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Attività nella filiera libraria e almeno cinque traduzioni di opere ammissibili.",
+        "source": "https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/",
+      "funded_activities_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/",
+      "beneficiaries_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/",
+      "requirements_excerpt": "https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/"
+    }
+  },
+  {
+    "public_id": 324,
+    "source_id": "eufunding",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-CINNET",
+    "evidence_url": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La rete di sale cinematografiche è una condizione specifica non soddisfatta da un progetto di divulgazione lirica autonoma.",
+    "programme_objectives_excerpt": "Ampliare il pubblico dei film europei non nazionali tramite reti di cinema indipendenti.",
+    "funded_activities_excerpt": "Networking, formazione, promozione dei film europei, innovazione digitale, accessibilità e sostegno alle sale aderenti.",
+    "beneficiaries_excerpt": "Rete europea di cinema indipendenti coordinata da un soggetto giuridico in un Paese ammissibile.",
+    "requirements_excerpt": "Rete di almeno 400 cinema in almeno 20 Paesi MEDIA; proiezione cinematografica come attività principale delle sale; singolo beneficiario. Scadenza 9 luglio 2026.",
+    "assessment_gaps": [
+      "Edizione storica chiusa. Verifica delle condizioni essenziali tramite la fonte datata indicata; non certifica l'ammissibilità né sostituisce il testo integrale o i requisiti di future edizioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Rete di almeno 400 cinema in almeno 20 Paesi MEDIA.",
+        "source": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet",
+      "funded_activities_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet",
+      "beneficiaries_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet",
+      "requirements_excerpt": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet"
+    }
   }
 ]
