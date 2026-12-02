@@ -1163,5 +1163,222 @@
       "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-nuovi-spazi-di-partecipazione-attiva/",
       "requirements_excerpt": "https://www.compagniadisanpaolo.it/wp-content/uploads/FAQ-LG-Nuovi-spazi-di-partecipazione-attiva.pdf"
     }
+  },
+  {
+    "public_id": 132,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "Progetti artistico-educativi possono essere pertinenti se affrontano realmente legalità democratica e cittadinanza responsabile per i giovani di Torino. Non basta la divulgazione musicale generica. La fonte ufficiale conferma i destinatari e il periodo; non è stato possibile leggere integralmente il PDF operativo.",
+    "programme_objectives_excerpt": "Educazione alla legalità democratica e alla cittadinanza responsabile; coinvolgimento di giovani e territorio nelle Giornate della Legalità.",
+    "funded_activities_excerpt": "Iniziative progettuali originali e accessibili, in collaborazione con istituzioni, territorio e luoghi simbolici di Torino, da maggio a dicembre 2026.",
+    "beneficiaries_excerpt": "Enti privati senza finalità di lucro, associazioni, ETS e altri soggetti non profit; destinatari di età 3-30 anni con attenzione agli under 20.",
+    "requirements_excerpt": "Proposte dedicate ai temi della legalità e cittadinanza responsabile, con destinatari tra 3 e 30 anni e realizzazione maggio-dicembre 2026. Termine 1 aprile 2026 alle 12. Requisiti ulteriori, budget e importi da verificare nel testo integrale.",
+    "assessment_gaps": [
+      "Verificare il testo completo prima di qualsiasi valutazione di ammissibilità; la scheda è chiusa. Per future edizioni progettare laboratori artistici realmente legati a legalità e cittadinanza."
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
+      "funded_activities_excerpt": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
+      "beneficiaries_excerpt": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
+      "requirements_excerpt": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/"
+    }
+  },
+  {
+    "public_id": 133,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-pubblico-che-bella-estate-2026-2027/",
+    "evidence_url": "https://fpct.it/wp-content/uploads/2026/02/0_Avviso-pubblico-CHE-BELLA-ESTATE2026-2027.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "L'avviso sostiene programmazioni culturali estive in spazi pubblici torinesi, coerenti con musica e welfare culturale. Richiede però capacità organizzativa biennale, spazi, autorizzazioni, iscrizione a un registro e risorse economiche; un singolo corso digitale non è sufficiente. Una collaborazione con un proponente già strutturato è possibile secondo FAQ.",
+    "programme_objectives_excerpt": "Programmazione culturale estiva diffusa a Torino, valorizzazione dei quartieri e degli spazi aperti, inclusione e sostenibilità ambientale.",
+    "funded_activities_excerpt": "Manifestazioni culturali, ricreative, sociali o di spettacolo dal vivo, con attività gratuite prevalenti, nel periodo 1 giugno-30 settembre di entrambi gli anni 2026 e 2027.",
+    "beneficiaries_excerpt": "Enti privati non profit, singoli o in raggruppamento; iscrizione al Registro comunale delle associazioni oppure RUNTS o altro registro regionale/nazionale pertinente alla data della domanda.",
+    "requirements_excerpt": "Categoria A: budget minimo 90.000 euro e 20 giornate; sostegno 54.000 euro. Categoria B: budget minimo 20.000 euro e 10 giornate; sostegno 10.000 euro. Importi del sostegno e giornate minime annuali (FAQ 19 marzo). Progetto tecnico, sicurezza, accessibilità e disponibilità area; un solo progetto come proponente, possibili più collaborazioni come partner. Scadenza 25 marzo 2026 alle 12.",
+    "assessment_gaps": [
+      "Verificare iscrizione al registro, sostenibilità economica e organizzativa biennale, disponibilità area e autorizzazioni. Non considerare automaticamente aperto il bando nel 2027: l'edizione biennale è già chiusa."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Iscrizione al Registro comunale delle associazioni, RUNTS o registro regionale/nazionale pertinente alla data della domanda.",
+        "source": "https://fpct.it/wp-content/uploads/2026/02/0_Avviso-pubblico-CHE-BELLA-ESTATE2026-2027.pdf"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Programmazione annuale minima di 10 o 20 giornate, progetto tecnico, sicurezza, accessibilità e disponibilità area.",
+        "source": "https://fpct.it/wp-content/uploads/2026/02/0_Avviso-pubblico-CHE-BELLA-ESTATE2026-2027.pdf"
+      },
+      {
+        "category": "partenariato",
+        "excerpt": "Il limite a una candidatura vale solo per il proponente; nessun limite per partecipazione come partner o collaboratore.",
+        "source": "https://fpct.it/wp-content/uploads/2026/02/FAQ_chebellaestate26-27-AGG19_03.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://fpct.it/wp-content/uploads/2026/02/0_Avviso-pubblico-CHE-BELLA-ESTATE2026-2027.pdf",
+      "funded_activities_excerpt": "https://fpct.it/wp-content/uploads/2026/02/0_Avviso-pubblico-CHE-BELLA-ESTATE2026-2027.pdf",
+      "beneficiaries_excerpt": "https://fpct.it/wp-content/uploads/2026/02/0_Avviso-pubblico-CHE-BELLA-ESTATE2026-2027.pdf",
+      "requirements_excerpt": "https://fpct.it/wp-content/uploads/2026/02/FAQ_chebellaestate26-27-AGG19_03.pdf"
+    }
+  },
+  {
+    "public_id": 124,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-di-concessione-gratuita-di-spazi-destinati-alla-vendita-in-occasione-della-ix-edizione-di-biennale-democrazia/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-di-concessione-gratuita-di-spazi-destinati-alla-vendita-in-occasione-della-ix-edizione-di-biennale-democrazia/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Concessione gratuita di postazioni per vendita di libri durante Biennale Democrazia 2025, rivolta a librerie; non un contributo per progetti culturali.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 125,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-per-il-reperimento-di-sponsorizzazioni-in-materia-di-eventi-culturali-e-musicali-per-lanno-2024-integrazione-di-ottobre-2024/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-per-il-reperimento-di-sponsorizzazioni-in-materia-di-eventi-culturali-e-musicali-per-lanno-2024-integrazione-di-ottobre-2024/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Integrazione dell'avviso 2024 per raccogliere risorse private a sostegno delle iniziative della Fondazione: l'ente cerca sponsor, non distribuisce contributi.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 126,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-per-il-reperimento-di-sponsorizzazioni-in-materia-di-eventi-culturali-e-musicali-per-lanno-2025/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-per-il-reperimento-di-sponsorizzazioni-in-materia-di-eventi-culturali-e-musicali-per-lanno-2025/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Ricerca di sponsor per gli eventi culturali e musicali 2025 della Fondazione, non erogazione di finanziamenti a proponenti esterni.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 127,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-per-il-reperimento-di-sponsorizzazioni-in-materia-di-eventi-culturali-e-musicali-per-lanno-2026/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-per-il-reperimento-di-sponsorizzazioni-in-materia-di-eventi-culturali-e-musicali-per-lanno-2026/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Ricerca di soggetti pubblici e privati disposti a sostenere gli eventi 2026 della Fondazione; avviso informativo anche se attivo, senza candidatura a contributo.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 128,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-personale/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-di-ricerca-personale/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Selezione di un DJ professionista per docenza al Centro di Formazione Musicale 2026/27; incarico individuale, non finanziamento di un progetto associativo.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 129,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-di-selezione-per-lindividuazione-di-n-1-risorsa-con-mansioni-di-segreteria-amministrativa-della-fondazione-per-la-cultura-di-torino/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-di-selezione-per-lindividuazione-di-n-1-risorsa-con-mansioni-di-segreteria-amministrativa-della-fondazione-per-la-cultura-di-torino/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Selezione di una risorsa per mansioni di segreteria amministrativa; procedura di personale, non erogazione di contributi.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 130,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-esplorativo-per-lacquisizione-di-manifestazioni-di-interesse-per-la-stipulazione-di-un-contratto-di-licenza-duso-del-marchio-exposed-torino-foto-festival/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Manifestazione d'interesse per stipulare una licenza d'uso del marchio EXPOSED; procedura contrattuale, non un bando di contributi. Natura confermata dall'indice ufficiale, PDF operativo non verificato.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 131,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-per-lindividuazione-di-personale-amministrativo-mansione-di-cassiere-per-la-biglietteria-della-fondazione-per-la-cultura-di-torino/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-per-lindividuazione-di-personale-amministrativo-mansione-di-cassiere-per-la-biglietteria-della-fondazione-per-la-cultura-di-torino/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Selezione di personale per la biglietteria della Fondazione; non un finanziamento rivolto ad associazioni.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 134,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/avviso-pubblico-di-indagine-di-mercato-per-laffidamento-del-servizio-di-ideazione-progettazione-produzione-e-gestione-di-exposed-torino-foto-festival-anno-2026/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/avviso-pubblico-di-indagine-di-mercato-per-laffidamento-del-servizio-di-ideazione-progettazione-produzione-e-gestione-di-exposed-torino-foto-festival-anno-2026/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Indagine di mercato per l'affidamento di servizi di produzione e gestione del festival EXPOSED; procedura di acquisto di servizi, non contributo a progetto.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 138,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/bando-di-selezione-per-formazione-di-graduatorie-finalizzate-al-conferimento-di-incarichi-di-docenza-e-attivita-professionali-presso-il-centro-civico-di-formazione-musicale-della-citta-di-torino/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/bando-di-selezione-per-formazione-di-graduatorie-finalizzate-al-conferimento-di-incarichi-di-docenza-e-attivita-professionali-presso-il-centro-civico-di-formazione-musicale-della-citta-di-torino/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Graduatorie quinquennali per incarichi individuali di insegnamento e supplenza al CFM, a partire dall'anno formativo 2025/26. Non è finanziamento a enti culturali.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 139,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/manifestazione-di-interesse-per-percorsi-creativi-con-le-scuole-finalizzati-alla-realizzazione-di-un-logo-per-il-dossier-di-candidatura-di-torino-a-capitale-europea-della-cultura-2033/",
+    "evidence_url": "https://fpct.it/archivio-bandi-avvisi/page/2/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Manifestazione d'interesse per attività creative con le scuole mirate alla co-creazione del logo Torino 2033. Conservata come avviso informativo: l'archivio conferma l'oggetto ma non consente di confermare un contributo candidabile.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 140,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/bandi-avvisi/rdo-5562248-servizio-di-ideazione-progettazione-produzione-e-gestione-exposed-torino-in-qualita-di-centrale-di-committenza-per-fondazione-per-la-cultura/",
+    "evidence_url": "https://fpct.it/bandi-avvisi/rdo-5562248-servizio-di-ideazione-progettazione-produzione-e-gestione-exposed-torino-in-qualita-di-centrale-di-committenza-per-fondazione-per-la-cultura/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Richiesta di offerta 5562248 per servizi EXPOSED, procedura di committenza e non contributo a un progetto associativo.",
+    "assessment_gaps": [
+      "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
+    ],
+    "reviewed_field_sources": {}
   }
 ]
