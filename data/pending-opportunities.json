@@ -28,10 +28,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: finalità del bando, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 1,
     "assessment_evidence_source": "https://fpct.it/bandi-avvisi/",
@@ -57,11 +57,11 @@
     "closure_confirmed": false,
     "deadline": "2027-12-31",
     "deadline_source": "https://fpct.it/bandi-avvisi/",
-    "deadline_verified_at": "2026-12-02T20:55:20+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:48+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:20+00:00",
+    "detail_checked_at": "2026-12-02T21:02:48+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -113,7 +113,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://fpct.it/index.php/bandi-e-avvisi",
     "issuer": "Fondazione per la Cultura Torino",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-16T19:56:07+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -188,10 +188,20 @@
     "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf"
       },
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
       }
@@ -259,11 +269,11 @@
     "catalog_updated_at": "2026-11-18T20:19:28+00:00",
     "closure_confirmed": false,
     "deadline": null,
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:17+00:00",
+    "detail_checked_at": "2026-12-02T21:01:42+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -395,6 +405,8 @@
     "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
     "assessment_checked_at": "2026-11-19",
     "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 4,
     "assessment_evidence_source": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5",
@@ -414,11 +426,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-27",
     "deadline_source": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Pagina ufficiale e allegati disponibili consultati",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:03+00:00",
+    "detail_checked_at": "2026-12-02T21:01:29+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -463,8 +475,8 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5",
     "issuer": "Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
-    "link_checked_at": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
+    "link_checked_at": "2026-12-02T21:01:29+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "opportunity_type": "non classificato",
@@ -577,8 +589,8 @@
     "closure_confirmed": false,
     "deadline": "2027-03-02",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "detail_checked_at": "2026-11-18T11:46:53+00:00",
@@ -710,8 +722,8 @@
     "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
     "assessment_checked_at": "2026-11-19",
     "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 4,
     "assessment_evidence_source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
@@ -734,11 +746,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-31",
     "deadline_source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:32+00:00",
+    "detail_checked_at": "2026-12-02T21:03:01+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -775,7 +787,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-16T19:13:14+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -842,7 +854,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": null,
     "assessment_document_discrepancies": null,
@@ -870,7 +882,7 @@
     "deadline": "2026-11-30",
     "deadline_source": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
     "deadline_verified_at": "2026-11-29T14:37:08+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
     "detail_checked_at": "2026-11-29T14:37:08+00:00",
@@ -963,10 +975,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 2,
     "assessment_evidence_source": "https://volontariatotorino.it/bandi/bando-contributi-alle-oo-vv-di-protezione-civile-anno-2026/",
@@ -990,11 +1002,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-20",
     "deadline_source": "https://volontariatotorino.it/bandi/bando-contributi-alle-oo-vv-di-protezione-civile-anno-2026/",
-    "deadline_verified_at": "2026-12-02T20:55:29+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:57+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:29+00:00",
+    "detail_checked_at": "2026-12-02T21:02:57+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1019,7 +1031,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://volontariatotorino.it/bandi/bando-contributi-alle-oo-vv-di-protezione-civile-anno-2026",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-22T13:36:51+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1086,14 +1098,24 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
       },
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4800/DD-7343-2026_Determina_Avviso_Contributi_2027.pdf"
       }
@@ -1149,11 +1171,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-07",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T20:55:12+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:39+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:12+00:00",
+    "detail_checked_at": "2026-12-02T21:02:39+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1187,7 +1209,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1255,7 +1277,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -1277,7 +1299,7 @@
     "assessment_review_status": "FONTE NON SUFFICIENTE",
     "assessment_source": null,
     "deadline": null,
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_checked": false,
     "documents": [
       {
@@ -1300,7 +1322,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://www.comune.torino.it/servizi/istanza-contributo",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1356,7 +1378,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -1380,7 +1402,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
     "deadline": "2023-03-09",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -1403,7 +1425,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2023-coop",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1466,7 +1488,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -1490,7 +1512,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-INNOVLAB",
     "deadline": "2021-10-05",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-INNOVLAB",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -1513,7 +1535,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2021-innovlab",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1575,7 +1597,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -1599,7 +1621,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2022-MEDIALITERACY",
     "deadline": "2022-04-06",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2022-MEDIALITERACY",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -1622,7 +1644,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2022-medialiteracy",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1730,7 +1752,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2023-devvgim",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1792,7 +1814,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -1816,7 +1838,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-FILMDIST",
     "deadline": "2026-04-23",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-FILMDIST",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -1839,7 +1861,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2026-filmdist",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1899,7 +1921,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -1923,7 +1945,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-JOURPART",
     "deadline": "2021-08-26",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-JOURPART",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -1947,7 +1969,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2021-jourpart",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2007,7 +2029,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -2031,7 +2053,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-CINNET",
     "deadline": "2022-07-28",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-CINNET",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -2054,7 +2076,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2022-cinnet",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2114,7 +2136,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -2138,7 +2160,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-MARKETNET",
     "deadline": "2022-06-28",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-MARKETNET",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -2161,7 +2183,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2022-marketnet",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2221,7 +2243,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -2245,7 +2267,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-DEVMINISLATE",
     "deadline": "2026-09-22",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-DEVMINISLATE",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -2268,7 +2290,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2026-devminislate",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2328,7 +2350,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -2352,7 +2374,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-CODEV",
     "deadline": "2026-02-25",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-CODEV",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -2375,7 +2397,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2026-codev",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2435,7 +2457,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -2459,7 +2481,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMOVE",
     "deadline": "2022-03-15",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMOVE",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -2482,7 +2504,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2022-filmove",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2540,7 +2562,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -2564,7 +2586,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMDIST",
     "deadline": "2022-04-05",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMDIST",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -2587,7 +2609,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2022-filmdist",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2647,7 +2669,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -2671,7 +2693,7 @@
     "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMSALES",
     "deadline": "2022-06-14",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMSALES",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -2694,7 +2716,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2022-filmsales",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2800,7 +2822,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2025-filmdist",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2862,14 +2884,21 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
       },
       {
+        "fields": [
+          "programme_objectives_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf"
       }
@@ -2914,11 +2943,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-    "deadline_verified_at": "2026-12-02T20:55:09+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:37+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:09+00:00",
+    "detail_checked_at": "2026-12-02T21:02:37+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2964,7 +2993,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -3030,7 +3059,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -3052,7 +3081,7 @@
     "assessment_review_status": "FONTE NON SUFFICIENTE",
     "assessment_source": null,
     "deadline": null,
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_checked": false,
     "documents": [
       {
@@ -3075,7 +3104,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -3138,7 +3167,7 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -3176,11 +3205,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-11",
     "deadline_source": "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione",
-    "deadline_verified_at": "2026-12-02T20:54:36+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:01+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:36+00:00",
+    "detail_checked_at": "2026-12-02T21:02:01+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3275,14 +3304,20 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Avviso%20pubblico%20manifestazione%20interesse%20Campertogno.pdf"
       },
       {
+        "fields": [
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20istanza%20di%20partecipazione%20Campertogno.pdf"
       }
@@ -3325,11 +3360,11 @@
     "closure_confirmed": true,
     "deadline": "2026-09-23",
     "deadline_source": "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso",
-    "deadline_verified_at": "2026-12-02T20:54:38+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:04+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:38+00:00",
+    "detail_checked_at": "2026-12-02T21:02:04+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3436,14 +3471,20 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Avviso%20pubblico%20manifestazioni%20interesse%20Cerrione.pdf"
       },
       {
+        "fields": [
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20istanza%20di%20partecipazione%20Cerrione.pdf"
       }
@@ -3486,11 +3527,11 @@
     "closure_confirmed": true,
     "deadline": "2026-09-18",
     "deadline_source": "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune",
-    "deadline_verified_at": "2026-12-02T20:54:40+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:07+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:40+00:00",
+    "detail_checked_at": "2026-12-02T21:02:07+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3596,10 +3637,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 2,
     "assessment_evidence_source": "https://volontariatotorino.it/bandi/bando-per-luso-responsabile-e-sicuro-dellia-nelleconomia-sociale/",
@@ -3623,11 +3664,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://volontariatotorino.it/bandi/bando-per-luso-responsabile-e-sicuro-dellia-nelleconomia-sociale/",
-    "deadline_verified_at": "2026-12-02T20:55:27+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:55+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:27+00:00",
+    "detail_checked_at": "2026-12-02T21:02:55+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3652,7 +3693,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://volontariatotorino.it/bandi/bando-per-luso-responsabile-e-sicuro-dellia-nelleconomia-sociale",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-25T16:05:13+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -3823,14 +3864,23 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf"
       },
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf"
       }
@@ -3883,11 +3933,11 @@
     "closure_confirmed": false,
     "deadline": "2026-09-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-    "deadline_verified_at": "2026-12-02T20:54:43+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:09+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:43+00:00",
+    "detail_checked_at": "2026-12-02T21:02:09+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4005,14 +4055,23 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf"
       },
       {
+        "fields": [
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf"
       }
@@ -4066,11 +4125,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-02",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
-    "deadline_verified_at": "2026-12-02T20:54:46+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:12+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:46+00:00",
+    "detail_checked_at": "2026-12-02T21:02:12+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4198,14 +4257,23 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD_1833-2026_avviso_candidature.pdf"
       },
       {
+        "fields": [
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Avviso_candidature_Osservatorio_LR14-2025_ETS.pdf"
       }
@@ -4248,11 +4316,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-25",
     "deadline_source": "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti",
-    "deadline_verified_at": "2026-12-02T20:54:48+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:15+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:48+00:00",
+    "detail_checked_at": "2026-12-02T21:02:15+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4359,14 +4427,20 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf"
       },
       {
+        "fields": [
+          "beneficiaries_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf"
       }
@@ -4409,11 +4483,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
-    "deadline_verified_at": "2026-12-02T20:54:50+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:17+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:50+00:00",
+    "detail_checked_at": "2026-12-02T21:02:17+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4526,14 +4600,22 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf"
       },
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DD_7751-2026_determina_I_avviso_2027.pdf"
       }
@@ -4565,11 +4647,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
-    "deadline_verified_at": "2026-12-02T20:55:07+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:34+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:07+00:00",
+    "detail_checked_at": "2026-12-02T21:02:34+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4611,7 +4693,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-27T15:35:50+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -4678,14 +4760,25 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "alta",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
       },
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "funded_activities_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf"
       }
@@ -4745,11 +4838,11 @@
     "closure_confirmed": false,
     "deadline": "2027-03-01",
     "deadline_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "deadline_verified_at": "2026-12-02T20:54:10+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:36+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:10+00:00",
+    "detail_checked_at": "2026-12-02T21:01:36+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4790,7 +4883,7 @@
     "funding_status": "APERTO",
     "id": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche",
     "issuer": "Fondazione Compagnia di San Paolo",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -4864,14 +4957,24 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
       },
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf"
       }
@@ -4937,11 +5040,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-    "deadline_verified_at": "2026-12-02T20:54:52+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:20+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:52+00:00",
+    "detail_checked_at": "2026-12-02T21:02:20+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5056,14 +5159,24 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
       },
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf"
       }
@@ -5129,11 +5242,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-    "deadline_verified_at": "2026-12-02T20:54:54+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:22+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:54+00:00",
+    "detail_checked_at": "2026-12-02T21:02:22+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5254,10 +5367,15 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf"
       }
@@ -5287,11 +5405,11 @@
     "closure_confirmed": false,
     "deadline": "2027-02-26",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "deadline_verified_at": "2026-12-02T20:54:56+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:02:24+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:56+00:00",
+    "detail_checked_at": "2026-12-02T21:02:24+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5440,7 +5558,7 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2026-cinnet",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -5517,10 +5635,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 2,
     "assessment_evidence_source": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
@@ -5543,10 +5661,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:36+00:00",
+    "detail_checked_at": "2026-12-02T21:03:05+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5587,7 +5705,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-12-02T00:22:56+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -5645,10 +5763,14 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/avviso%209-2026%20scr%20cda.pdf"
       }
@@ -5678,11 +5800,11 @@
     "closure_confirmed": true,
     "deadline": "2026-09-24",
     "deadline_source": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
-    "deadline_verified_at": "2026-12-02T20:54:31+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:56+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:31+00:00",
+    "detail_checked_at": "2026-12-02T21:01:56+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5712,7 +5834,7 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-12-02T20:31:22+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -5778,10 +5900,15 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A22_1912_2026%20-Possesso%20responsabile%20dei%20cani.pdf"
       },
@@ -5820,11 +5947,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-30",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "deadline_verified_at": "2026-12-02T20:54:34+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:59+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:54:34+00:00",
+    "detail_checked_at": "2026-12-02T21:01:59+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5879,7 +6006,7 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-12-02T20:31:22+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -5951,8 +6078,8 @@
     "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
     "assessment_checked_at": "2026-11-19",
     "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 4,
     "assessment_evidence_source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
@@ -5975,11 +6102,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-10",
     "deadline_source": "https://umanamente.allianz.it/",
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:49+00:00",
+    "detail_checked_at": "2026-12-02T21:03:20+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6103,8 +6230,8 @@
     "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
     "assessment_checked_at": "2026-11-19",
     "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 4,
     "assessment_evidence_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
@@ -6129,11 +6256,11 @@
     "closure_confirmed": false,
     "deadline": "2027-02-24",
     "deadline_source": "https://www.fundingprogrammesportal.gov.cy/en/call/cerv-2026-citizens-values-en-2026/",
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:49+00:00",
+    "detail_checked_at": "2026-12-02T21:03:20+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6285,7 +6412,7 @@
     "closure_confirmed": false,
     "deadline": "2027-01-31",
     "deadline_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
     "detail_attempted_at": "2026-12-02T00:22:56+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
@@ -6410,7 +6537,7 @@
     "closure_confirmed": false,
     "deadline": "2026-12-04",
     "deadline_source": "https://www.eraseindifference.org/challenge/",
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
     "detail_attempted_at": "2026-11-30T17:26:39+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
@@ -6548,7 +6675,7 @@
     "closure_confirmed": false,
     "deadline": "2027-03-04",
     "deadline_source": "https://european-training-platform.e-justice.europa.eu/about-platform",
-    "deadline_verified_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:01:29+00:00",
     "detail_attempted_at": "2026-11-30T17:26:39+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
@@ -6938,10 +7065,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 1,
     "assessment_evidence_source": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
@@ -6966,11 +7093,11 @@
     "closure_confirmed": false,
     "deadline": "2022-04-20",
     "deadline_source": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
-    "deadline_verified_at": "2026-12-02T20:55:33+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:03:02+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:33+00:00",
+    "detail_checked_at": "2026-12-02T21:03:02+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6995,7 +7122,7 @@
     "funding_status": "CHIUSO",
     "id": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -7060,10 +7187,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 1,
     "assessment_evidence_source": null,
@@ -7088,11 +7215,11 @@
     "closure_confirmed": false,
     "deadline": "2027-02-11",
     "deadline_source": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5",
-    "deadline_verified_at": "2026-12-02T20:55:34+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:03:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:34+00:00",
+    "detail_checked_at": "2026-12-02T21:03:03+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -7117,7 +7244,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -7188,10 +7315,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "bassa",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
     "assessment_evidence_source": null,
@@ -7218,11 +7345,11 @@
     "closure_confirmed": false,
     "deadline": "2027-03-02",
     "deadline_source": "https://infobandi.csvnet.it/ka-3-european-youth-together-6/?utm_source=rss&utm_medium=rss&utm_campaign=ka-3-european-youth-together-6",
-    "deadline_verified_at": "2026-12-02T20:55:35+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:03:03+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:35+00:00",
+    "detail_checked_at": "2026-12-02T21:03:03+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -7246,7 +7373,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka-3-european-youth-together-6/?utm_source=rss&utm_medium=rss&utm_campaign=ka-3-european-youth-together-6",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -7313,10 +7440,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 1,
     "assessment_evidence_source": null,
@@ -7341,11 +7468,11 @@
     "closure_confirmed": false,
     "deadline": "2027-02-18",
     "deadline_source": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-delleducazione-degli-adulti-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-delleducazione-degli-adulti-5",
-    "deadline_verified_at": "2026-12-02T20:55:35+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:03:04+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:35+00:00",
+    "detail_checked_at": "2026-12-02T21:03:04+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -7370,7 +7497,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-delleducazione-degli-adulti-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-delleducazione-degli-adulti-5",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -7562,10 +7689,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-02T20:54:03+00:00",
+    "assessment_checked_at": "2026-12-02T21:01:29+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 1,
     "assessment_evidence_source": null,
@@ -7590,11 +7717,11 @@
     "closure_confirmed": false,
     "deadline": "2027-02-11",
     "deadline_source": "https://infobandi.csvnet.it/ka1-mobilita-del-personale-nel-settore-dello-sport-3/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-del-personale-nel-settore-dello-sport-3",
-    "deadline_verified_at": "2026-12-02T20:55:37+00:00",
-    "detail_attempted_at": "2026-12-02T20:54:03+00:00",
+    "deadline_verified_at": "2026-12-02T21:03:05+00:00",
+    "detail_attempted_at": "2026-12-02T21:01:29+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T20:55:37+00:00",
+    "detail_checked_at": "2026-12-02T21:03:05+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -7619,7 +7746,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka1-mobilita-del-personale-nel-settore-dello-sport-3/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-del-personale-nel-settore-dello-sport-3",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-02T20:54:03+00:00",
+    "last_seen": "2026-12-02T21:01:29+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
