@@ -122,10 +122,10 @@
     "closure_confirmed": false,
     "deadline": null,
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:47:58+00:00",
+    "detail_checked_at": "2026-12-02T23:02:06+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -244,7 +244,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T22:47:46+00:00",
+    "assessment_checked_at": "2026-12-02T23:01:52+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": null,
     "assessment_document_discrepancies": null,
@@ -272,7 +272,7 @@
     "deadline": "2026-11-30",
     "deadline_source": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
     "deadline_verified_at": "2026-11-29T14:37:08+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
     "detail_checked_at": "2026-11-29T14:37:08+00:00",
@@ -352,7 +352,7 @@
     "amount_source": null,
     "applicant_comparison_counts": {
       "compatibile": 0,
-      "da_verificare": 2,
+      "da_verificare": 3,
       "potenzialmente_incompatibile": 0
     },
     "applicant_requirement_comparison": [
@@ -369,14 +369,23 @@
         "requirement": "Progetto coerente con le linee guida, preventivo, capacità organizzativa e coinvolgimento del territorio.",
         "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
         "status": "da_verificare"
+      },
+      {
+        "category": "partenariato",
+        "reason": "Disponibilità dichiarata al partenariato, ma partner e accordi idonei non ancora confermati",
+        "requirement": "Per progetti con partenariato scolastico, lettera di adesione sottoscritta dal dirigente scolastico.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+        "status": "da_verificare"
       }
     ],
     "application_eligibility_verified": false,
     "application_next_actions": [
       "Recuperare bando integrale e requisiti ufficiali di candidatura",
       "Verificare sede e ambito territoriale",
+      "Verificare requisiti e accordi di partenariato",
       "Confrontare le fonti ufficiali che riportano requisiti differenti",
-      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate."
+      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate.",
+      "L'esperienza specifica pregressa è un criterio di valutazione (fino a 6 punti), non una soglia autonoma accertata. Non duplicare giustificativi fra circoscrizioni."
     ],
     "application_path": "integrare_verifica_documentale",
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
@@ -407,13 +416,21 @@
     "assessment_document_discrepancies": [
       {
         "field": "programme_objectives_excerpt",
+        "first_excerpt": "3) congruità, coerenza, completezza e rispondenza dell’iniziativa presentata rispetto agli obiettivi, alle aree prioritarie di intervento ed alle attività di interesse generale (Max 6 punti); 4) valutazione generale, sulle modalità di attuazione e adeguato livello di coinvolgimento della circoscrizione nelle fasi programmatorie e realizzative dei progetti nonché l’illustrazione degli strumenti che si ritiene di",
+        "first_fingerprint": "ad6f7a2383059e484f587a128e36f33192200ebf7b945e7649c44b7a036e1738",
         "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+        "other_excerpt": "3) congruità, coerenza, completezza e rispondenza dell’iniziativa presentata rispetto agli obiettivi, alle aree",
+        "other_fingerprint": "bd1abe9bc9563320e6f09d75ad1aca12fa4c2bd7957cc0cf8d3aaef6bef0fbc6",
         "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4800/DD-7343-2026_Determina_Avviso_Contributi_2027.pdf",
         "status": "testi_diversi_da_verificare"
       },
       {
         "field": "requirements_excerpt",
+        "first_excerpt": "● per i progetti il cui svolgimento prevede un partenariato con le scuole, è obbligatorio allegare lettera di adesione a firma del Dirigente scolastico. Per qualsiasi chiarimento per la compilazione del modulo MOON è possibile contattare i seguenti uffici III Commissione (Commercio) - 011.01135659",
+        "first_fingerprint": "c058c7d4966327eb37526aae623f842d0ca07e96b2ec9716fe089fc341ba9680",
         "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+        "other_excerpt": "● per i progetti il cui svolgimento prevede un partenariato con le scuole, è obbligatorio allegare lettera di adesione a firma del Dirigente scolastico. Per qualsiasi chiarimento per la compilazione del modulo MOON è possibile contattare i seguenti uffici",
+        "other_fingerprint": "1510df92ac429f43de5661e1d0bf3e60fa2f245fbb4e3ef28778a81903df2a79",
         "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4800/DD-7343-2026_Determina_Avviso_Contributi_2027.pdf",
         "status": "testi_diversi_da_verificare"
       }
@@ -439,7 +456,8 @@
       "requirements_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
     },
     "assessment_gaps": [
-      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate."
+      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate.",
+      "L'esperienza specifica pregressa è un criterio di valutazione (fino a 6 punti), non una soglia autonoma accertata. Non duplicare giustificativi fra circoscrizioni."
     ],
     "assessment_label": "MEDIA AFFINITÀ",
     "assessment_method": "revisione individuale della fonte",
@@ -454,13 +472,13 @@
     "closure_confirmed": false,
     "deadline": "2027-01-07",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T22:48:44+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:58+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:44+00:00",
+    "detail_checked_at": "2026-12-02T23:02:58+00:00",
     "detail_version": 9,
-    "document_policy_attempted": "77d5915cb26dbb1325ab1d88a648d613d8c25aa79bc046e27a5bf3199d32910a",
+    "document_policy_attempted": "03ecb8d779d0d2c030658377a95bc720ad9f6967337a0a4ba74329ff71c5a7ea",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -499,16 +517,23 @@
         "field": "revisione_documentale",
         "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
         "status": "requisito_documentato_da_verificare"
+      },
+      {
+        "category": "partenariato",
+        "excerpt": "Per progetti con partenariato scolastico, lettera di adesione sottoscritta dal dirigente scolastico.",
+        "field": "revisione_documentale",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf",
+        "status": "requisito_documentato_da_verificare"
       }
     ],
-    "eligibility_specific_unchecked": 2,
+    "eligibility_specific_unchecked": 3,
     "first_seen": "2026-11-23T16:29:17+00:00",
     "funded_activities_excerpt": "Progetti culturali, educativi, sociali o di altra natura coerenti con gli indirizzi 2027, da realizzare nell'anno solare.",
     "funder_id": "torino",
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:47:46+00:00",
+    "last_seen": "2026-12-02T23:01:52+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -526,8 +551,8 @@
     "relevance": 40,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
     "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 2,
-    "requirements_excerpt": "Domanda digitale dal 23 novembre 2026 al 7 gennaio 2027; progetto e preventivo; contributo massimo 80% delle spese previste al netto delle entrate. Esclusi soggetti con pendenze amministrative o legati a partiti. Valutazione di ricaduta locale, esperienza, volontariato e collaborazione.",
+    "requirement_evidence_count": 3,
+    "requirements_excerpt": "Domanda digitale dal 23 novembre 2026 al 7 gennaio 2027; progetto e preventivo; contributo massimo 80% delle spese previste al netto delle entrate. Esclusi soggetti con pendenze amministrative o legati a partiti. Valutazione di ricaduta locale, esperienza, volontariato e collaborazione. Dieci criteri fino a 6 punti ciascuno, soglia 30/60. Per partenariati scolastici occorre la lettera di adesione firmata dal dirigente scolastico.",
     "resolved_url": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "reviewed_requirements": [
       {
@@ -543,6 +568,11 @@
       {
         "category": "cofinanziamento",
         "excerpt": "Contributo fino all'80% delle spese preventivate al netto delle entrate.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
+      },
+      {
+        "category": "partenariato",
+        "excerpt": "Per progetti con partenariato scolastico, lettera di adesione sottoscritta dal dirigente scolastico.",
         "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
       }
     ],
@@ -592,7 +622,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T22:47:46+00:00",
+    "assessment_checked_at": "2026-12-02T23:01:52+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -617,7 +647,7 @@
     "closure_confirmed": true,
     "deadline": "2023-03-09",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -640,11 +670,11 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2023-coop",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T22:47:46+00:00",
+    "last_seen": "2026-12-02T23:01:52+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
-    "official_status_checked_at": "2026-12-02T22:47:46+00:00",
+    "official_status_checked_at": "2026-12-02T23:01:52+00:00",
     "opening_date": "2022-11-17",
     "opening_evidence": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
     "opportunity_type": "non classificato",
@@ -751,7 +781,11 @@
     "assessment_document_discrepancies": [
       {
         "field": "programme_objectives_excerpt",
+        "first_excerpt": "finalità sociale; - Integrazione; - Pari opportunità e contrasto alla violenza di genere; V Commissione: - Cultura; - Istruzione e politiche giovanili; - Sport; - Sport e disabilità; VI Commissione: Ambiente, verde, ecologia; ",
+        "first_fingerprint": "fcfcb0748691d4f7dc8aeb572170adbad4951b6978a8d1029c609fd9601ee108",
         "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
+        "other_excerpt": "aventi come obiettivo il rafforzamento della rete sociale. La Circoscrizione sarà coadiuvata, anche, in questo compito dal lavoro di consultazione con i Servizi Sociali e gli attori che operano nei vari ambiti, come il tavolo inter istituzionale della Circoscrizione 8 sull'integrazi one delle politiche socio-assistenziali e",
+        "other_fingerprint": "d462f152d72575d910bfabde3be90f337f5bd675aa513978ce2498e7f80003b6",
         "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
         "status": "testi_diversi_da_verificare"
       },
@@ -798,13 +832,13 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T22:48:41+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:55+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:41+00:00",
+    "detail_checked_at": "2026-12-02T23:02:55+00:00",
     "detail_version": 9,
-    "document_policy_attempted": "b93fc171e079420bfe704ee28faa2d05029ef0a6007fecbf625520c15f59b667",
+    "document_policy_attempted": "ebf3cfb9cab8afd4da65b2d59336a4b8d3f2d14481d8a3d1939b4c7a689640e8",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -864,7 +898,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:47:46+00:00",
+    "last_seen": "2026-12-02T23:01:52+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1060,11 +1094,11 @@
     "closure_confirmed": false,
     "deadline": "2026-09-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:48:18+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:27+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:18+00:00",
+    "detail_checked_at": "2026-12-02T23:02:27+00:00",
     "detail_version": 9,
     "document_policy_attempted": "f067561fa16e29032e514414b8878fa35ac19416b21386d9083537b62f127326",
     "documents": [
@@ -1304,11 +1338,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-02",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:48:20+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:30+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:20+00:00",
+    "detail_checked_at": "2026-12-02T23:02:30+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Opera+ non è un giovane agricoltore al primo insediamento.",
     "document_policy_attempted": "600b5e7d212ea10dc6626d5fe7e453f296f621d44541b91368b4a5eba962cea4",
@@ -1554,11 +1588,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:48:23+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:33+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:23+00:00",
+    "detail_checked_at": "2026-12-02T23:02:33+00:00",
     "detail_version": 9,
     "document_policy_attempted": "d20b68b7a0c1c1b6035232775c2ada75102728eaaa24912311ace220723baad8",
     "documents": [
@@ -1737,13 +1771,21 @@
     "assessment_document_discrepancies": [
       {
         "field": "programme_objectives_excerpt",
+        "first_excerpt": "obiettivi delle Linee Guida e alle specificità dei singoli avvisi (MAX 4 PUNTI); 4. valutazione generale sulle modalità di attuazione (MAX 4 PUNTI); 5. presenza di sistemi di valutazione nel progetto (MAX 4 PUNTI); 6. gratuità delle attività per i fruitori (MAX 4 PUNTI);",
+        "first_fingerprint": "8efa9bb4f53e77eff33af93546c0ec3b7ebd0723e5cb9d01f8220b525af417d0",
         "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
+        "other_excerpt": "rispondere ai cambiamenti sociali, demografici, economici e ambientali del territorio. L’obiettivo è infatti quello di adeguare costantemente i servizi e le politiche locali ai nuovi bisogni della cittadinanza, promuovendo inclusione, qualità della vita, coesione sociale e sviluppo della comunità, con particolare attenzione alle fragilità sociali e alle sfide economiche.",
+        "other_fingerprint": "457bf4d7e6857d0af2156dc301f5f40993a72543a09b719ba0876701ea256163",
         "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf",
         "status": "testi_diversi_da_verificare"
       },
       {
         "field": "beneficiaries_excerpt",
+        "first_excerpt": "7. numero e tipologia dei beneficiari del progetto anche a livello di coinvolgimento del territorio (MAX 4 PUNTI); 8. grado di innovatività del progetto/originalità e generatività (MAX 4 PUNTI); 9. coerenza tra la spesa prevista ed il contributo richiesto, coerenza tra le attività descritte",
+        "first_fingerprint": "012efe060da9a6820e2968cb3489dfd9ffc41edef9948eca8f4b27be3d1e2671",
         "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
+        "other_excerpt": "● al fine di garantire maggior omogeneità sulla Città, relativamente ai beneficiari del progetto ed alle modalità operative, la presentazione e svolgimento di progetti relativi alle attività di accompagnamento, sostegno e compagnia previste nelle domiciliarit à leggera risponderanno a criteri e procedure definite anche di concerto con i Servizi Sociali della Città di Torino.",
+        "other_fingerprint": "0629bc62ba4d049aab894f12464872afb0de2370968bbf15f12efb269820fe15",
         "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf",
         "status": "testi_diversi_da_verificare"
       }
@@ -1784,13 +1826,13 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
-    "deadline_verified_at": "2026-12-02T22:48:39+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:51+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:39+00:00",
+    "detail_checked_at": "2026-12-02T23:02:51+00:00",
     "detail_version": 9,
-    "document_policy_attempted": "75d1366666cdb301e8fbfb52926926aaf7c25ed9505a08869e0cd9c17e088fc7",
+    "document_policy_attempted": "46d1a738be260f671bc534422b59e5f3b7450dc54c9e208147759b04510058e0",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -1846,7 +1888,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:47:46+00:00",
+    "last_seen": "2026-12-02T23:01:52+00:00",
     "link_checked_at": "2026-11-27T15:35:50+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1926,7 +1968,7 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:47:46+00:00",
+    "assessment_checked_at": "2026-12-02T23:01:52+00:00",
     "assessment_confidence": "alta",
     "assessment_document_diagnostics": [
       {
@@ -2004,11 +2046,11 @@
     "closure_confirmed": false,
     "deadline": "2027-03-01",
     "deadline_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "deadline_verified_at": "2026-12-02T22:47:52+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:01:59+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:47:52+00:00",
+    "detail_checked_at": "2026-12-02T23:01:59+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2049,7 +2091,7 @@
     "funding_status": "APERTO",
     "id": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche",
     "issuer": "Fondazione Compagnia di San Paolo",
-    "last_seen": "2026-12-02T22:47:46+00:00",
+    "last_seen": "2026-12-02T23:01:52+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2255,11 +2297,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-    "deadline_verified_at": "2026-12-02T22:48:25+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:36+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:25+00:00",
+    "detail_checked_at": "2026-12-02T23:02:36+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Opera+ non appartiene ai soggetti pubblici cui è riservata la candidatura diretta.",
     "document_policy_attempted": "deec82c6a4acdffdf7d72b0a0d62e7f64b6699813a6eb6ebb521b92a8b3ed3e1",
@@ -2523,11 +2565,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-    "deadline_verified_at": "2026-12-02T22:48:28+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:39+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:28+00:00",
+    "detail_checked_at": "2026-12-02T23:02:39+00:00",
     "detail_version": 9,
     "direct_application_blocker": "La candidatura diretta è riservata agli enti pubblici individuati; Opera+ è un'associazione culturale privata.",
     "document_policy_attempted": "ed24323015a1fd1684862aaf391796bd32062a902aa15f3c36d214ff6c4e504d",
@@ -2756,11 +2798,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-30",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "deadline_verified_at": "2026-12-02T22:48:16+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "deadline_verified_at": "2026-12-02T23:02:25+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:48:16+00:00",
+    "detail_checked_at": "2026-12-02T23:02:25+00:00",
     "detail_version": 9,
     "direct_application_blocker": "La candidatura è riservata agli enti locali piemontesi indicati, non ad associazioni culturali private.",
     "document_policy_attempted": "724b6529da404e9a35d2a4c7fea853ff0b05d77d0525154d6f370aa13db346cb",
@@ -2825,7 +2867,7 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-02T22:47:46+00:00",
+    "last_seen": "2026-12-02T23:01:52+00:00",
     "link_checked_at": "2026-12-02T20:31:22+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2938,10 +2980,10 @@
     "deadline": "2027-02-24",
     "deadline_source": "https://www.fundingprogrammesportal.gov.cy/en/call/cerv-2026-citizens-values-en-2026/",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:49:23+00:00",
+    "detail_checked_at": "2026-12-02T23:03:43+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3094,10 +3136,10 @@
     "deadline": "2027-01-31",
     "deadline_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:49:24+00:00",
+    "detail_checked_at": "2026-12-02T23:03:43+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali documentati.",
     "documents": [
@@ -3233,10 +3275,10 @@
     "deadline": "2027-03-04",
     "deadline_source": "https://european-training-platform.e-justice.europa.eu/about-platform",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
+    "detail_attempted_at": "2026-12-02T23:01:52+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:49:24+00:00",
+    "detail_checked_at": "2026-12-02T23:03:44+00:00",
     "detail_version": 9,
     "documents": [
       {
