@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T21:53:03+00:00",
+  "checked_at": "2026-12-02T22:04:23+00:00",
   "sources": [
     {
       "source_id": "sanpaolo",
@@ -7,7 +7,7 @@
       "source_url": "https://www.compagniadisanpaolo.it/it/cosa-facciamo/contributi/",
       "ok": true,
       "discovered": 9,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "crt",
@@ -15,7 +15,7 @@
       "source_url": "https://www.fondazionecrt.it/progetti-e-bandi/",
       "ok": true,
       "discovered": 2,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "piemonte",
@@ -23,7 +23,7 @@
       "source_url": "https://bandi.regione.piemonte.it/",
       "ok": true,
       "discovered": 11,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "torino",
@@ -31,7 +31,7 @@
       "source_url": "https://bandi.comune.torino.it/avvisi/contributi",
       "ok": true,
       "discovered": 13,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "culturatorino",
@@ -39,7 +39,7 @@
       "source_url": "https://fpct.it/bandi-avvisi/",
       "ok": true,
       "discovered": 21,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "volto",
@@ -47,7 +47,7 @@
       "source_url": "https://volontariatotorino.it/bandi/",
       "ok": true,
       "discovered": 12,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "mic",
@@ -55,7 +55,7 @@
       "source_url": "https://spettacolo.cultura.gov.it/",
       "ok": true,
       "discovered": 19,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "erasmus",
@@ -63,7 +63,7 @@
       "source_url": "https://erasmus-plus.ec.europa.eu/funding",
       "ok": true,
       "discovered": 1,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "eufunding",
@@ -71,7 +71,7 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
       "ok": true,
       "discovered": 52,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "eucreative",
@@ -79,7 +79,7 @@
       "source_url": "https://culture.ec.europa.eu/funding/calls",
       "ok": true,
       "discovered": 1,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     },
     {
       "source_id": "creativeitalia",
@@ -87,7 +87,7 @@
       "source_url": "https://europacreativa.cultura.gov.it/",
       "ok": true,
       "discovered": 52,
-      "checked_at": "2026-12-02T21:53:03+00:00",
+      "checked_at": "2026-12-02T22:04:23+00:00",
       "coverage_mode": "official_alternative",
       "alternative_source_id": "eufunding",
       "alternative_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
@@ -99,7 +99,7 @@
       "source_url": "https://www.erasmusplus.it/programma/documenti-ufficiali/",
       "ok": true,
       "discovered": 21,
-      "checked_at": "2026-12-02T21:53:03+00:00"
+      "checked_at": "2026-12-02T22:04:23+00:00"
     }
   ],
   "coverage": {
@@ -854,7 +854,7 @@
         },
         "with_document_issues": 46,
         "with_unresolved_applicant_checks": 29,
-        "source_not_attributed": 46
+        "source_not_attributed": 45
       },
       "aperte": {
         "total": 19,
@@ -1097,29 +1097,183 @@
   "catalog_admission": {
     "new_published": 0,
     "published_ids": [],
-    "in_review": 56,
+    "in_review": 46,
+    "excluded_this_scan": 8,
+    "excluded_cases": [
+      {
+        "public_id": 141,
+        "source_id": "culturatorino",
+        "url": "https://fpct.it/index.php/bandi-e-avvisi/",
+        "category": "indice",
+        "reason": "Indice di bandi e avvisi, non singola procedura.",
+        "evidence_url": "https://fpct.it/bandi-avvisi/",
+        "reviewed_at": "2026-12-02",
+        "id": "https://fpct.it/index.php/bandi-e-avvisi"
+      },
+      {
+        "public_id": 297,
+        "source_id": "torino",
+        "url": "https://www.comune.torino.it/servizi/istanza-contributo",
+        "category": "servizio",
+        "reason": "Modulo comunale generico di richiesta contributi, non singolo avviso.",
+        "evidence_url": "https://www.comune.torino.it/servizi/istanza-contributo",
+        "reviewed_at": "2026-12-02",
+        "id": "https://www.comune.torino.it/servizi/istanza-contributo"
+      },
+      {
+        "public_id": 300,
+        "source_id": "torino",
+        "url": "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo",
+        "category": "servizio",
+        "reason": "Servizio di presentazione delle istanze della Circoscrizione 8, non nuova edizione.",
+        "evidence_url": "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo",
+        "reviewed_at": "2026-12-02",
+        "id": "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo"
+      },
+      {
+        "public_id": 301,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione",
+        "category": "appalto",
+        "reason": "Consultazione di mercato per manutenzione impianti.",
+        "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione",
+        "reviewed_at": "2026-12-02",
+        "id": "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione"
+      },
+      {
+        "public_id": 302,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso",
+        "category": "appalto",
+        "reason": "Manifestazione di interesse per lavori idraulici sul Sesia.",
+        "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso",
+        "reviewed_at": "2026-12-02",
+        "id": "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso"
+      },
+      {
+        "public_id": 303,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune",
+        "category": "appalto",
+        "reason": "Affidamento di lavori sul torrente Elvo.",
+        "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune",
+        "reviewed_at": "2026-12-02",
+        "id": "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune"
+      },
+      {
+        "public_id": 309,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti",
+        "category": "nomina",
+        "reason": "Selezione di otto componenti dell'Osservatorio.",
+        "evidence_url": "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti",
+        "reviewed_at": "2026-12-02",
+        "id": "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti"
+      },
+      {
+        "public_id": 337,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
+        "category": "nomina",
+        "reason": "Nomina di un componente del consiglio di amministrazione SCR.",
+        "evidence_url": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
+        "reviewed_at": "2026-12-02",
+        "id": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio"
+      }
+    ],
+    "reviewed_exclusion_registry": [
+      {
+        "public_id": 141,
+        "source_id": "culturatorino",
+        "url": "https://fpct.it/index.php/bandi-e-avvisi/",
+        "category": "indice",
+        "reason": "Indice di bandi e avvisi, non singola procedura.",
+        "evidence_url": "https://fpct.it/bandi-avvisi/",
+        "reviewed_at": "2026-12-02"
+      },
+      {
+        "public_id": 297,
+        "source_id": "torino",
+        "url": "https://www.comune.torino.it/servizi/istanza-contributo",
+        "category": "servizio",
+        "reason": "Modulo comunale generico di richiesta contributi, non singolo avviso.",
+        "evidence_url": "https://www.comune.torino.it/servizi/istanza-contributo",
+        "reviewed_at": "2026-12-02"
+      },
+      {
+        "public_id": 300,
+        "source_id": "torino",
+        "url": "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo",
+        "category": "servizio",
+        "reason": "Servizio di presentazione delle istanze della Circoscrizione 8, non nuova edizione.",
+        "evidence_url": "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo",
+        "reviewed_at": "2026-12-02"
+      },
+      {
+        "public_id": 301,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione",
+        "category": "appalto",
+        "reason": "Consultazione di mercato per manutenzione impianti.",
+        "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione",
+        "reviewed_at": "2026-12-02"
+      },
+      {
+        "public_id": 302,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso",
+        "category": "appalto",
+        "reason": "Manifestazione di interesse per lavori idraulici sul Sesia.",
+        "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso",
+        "reviewed_at": "2026-12-02"
+      },
+      {
+        "public_id": 303,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune",
+        "category": "appalto",
+        "reason": "Affidamento di lavori sul torrente Elvo.",
+        "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune",
+        "reviewed_at": "2026-12-02"
+      },
+      {
+        "public_id": 309,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti",
+        "category": "nomina",
+        "reason": "Selezione di otto componenti dell'Osservatorio.",
+        "evidence_url": "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti",
+        "reviewed_at": "2026-12-02"
+      },
+      {
+        "public_id": 337,
+        "source_id": "piemonte",
+        "url": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
+        "category": "nomina",
+        "reason": "Nomina di un componente del consiglio di amministrazione SCR.",
+        "evidence_url": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
+        "reviewed_at": "2026-12-02"
+      }
+    ],
     "reasons": {
       "chiusura_non_documentata": 1,
-      "documenti_con_anomalie": 14,
-      "evidenza_mancante:beneficiaries_excerpt": 21,
-      "evidenza_mancante:funded_activities_excerpt": 46,
-      "evidenza_mancante:programme_objectives_excerpt": 29,
-      "evidenza_mancante:requirements_excerpt": 34,
-      "fonte_ente_erogatore_non_verificata": 12,
-      "fonte_non_esaminata": 18,
-      "provenienza_requisiti_mancante": 6,
-      "stato_candidatura_non_verificato": 23
+      "documenti_con_anomalie": 11,
+      "evidenza_mancante:beneficiaries_excerpt": 18,
+      "evidenza_mancante:funded_activities_excerpt": 33,
+      "evidenza_mancante:programme_objectives_excerpt": 24,
+      "evidenza_mancante:requirements_excerpt": 26,
+      "fonte_ente_erogatore_non_verificata": 10,
+      "fonte_non_esaminata": 16,
+      "provenienza_requisiti_mancante": 4,
+      "stato_candidatura_non_verificato": 16
     },
     "pending_ids": [
-      "https://fpct.it/index.php/bandi-e-avvisi",
       "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura",
       "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5",
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-codev",
       "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo",
       "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026",
-      "https://volontariatotorino.it/bandi/bando-contributi-alle-oo-vv-di-protezione-civile-anno-2026",
       "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-      "https://www.comune.torino.it/servizi/istanza-contributo",
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2023-coop",
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2021-innovlab",
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2022-medialiteracy",
@@ -1135,15 +1289,9 @@
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2022-filmsales",
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2025-filmdist",
       "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-      "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo",
-      "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione",
-      "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso",
-      "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune",
-      "https://volontariatotorino.it/bandi/bando-per-luso-responsabile-e-sicuro-dellia-nelleconomia-sociale",
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2025-lit",
       "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
       "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
-      "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti",
       "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
       "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
       "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche",
@@ -1152,7 +1300,6 @@
       "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2026-cinnet",
       "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
-      "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
       "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
       "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-ideas-2026-di-fondazione-allianz-umanamente",
       "https://infobandi.csvnet.it/supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue/?utm_source=rss&utm_medium=rss&utm_campaign=supporto-a-organizzazioni-della-societa-civile-per-promuovere-i-valori-dellue",
@@ -2269,7 +2416,7 @@
     "note": "Anomalie reali e lacune documentali: il report non inventa scadenze o requisiti e non certifica ammissibilità."
   },
   "funder_monitoring": {
-    "checked_at": "2026-12-02T21:53:03+00:00",
+    "checked_at": "2026-12-02T22:04:23+00:00",
     "funders": [
       {
         "id": "sanpaolo",
@@ -2776,7 +2923,7 @@
         "submission": "da verificare",
         "monitoring": "direct",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -2788,7 +2935,7 @@
         "submission": "da verificare",
         "monitoring": "direct",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -2801,7 +2948,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -2814,7 +2961,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -2827,7 +2974,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -2840,7 +2987,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -2853,7 +3000,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -2866,7 +3013,7 @@
         "monitoring": "direct",
         "eligibility_note": "Bandi comunali, eleggibilità legata a sede o attività ad Alba",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 5
       },
@@ -2879,7 +3026,7 @@
         "monitoring": "direct",
         "eligibility_note": "Contributi territoriali: verificare operatività a Bra e finestra annuale",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -2892,7 +3039,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare l'edizione e la ricaduta sul territorio",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 11
       },
@@ -2905,7 +3052,7 @@
         "monitoring": "direct",
         "eligibility_note": "Avviso 2026; non presumerne la riapertura negli anni successivi",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 5
       },
@@ -2918,7 +3065,7 @@
         "monitoring": "direct",
         "eligibility_note": "Richiesta spesso condizionata a albo e attività comunali",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 17
       },
@@ -2944,7 +3091,7 @@
         "monitoring": "direct",
         "eligibility_note": "Alcuni bandi sono riservati ai Comuni: non presumere ammissibilità associazioni",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 10
       },
@@ -2970,7 +3117,7 @@
         "monitoring": "direct",
         "eligibility_note": "Finestre e bandi da verificare per edizione",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 17
       },
@@ -2983,7 +3130,7 @@
         "monitoring": "direct",
         "eligibility_note": "Alcuni programmi rivolti a ricercatori o scuole: eleggibilità da verificare",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 2
       },
@@ -3126,7 +3273,7 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare nuove edizioni; bando eventi secondo semestre 2026 risulta scaduto",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3152,7 +3299,7 @@
         "monitoring": "direct",
         "eligibility_note": "La candidatura non è automaticamente un bando; verificare singoli avvisi e possibilità per associazioni culturali",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3165,7 +3312,7 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare avvisi e partecipazione, senza presumere contributi economici",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3178,7 +3325,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare appartenenza alla rete, natura del progetto e regole dell'edizione; non equiparare la pagina premi a call aperta",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3191,7 +3338,7 @@
         "monitoring": "direct",
         "eligibility_note": "Rete e programmi di collaborazione, non contributo automatico a una associazione",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3204,7 +3351,7 @@
         "monitoring": "direct",
         "eligibility_note": "Richiede partenariati fra festival di diversi Paesi; verificare ruolo del capofila e ammissibilità dell'opera",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3217,7 +3364,7 @@
         "monitoring": "direct",
         "eligibility_note": "Ogni bando ha criteri e tematiche propri; non presumere apertura o accessibilità",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": 9
       },
@@ -3231,7 +3378,7 @@
         "monitoring": "existing-source",
         "eligibility_note": "Verificare requisiti di partenariato e inclusione della musica/opera nella specifica call",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-02T21:53:03+00:00",
+        "last_checked_at": "2026-12-02T22:04:23+00:00",
         "changed": false,
         "candidate_count": null
       }
@@ -3254,7 +3401,7 @@
       "program_id": "alba-cultura",
       "new": 0,
       "existing": 0,
-      "rejected": 8
+      "rejected": 7
     },
     {
       "program_id": "bra-associazioni",
@@ -3271,8 +3418,8 @@
     {
       "program_id": "rivoli-associazioni",
       "new": 0,
-      "existing": 1,
-      "rejected": 7
+      "existing": 2,
+      "rejected": 5
     },
     {
       "program_id": "moncalieri-eventi",
