@@ -122,10 +122,10 @@
     "closure_confirmed": false,
     "deadline": null,
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:20+00:00",
+    "detail_checked_at": "2026-12-02T22:47:58+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -244,7 +244,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
+    "assessment_checked_at": "2026-12-02T22:47:46+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": null,
     "assessment_document_discrepancies": null,
@@ -272,7 +272,7 @@
     "deadline": "2026-11-30",
     "deadline_source": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
     "deadline_verified_at": "2026-11-29T14:37:08+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
     "detail_checked_at": "2026-11-29T14:37:08+00:00",
@@ -454,11 +454,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-07",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T22:40:07+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:44+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:40:07+00:00",
+    "detail_checked_at": "2026-12-02T22:48:44+00:00",
     "detail_version": 9,
     "document_policy_attempted": "77d5915cb26dbb1325ab1d88a648d613d8c25aa79bc046e27a5bf3199d32910a",
     "documents": [
@@ -508,7 +508,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:39:09+00:00",
+    "last_seen": "2026-12-02T22:47:46+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -592,7 +592,7 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
+    "assessment_checked_at": "2026-12-02T22:47:46+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_issues": [],
     "assessment_evidence_count": 0,
@@ -617,7 +617,7 @@
     "closure_confirmed": true,
     "deadline": "2023-03-09",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "documents": [
@@ -640,11 +640,11 @@
     "funding_status": "CHIUSO",
     "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2023-coop",
     "issuer": "European Commission – Creative Europe",
-    "last_seen": "2026-12-02T22:39:09+00:00",
+    "last_seen": "2026-12-02T22:47:46+00:00",
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
-    "official_status_checked_at": "2026-12-02T22:39:09+00:00",
+    "official_status_checked_at": "2026-12-02T22:47:46+00:00",
     "opening_date": "2022-11-17",
     "opening_evidence": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2023-COOP",
     "opportunity_type": "non classificato",
@@ -798,11 +798,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T22:40:04+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:41+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:40:04+00:00",
+    "detail_checked_at": "2026-12-02T22:48:41+00:00",
     "detail_version": 9,
     "document_policy_attempted": "b93fc171e079420bfe704ee28faa2d05029ef0a6007fecbf625520c15f59b667",
     "documents": [
@@ -864,7 +864,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:39:09+00:00",
+    "last_seen": "2026-12-02T22:47:46+00:00",
     "link_checked_at": "2026-11-24T16:25:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -922,15 +922,14 @@
     "verified": false
   },
   {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_basis": "Revisione documentale individuale",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "fonti_requisiti_da_confrontare"
     ],
     "admission_reasons": [
-      "evidenza_mancante:funded_activities_excerpt",
       "documenti_con_anomalie"
     ],
     "amount": "€ 500.000 (da verificare)",
@@ -938,10 +937,18 @@
     "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
     "applicant_comparison_counts": {
       "compatibile": 0,
-      "da_verificare": 0,
+      "da_verificare": 1,
       "potenzialmente_incompatibile": 0
     },
-    "applicant_requirement_comparison": [],
+    "applicant_requirement_comparison": [
+      {
+        "category": "natura_giuridica",
+        "reason": "Forma giuridica dichiarata: associazione culturale non riconosciuta; verificare la categoria ammessa e gli eventuali registri",
+        "requirement": "Imprese, cooperative e associazioni editoriali con sede legale e attività produttiva piemontese.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
+        "status": "da_verificare"
+      }
+    ],
     "application_eligibility_verified": false,
     "application_next_actions": [
       "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
@@ -949,9 +956,9 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
-    "assessment_confidence": "limitata",
+    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
+    "assessment_checked_at": "2026-12-02",
+    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
     "assessment_document_diagnostics": [
       {
         "fields": [
@@ -969,9 +976,31 @@
         ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "funded_activities_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf"
       }
     ],
     "assessment_document_discrepancies": [
+      {
+        "field": "requirements_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
       {
         "field": "requirements_excerpt",
         "first_source": "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf",
@@ -995,36 +1024,49 @@
         "field": "beneficiaries_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf"
+      },
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf"
       }
     ],
-    "assessment_evidence_count": 3,
+    "assessment_evidence_count": 4,
     "assessment_evidence_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
     "assessment_field_sources": {
-      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf"
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026"
     },
     "assessment_gaps": [
-      "Attività finanziabili non documentate."
+      "Verificare ROC, struttura occupazionale e condizioni integrali del bando; pagina ufficiale consultata, non PDF integrale."
     ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: educazione, scuole e giovani. La tipologia della procedura non è ancora accertata.",
-    "assessment_review_status": "PARZIALE",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "revisione individuale della fonte",
+    "assessment_missing_fields": [],
+    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
+    "assessment_reason": "Possibile interesse per un magazine culturale solo se sono soddisfatte le condizioni editoriali e occupazionali; non basta pubblicare articoli online.",
+    "assessment_review_status": "REVISIONE DOCUMENTALE",
+    "assessment_reviewed_at": "2026-12-02",
     "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-    "beneficiaries_excerpt": "Rivolto a Imprese e liberi professionisti Risorse Risorse regionali Esito Stampa di informazione periodica locale. Bando anno 2026. Ammissione contributo. Documento PDF - 102.19 KB Procedura Bando L'obiettivo del Bando è favorire lo sviluppo del sistema delle imprese ed",
+    "beneficiaries_excerpt": "Imprese, cooperative e associazioni editoriali con sede legale e attività produttiva piemontese.",
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": "2026-09-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:39:40+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:18+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:40+00:00",
+    "detail_checked_at": "2026-12-02T22:48:18+00:00",
     "detail_version": 9,
+    "document_policy_attempted": "f067561fa16e29032e514414b8878fa35ac19416b21386d9083537b62f127326",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -1059,14 +1101,21 @@
     ],
     "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
     "eligibility_condition_sources": [
-      "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-      "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf"
+      "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026"
     ],
     "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
+    "eligibility_specific_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Imprese, cooperative e associazioni editoriali con sede legale e attività produttiva piemontese.",
+        "field": "revisione_documentale",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
+        "status": "requisito_documentato_da_verificare"
+      }
+    ],
+    "eligibility_specific_unchecked": 1,
     "first_seen": "2026-11-26T15:47:54+00:00",
-    "funded_activities_excerpt": null,
+    "funded_activities_excerpt": "Costi di carta per periodici, abbonamenti ad agenzie di stampa locale, hosting annuale e ottimizzazione mobile per testate online (queste ultime due fino al 50% della spesa).",
     "funder_id": "piemonte",
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
@@ -1079,7 +1128,7 @@
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
     "opportunity_type": "non classificato",
     "program_id": "regione-bandi",
-    "programme_objectives_excerpt": "L'obiettivo del Bando è favorire lo sviluppo del sistema delle imprese editoriali dell’informazione locale (della stampa periodica e delle testate giornalistiche online), così come previsto dalla legge regionale 18/2008 , mediante:",
+    "programme_objectives_excerpt": "Sostenere lo sviluppo delle imprese editoriali locali, periodiche e online.",
     "project_ideas": [
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura"
@@ -1089,10 +1138,17 @@
     "public_id_aliases": [],
     "relevance": 45,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "al rispetto delle condizioni previste dalla normati va europea per la concessione degli aiuti di Stato in esenzione o degli aiuti “ de minimis ”;  sono stati acquisiti e riportati nell’allegato A al la presente determinazione, i relativi codici COR",
+    "requirement_coverage_status": "confronti_documentati",
+    "requirement_evidence_count": 1,
+    "requirements_excerpt": "Iscrizione al Registro operatori comunicazione, almeno due dipendenti anche part-time e almeno due collaboratori giornalisti pubblicisti retribuiti; domanda entro 16 settembre 2026.",
     "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Imprese, cooperative e associazioni editoriali con sede legale e attività produttiva piemontese.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026"
+      }
+    ],
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
@@ -1113,15 +1169,15 @@
     "verified": false
   },
   {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_basis": "Revisione documentale individuale",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: Opera+ non è un giovane agricoltore al primo insediamento.; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
+      "candidatura_diretta_non_dimostrata",
       "fonti_requisiti_da_confrontare"
     ],
     "admission_reasons": [
-      "evidenza_mancante:funded_activities_excerpt",
       "documenti_con_anomalie"
     ],
     "amount": "€ 20.0 (da verificare)",
@@ -1129,10 +1185,18 @@
     "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
     "applicant_comparison_counts": {
       "compatibile": 0,
-      "da_verificare": 0,
+      "da_verificare": 1,
       "potenzialmente_incompatibile": 0
     },
-    "applicant_requirement_comparison": [],
+    "applicant_requirement_comparison": [
+      {
+        "category": "natura_giuridica",
+        "reason": "Forma giuridica dichiarata: associazione culturale non riconosciuta; verificare la categoria ammessa e gli eventuali registri",
+        "requirement": "Giovani agricoltori fino a 40 anni al primo insediamento come capo azienda.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
+        "status": "da_verificare"
+      }
+    ],
     "application_eligibility_verified": false,
     "application_next_actions": [
       "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
@@ -1140,9 +1204,9 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
-    "assessment_confidence": "limitata",
+    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
+    "assessment_checked_at": "2026-12-02",
+    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
     "assessment_document_diagnostics": [
       {
         "fields": [
@@ -1160,9 +1224,32 @@
         ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "funded_activities_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf"
+      },
+      {
+        "fields": [
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf"
       }
     ],
     "assessment_document_discrepancies": [
+      {
+        "field": "requirements_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
       {
         "field": "requirements_excerpt",
         "first_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
@@ -1180,6 +1267,11 @@
       {
         "field": "requirements_excerpt",
         "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf"
+      },
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf"
       },
       {
@@ -1188,35 +1280,38 @@
         "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf"
       }
     ],
-    "assessment_evidence_count": 3,
-    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
+    "assessment_evidence_count": 4,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
     "assessment_field_sources": {
-      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
-      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf"
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026"
     },
     "assessment_gaps": [
-      "Attività finanziabili non documentate."
+      "Pagina istituzionale consultata; conservare i limiti documentali e verificare integralmente gli allegati applicabili."
     ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: educazione, scuole e giovani, comunità, inclusione e partecipazione, produzione audiovisiva e digitale. La tipologia della procedura non è ancora accertata.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
-    "beneficiaries_excerpt": "Rivolto a Cittadini Enti pubblici Imprese e liberi professionisti Risorse FEASR/PSR/CSR Esito D.D. n. 1027 del 02.11.2026 - Approvazione graduatoria provvisoria SRE01/2026 Documento PDF - 747.64 KB Si ricorda che la Determinazione Dirigenziale di approvazione della grad",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "revisione individuale della fonte",
+    "assessment_missing_fields": [],
+    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
+    "assessment_reason": "L'attività agricola è estranea alla missione culturale di Opera+; la misura non finanzia corsi culturali.",
+    "assessment_review_status": "REVISIONE DOCUMENTALE",
+    "assessment_reviewed_at": "2026-12-02",
+    "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
+    "beneficiaries_excerpt": "Giovani agricoltori fino a 40 anni al primo insediamento come capo azienda.",
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": "2026-10-02",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:39:43+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:20+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:43+00:00",
+    "detail_checked_at": "2026-12-02T22:48:20+00:00",
     "detail_version": 9,
+    "direct_application_blocker": "Opera+ non è un giovane agricoltore al primo insediamento.",
+    "document_policy_attempted": "600b5e7d212ea10dc6626d5fe7e453f296f621d44541b91368b4a5eba962cea4",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -1259,13 +1354,21 @@
     ],
     "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
     "eligibility_condition_sources": [
-      "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf"
+      "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026"
     ],
     "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
+    "eligibility_specific_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Giovani agricoltori fino a 40 anni al primo insediamento come capo azienda.",
+        "field": "revisione_documentale",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
+        "status": "requisito_documentato_da_verificare"
+      }
+    ],
+    "eligibility_specific_unchecked": 1,
     "first_seen": "2026-11-26T15:47:54+00:00",
-    "funded_activities_excerpt": null,
+    "funded_activities_excerpt": "Avvio e sviluppo di una nuova conduzione agricola secondo gli investimenti indicati nel piano aziendale.",
     "funder_id": "piemonte",
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
@@ -1278,7 +1381,7 @@
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
     "opportunity_type": "non classificato",
     "program_id": "regione-bandi",
-    "programme_objectives_excerpt": "n. 545 del 25.05.2026, n. 463 domande con punteggio di priorità pari o superiore al punteggio minimo previsto, pari a 8 punti (in base ai dati indicati nelle domande medesime e/o nel fascicolo aziendale e facendo riferimento ai punteggi ed al metodo di calcolo indicati al paragrafo B.6 “criteri di selezione e graduatoria” del bando);",
+    "programme_objectives_excerpt": "Sostegno al primo insediamento di giovani a capo di aziende agricole nel quadro del CSR.",
     "project_ideas": [
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
@@ -1288,10 +1391,17 @@
     "public_id_aliases": [],
     "relevance": 45,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "norma del regolamento (UE) 2021/2115 del Parlamento europeo e del Consiglio e ai requisiti in materia di informazione, pubblicità e visibilità inerenti al sostegno dell’Unione e ai piani strategici della PAC; Pag 1 di 19 r_piemon - Rep. DD-A17 02/11/2026.0001027.I Copia conforme dell'originale sottoscritto digitalmente da CLAUDIA GUASCO",
+    "requirement_coverage_status": "confronti_documentati",
+    "requirement_evidence_count": 1,
+    "requirements_excerpt": "Insediamento avvenuto al massimo 24 mesi prima della domanda; controllo effettivo in caso di società; domanda SIAP e piano aziendale. Scadenza originaria prorogata al 2 ottobre 2026; il termine del 18 dicembre riguarda soltanto l'integrazione dei richiedenti in graduatoria.",
     "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Giovani agricoltori fino a 40 anni al primo insediamento come capo azienda.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026"
+      }
+    ],
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
@@ -1312,17 +1422,14 @@
     "verified": false
   },
   {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_basis": "Revisione documentale individuale",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "fonti_requisiti_da_confrontare"
     ],
     "admission_reasons": [
-      "evidenza_mancante:programme_objectives_excerpt",
-      "evidenza_mancante:funded_activities_excerpt",
-      "evidenza_mancante:requirements_excerpt",
       "documenti_con_anomalie"
     ],
     "amount": "€ 434.416,50 (da verificare)",
@@ -1330,10 +1437,18 @@
     "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
     "applicant_comparison_counts": {
       "compatibile": 0,
-      "da_verificare": 0,
+      "da_verificare": 1,
       "potenzialmente_incompatibile": 0
     },
-    "applicant_requirement_comparison": [],
+    "applicant_requirement_comparison": [
+      {
+        "category": "natura_giuridica",
+        "reason": "Forma giuridica dichiarata: associazione culturale non riconosciuta; verificare la categoria ammessa e gli eventuali registri",
+        "requirement": "Gestori pubblici o privati senza scopo di lucro degli ecomusei piemontesi riconosciuti ai sensi della normativa regionale.",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+        "status": "da_verificare"
+      }
+    ],
     "application_eligibility_verified": false,
     "application_next_actions": [
       "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
@@ -1341,9 +1456,9 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
-    "assessment_confidence": "limitata",
+    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
+    "assessment_checked_at": "2026-12-02",
+    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
     "assessment_document_diagnostics": [
       {
         "fields": [
@@ -1358,9 +1473,39 @@
         ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "funded_activities_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf"
       }
     ],
     "assessment_document_discrepancies": [
+      {
+        "field": "beneficiaries_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
       {
         "field": "beneficiaries_excerpt",
         "first_source": "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf",
@@ -1372,38 +1517,50 @@
       {
         "field": "beneficiaries_excerpt",
         "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf"
       }
     ],
-    "assessment_evidence_count": 1,
-    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf",
-    "assessment_field_sources": null,
+    "assessment_evidence_count": 4,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+    "assessment_field_sources": {
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf"
+    },
     "assessment_gaps": [
-      "Attività finanziabili non documentate.",
-      "Vincoli di candidatura non documentati."
+      "Verificare eventuale ruolo con gestore riconosciuto; consultati §§3–4 del bando, non tutti gli allegati."
     ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Finalità del programma",
-      "Attività finanziabili",
-      "Vincoli e requisiti"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: promozione e accesso alla cultura, comunità, inclusione e partecipazione. La tipologia della procedura non è ancora accertata.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf",
-    "beneficiaries_excerpt": "Rivolto a Enti pubblici Terzo settore Risorse Risorse regionali Esito Allegato A - Contributi a favore dei Soggetti gestori PUBBLICI Documento PDF - 150.91 KB Allegato B - Contributi a favore dei Soggetti gestori PRIVATI Documento PDF - 102.9 KB Altri allegati Esito All",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "revisione individuale della fonte",
+    "assessment_missing_fields": [],
+    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
+    "assessment_reason": "Possibile coerenza culturale in collaborazione con un ecomuseo, ma la domanda è riservata al gestore riconosciuto; non presumere tale ruolo per Opera+.",
+    "assessment_review_status": "REVISIONE DOCUMENTALE",
+    "assessment_reviewed_at": "2026-12-02",
+    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+    "beneficiaries_excerpt": "Gestori pubblici o privati senza scopo di lucro degli ecomusei piemontesi riconosciuti ai sensi della normativa regionale.",
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
-    "deadline_verified_at": "2026-12-02T22:39:45+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:23+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:45+00:00",
+    "detail_checked_at": "2026-12-02T22:48:23+00:00",
     "detail_version": 9,
+    "document_policy_attempted": "d20b68b7a0c1c1b6035232775c2ada75102728eaaa24912311ace220723baad8",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -1438,13 +1595,21 @@
     ],
     "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
     "eligibility_condition_sources": [
-      "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf"
+      "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf"
     ],
     "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
+    "eligibility_specific_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Gestori pubblici o privati senza scopo di lucro degli ecomusei piemontesi riconosciuti ai sensi della normativa regionale.",
+        "field": "revisione_documentale",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
+        "status": "requisito_documentato_da_verificare"
+      }
+    ],
+    "eligibility_specific_unchecked": 1,
     "first_seen": "2026-11-27T15:35:50+00:00",
-    "funded_activities_excerpt": null,
+    "funded_activities_excerpt": "Programmi annuali di gestione e valorizzazione partecipata del patrimonio, con attività culturali, educative e inclusive nel territorio.",
     "funder_id": "piemonte",
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
@@ -1457,7 +1622,7 @@
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
     "opportunity_type": "non classificato",
     "program_id": "regione-bandi",
-    "programme_objectives_excerpt": null,
+    "programme_objectives_excerpt": "Sostenere la gestione e valorizzazione del patrimonio materiale e immateriale degli ecomusei regionali.",
     "project_ideas": [
       "Incontri e percorsi di divulgazione culturale per ampliare i pubblici"
     ],
@@ -1466,10 +1631,17 @@
     "public_id_aliases": [],
     "relevance": 20,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": null,
+    "requirement_coverage_status": "confronti_documentati",
+    "requirement_evidence_count": 1,
+    "requirements_excerpt": "Programma 2026 di almeno 6.000 euro; copertura con risorse ulteriori almeno 50%; richiesta da 3.000 a 50.000 euro; accordi formalizzati con eventuali attuatori; domanda PEC entro 5 ottobre 2026.",
     "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Gestori pubblici o privati senza scopo di lucro degli ecomusei piemontesi riconosciuti ai sensi della normativa regionale.",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf"
+      }
+    ],
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
@@ -1612,11 +1784,11 @@
     "closure_confirmed": false,
     "deadline": "2027-01-11",
     "deadline_source": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
-    "deadline_verified_at": "2026-12-02T22:40:01+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:39+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:40:01+00:00",
+    "detail_checked_at": "2026-12-02T22:48:39+00:00",
     "detail_version": 9,
     "document_policy_attempted": "75d1366666cdb301e8fbfb52926926aaf7c25ed9505a08869e0cd9c17e088fc7",
     "documents": [
@@ -1674,7 +1846,7 @@
     "funding_status": "APERTO",
     "id": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T22:39:09+00:00",
+    "last_seen": "2026-12-02T22:47:46+00:00",
     "link_checked_at": "2026-11-27T15:35:50+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1754,7 +1926,7 @@
     "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
+    "assessment_checked_at": "2026-12-02T22:47:46+00:00",
     "assessment_confidence": "alta",
     "assessment_document_diagnostics": [
       {
@@ -1832,11 +2004,11 @@
     "closure_confirmed": false,
     "deadline": "2027-03-01",
     "deadline_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "deadline_verified_at": "2026-12-02T22:39:15+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:47:52+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:15+00:00",
+    "detail_checked_at": "2026-12-02T22:47:52+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1877,7 +2049,7 @@
     "funding_status": "APERTO",
     "id": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche",
     "issuer": "Fondazione Compagnia di San Paolo",
-    "last_seen": "2026-12-02T22:39:09+00:00",
+    "last_seen": "2026-12-02T22:47:46+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1919,15 +2091,15 @@
     "verified": false
   },
   {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_basis": "Revisione documentale individuale",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: Opera+ non appartiene ai soggetti pubblici cui è riservata la candidatura diretta.; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
+      "candidatura_diretta_non_dimostrata",
       "fonti_requisiti_da_confrontare"
     ],
     "admission_reasons": [
-      "evidenza_mancante:funded_activities_excerpt",
       "documenti_con_anomalie"
     ],
     "amount": "€ 2.746.343,77 (da verificare)",
@@ -1935,24 +2107,31 @@
     "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
     "applicant_comparison_counts": {
       "compatibile": 0,
-      "da_verificare": 0,
+      "da_verificare": 1,
       "potenzialmente_incompatibile": 0
     },
-    "applicant_requirement_comparison": [],
+    "applicant_requirement_comparison": [
+      {
+        "category": "natura_giuridica",
+        "reason": "Forma giuridica dichiarata: associazione culturale non riconosciuta; verificare la categoria ammessa e gli eventuali registri",
+        "requirement": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi qualificati come amministrazioni pubbliche.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+        "status": "da_verificare"
+      }
+    ],
     "application_eligibility_verified": false,
     "application_next_actions": [
-      "Recuperare bando integrale e requisiti ufficiali di candidatura",
-      "Verificare le attività effettivamente finanziabili",
+      "Verificare eventuale adesione futura ai requisiti o un ruolo partner esplicitamente ammesso",
+      "Verificare natura giuridica e iscrizioni richieste",
       "Confrontare le fonti ufficiali che riportano requisiti differenti",
-      "La candidatura può dipendere da requisiti di partenariato indicati nella fonte.",
-      "Attività finanziabili non documentate."
+      "Non presumere ammissibilità come soggetto attuatore; verificare il testo integrale e le regole del partenariato."
     ],
     "application_path": "integrare_verifica_documentale",
-    "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
+    "application_path_reason": "Candidatura diretta non ammissibile alle condizioni documentate: Opera+ non appartiene ai soggetti pubblici cui è riservata la candidatura diretta.",
     "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
-    "assessment_confidence": "limitata",
+    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
+    "assessment_checked_at": "2026-12-02",
+    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
     "assessment_document_diagnostics": [
       {
         "fields": [
@@ -1971,9 +2150,36 @@
         ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf"
       }
     ],
     "assessment_document_discrepancies": [
+      {
+        "field": "beneficiaries_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "requirements_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/Bando%20PPU%20Disab%202%20sportello.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
       {
         "field": "requirements_excerpt",
         "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
@@ -1995,6 +2201,21 @@
     ],
     "assessment_document_issues": [
       {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
+      },
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
+      },
+      {
         "field": "requirements_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf"
@@ -2010,36 +2231,38 @@
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf"
       }
     ],
-    "assessment_evidence_count": 3,
-    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
+    "assessment_evidence_count": 4,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
     "assessment_field_sources": {
-      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
-      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita"
     },
     "assessment_gaps": [
-      "La candidatura può dipendere da requisiti di partenariato indicati nella fonte.",
-      "Attività finanziabili non documentate."
+      "Non presumere ammissibilità come soggetto attuatore; verificare il testo integrale e le regole del partenariato."
     ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
-    "beneficiaries_excerpt": "Rivolto a Enti pubblici Risorse Risorse regionali Procedura Bando I Progetti di Pubblica Utilità (PPU) promuovono l'inserimento lavorativo temporaneo di persone disoccupate con disabilità attraverso lo svolgimento di attività di interesse collettivo. I progetti sono rea",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "revisione individuale della fonte",
+    "assessment_missing_fields": [],
+    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
+    "assessment_reason": "L'inclusione culturale può essere approfondita solo in un progetto di inserimento lavorativo con soggetti abilitati; non è finanziamento di un corso autonomo.",
+    "assessment_review_status": "REVISIONE DOCUMENTALE",
+    "assessment_reviewed_at": "2026-12-02",
+    "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+    "beneficiaries_excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi qualificati come amministrazioni pubbliche.",
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-    "deadline_verified_at": "2026-12-02T22:39:47+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:25+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:47+00:00",
+    "detail_checked_at": "2026-12-02T22:48:25+00:00",
     "detail_version": 9,
+    "direct_application_blocker": "Opera+ non appartiene ai soggetti pubblici cui è riservata la candidatura diretta.",
+    "document_policy_attempted": "deec82c6a4acdffdf7d72b0a0d62e7f64b6699813a6eb6ebb521b92a8b3ed3e1",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -2070,13 +2293,21 @@
     ],
     "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
     "eligibility_condition_sources": [
-      "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
+      "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita"
     ],
     "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
+    "eligibility_specific_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi qualificati come amministrazioni pubbliche.",
+        "field": "revisione_documentale",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+        "status": "requisito_documentato_da_verificare"
+      }
+    ],
+    "eligibility_specific_unchecked": 1,
     "first_seen": "2026-11-30T17:26:39+00:00",
-    "funded_activities_excerpt": null,
+    "funded_activities_excerpt": "Esperienze di lavoro temporaneo retribuite in attività collettive, presso imprese partner degli enti pubblici che assumono i partecipanti a tempo determinato.",
     "funder_id": "piemonte",
     "funding_status": "APERTO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
@@ -2089,17 +2320,24 @@
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
     "opportunity_type": "call progettuale da verificare",
     "program_id": "regione-bandi",
-    "programme_objectives_excerpt": "progettazioni condivise, complete e coerenti con gli obiettivi della misura; ritenuto pertanto opportuno accogliere le richieste formulate dagli enti interessati, al fine di favorire la più ampia partecipazione possibile alla seconda finestra temporale, consentendo la presentazione di progetti maggiormente strutturati e qualitativamente adeguati;",
+    "programme_objectives_excerpt": "Favorire l'inclusione sociale e lavorativa delle persone disoccupate con disabilità.",
     "project_ideas": [],
     "project_potential": "valutazione al censimento",
     "public_id": 323,
     "public_id_aliases": [],
     "relevance": 40,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "• la definizione degli accordi di partenariato e della documentazione progettuale definitiva; Pag 1 di 3",
+    "requirement_coverage_status": "confronti_documentati",
+    "requirement_evidence_count": 1,
+    "requirements_excerpt": "Progetto con ente pubblico e impresa partner, candidatura telematica; seconda finestra prorogata al 18 dicembre 2026 ore 16.",
     "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi qualificati come amministrazioni pubbliche.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita"
+      }
+    ],
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
@@ -2121,15 +2359,15 @@
     "verified": false
   },
   {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_basis": "Revisione documentale individuale",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: La candidatura diretta è riservata agli enti pubblici individuati; Opera+ è un'associazione culturale privata.; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
+      "candidatura_diretta_non_dimostrata",
       "fonti_requisiti_da_confrontare"
     ],
     "admission_reasons": [
-      "evidenza_mancante:funded_activities_excerpt",
       "documenti_con_anomalie"
     ],
     "amount": "€ 1.154.222,09 (da verificare)",
@@ -2137,24 +2375,31 @@
     "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
     "applicant_comparison_counts": {
       "compatibile": 0,
-      "da_verificare": 0,
+      "da_verificare": 1,
       "potenzialmente_incompatibile": 0
     },
-    "applicant_requirement_comparison": [],
+    "applicant_requirement_comparison": [
+      {
+        "category": "natura_giuridica",
+        "reason": "Forma giuridica dichiarata: associazione culturale non riconosciuta; verificare la categoria ammessa e gli eventuali registri",
+        "requirement": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi che rientrano nella definizione di amministrazione pubblica.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+        "status": "da_verificare"
+      }
+    ],
     "application_eligibility_verified": false,
     "application_next_actions": [
-      "Recuperare bando integrale e requisiti ufficiali di candidatura",
-      "Verificare le attività effettivamente finanziabili",
+      "Verificare eventuale adesione futura ai requisiti o un ruolo partner esplicitamente ammesso",
+      "Verificare natura giuridica e iscrizioni richieste",
       "Confrontare le fonti ufficiali che riportano requisiti differenti",
-      "La candidatura può dipendere da requisiti di partenariato indicati nella fonte.",
-      "Attività finanziabili non documentate."
+      "Non presumere ammissibilità come soggetto attuatore; verificare il testo integrale e le regole del partenariato."
     ],
     "application_path": "integrare_verifica_documentale",
-    "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
+    "application_path_reason": "Candidatura diretta non ammissibile alle condizioni documentate: La candidatura diretta è riservata agli enti pubblici individuati; Opera+ è un'associazione culturale privata.",
     "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
-    "assessment_confidence": "limitata",
+    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
+    "assessment_checked_at": "2026-12-02",
+    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
     "assessment_document_diagnostics": [
       {
         "fields": [
@@ -2173,9 +2418,36 @@
         ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf"
       }
     ],
     "assessment_document_discrepancies": [
+      {
+        "field": "beneficiaries_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "requirements_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/BandoPPU%20%20Disoc%202%20Sportello.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
       {
         "field": "requirements_excerpt",
         "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
@@ -2197,6 +2469,21 @@
     ],
     "assessment_document_issues": [
       {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
+      },
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
+      },
+      {
         "field": "requirements_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf"
@@ -2212,36 +2499,38 @@
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf"
       }
     ],
-    "assessment_evidence_count": 3,
-    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
+    "assessment_evidence_count": 4,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
     "assessment_field_sources": {
-      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
-      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0"
     },
     "assessment_gaps": [
-      "La candidatura può dipendere da requisiti di partenariato indicati nella fonte.",
-      "Attività finanziabili non documentate."
+      "Non presumere ammissibilità come soggetto attuatore; verificare il testo integrale e le regole del partenariato."
     ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
-    "beneficiaries_excerpt": "Rivolto a Enti pubblici Risorse Risorse regionali Procedura Bando I Progetti di Pubblica Utilità  (PPU) promuovono l'inserimento lavorativo temporaneo di persone disoccupate attraverso lo svolgimento di attività di interesse collettivo. I progetti sono realizzati da ent",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "revisione individuale della fonte",
+    "assessment_missing_fields": [],
+    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
+    "assessment_reason": "Possibile interesse solo nell'ambito di un progetto di inclusione lavorativa con ente pubblico e soggetto attuatore idoneo; un corso culturale autonomo non costituisce il PPU.",
+    "assessment_review_status": "REVISIONE DOCUMENTALE",
+    "assessment_reviewed_at": "2026-12-02",
+    "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+    "beneficiaries_excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi che rientrano nella definizione di amministrazione pubblica.",
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-    "deadline_verified_at": "2026-12-02T22:39:49+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:28+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:49+00:00",
+    "detail_checked_at": "2026-12-02T22:48:28+00:00",
     "detail_version": 9,
+    "direct_application_blocker": "La candidatura diretta è riservata agli enti pubblici individuati; Opera+ è un'associazione culturale privata.",
+    "document_policy_attempted": "ed24323015a1fd1684862aaf391796bd32062a902aa15f3c36d214ff6c4e504d",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -2272,13 +2561,21 @@
     ],
     "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
     "eligibility_condition_sources": [
-      "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
+      "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0"
     ],
     "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
+    "eligibility_specific_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi che rientrano nella definizione di amministrazione pubblica.",
+        "field": "revisione_documentale",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+        "status": "requisito_documentato_da_verificare"
+      }
+    ],
+    "eligibility_specific_unchecked": 1,
     "first_seen": "2026-11-30T17:26:39+00:00",
-    "funded_activities_excerpt": null,
+    "funded_activities_excerpt": "Esperienze lavorative retribuite in attività di interesse collettivo, realizzate da enti pubblici in partenariato con imprese private che assumono i partecipanti a tempo determinato.",
     "funder_id": "piemonte",
     "funding_status": "APERTO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
@@ -2291,7 +2588,7 @@
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
     "opportunity_type": "call progettuale da verificare",
     "program_id": "regione-bandi",
-    "programme_objectives_excerpt": "progettazioni condivise, complete e coerenti con gli obiettivi della misura; ritenuto pertanto opportuno accogliere le richieste formulate dagli enti interessati, al fine di favorire la più ampia partecipazione possibile alla seconda finestra temporale, consentendo la presentazione di progetti maggiormente strutturati e qualitativamente adeguati;",
+    "programme_objectives_excerpt": "Favorire l'inserimento lavorativo temporaneo delle persone disoccupate e l'inclusione sociale.",
     "project_ideas": [
       "Progetti culturali con scuole, teatri, enti locali o altri partner"
     ],
@@ -2300,10 +2597,17 @@
     "public_id_aliases": [],
     "relevance": 40,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "• la definizione degli accordi di partenariato e della documentazione progettuale definitiva; Pag 1 di 3",
+    "requirement_coverage_status": "confronti_documentati",
+    "requirement_evidence_count": 1,
+    "requirements_excerpt": "Candidatura telematica dell'ente pubblico; progetto con partenariato e inserimenti lavorativi; seconda finestra prorogata al 18 dicembre 2026 ore 16.",
     "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi che rientrano nella definizione di amministrazione pubblica.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0"
+      }
+    ],
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
@@ -2325,168 +2629,15 @@
     "verified": false
   },
   {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
-    "adequacy_verification_flags": [],
+    "adequacy_basis": "Revisione documentale individuale",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: La candidatura è riservata agli enti locali piemontesi indicati, non ad associazioni culturali private.; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_verification_flags": [
+      "candidatura_diretta_non_dimostrata",
+      "fonti_requisiti_da_confrontare"
+    ],
     "admission_reasons": [
-      "evidenza_mancante:funded_activities_excerpt"
-    ],
-    "amount": "€ 454.337,76 (da verificare)",
-    "amount_kind": "dotazione finanziaria",
-    "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 1,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "territorio",
-        "reason": "Sede dichiarata: Torino, Piemonte; verificare se la regola riguarda sede legale, operativa o sede del partner",
-        "requirement": "l’importo del prestito di conduzione, su cui sono riconosciuti gli interessi come disciplinati al punto 3, non dovrà essere superiore alle anticipazioni, effettuate negli anni 2024 e 2025 dai Consorzi di Difesa del Piemonte, dei contributi nazionali e regionali concessi a imprenditori agricoli operanti in Piemonte ad essi",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Recuperare bando integrale e requisiti ufficiali di candidatura",
-      "Verificare le attività effettivamente finanziabili",
-      "Verificare sede e ambito territoriale",
-      "Attività finanziabili non documentate."
-    ],
-    "application_path": "integrare_verifica_documentale",
-    "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
-    "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
-    "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": [
-      {
-        "fields": [
-          "beneficiaries_excerpt",
-          "programme_objectives_excerpt",
-          "requirements_excerpt"
-        ],
-        "status": "evidenze_estratte",
-        "url": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf"
-      }
-    ],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 3,
-    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf",
-    "assessment_field_sources": {
-      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf",
-      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf"
-    },
-    "assessment_gaps": [
-      "Attività finanziabili non documentate."
-    ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf",
-    "beneficiaries_excerpt": "Rivolto a Enti pubblici Risorse Risorse regionali Procedura Bando Disposizioni per la concessione di contributi a copertura degli interessi sostenuti negli anni 2024 e 2025 su prestiti contratti da Consorzi di Difesa del Piemonte conseguenti all’anticipo dei contributi",
-    "beneficiaries_source": null,
-    "closure_confirmed": false,
-    "deadline": "2027-02-26",
-    "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "deadline_verified_at": "2026-12-02T22:39:50+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:50+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte"
-      },
-      {
-        "label": "DD n. 1149 del 30/11/2026 - Approvazione Bando 2026 e istruzioni operative",
-        "url": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "La cifra indicata può essere la dotazione complessiva, non il contributo ottenibile dal singolo progetto",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "territorio",
-        "excerpt": "l’importo del prestito di conduzione, su cui sono riconosciuti gli interessi come disciplinati al punto 3, non dovrà essere superiore alle anticipazioni, effettuate negli anni 2024 e 2025 dai Consorzi di Difesa del Piemonte, dei contributi nazionali e regionali concessi a imprenditori agricoli operanti in Piemonte ad essi",
-        "field": "requirements_excerpt",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD_1149_2026%20-%20Bando%20Consorzi.pdf",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 1,
-    "first_seen": "2026-11-30T17:26:39+00:00",
-    "funded_activities_excerpt": null,
-    "funder_id": "piemonte",
-    "funding_status": "APERTO",
-    "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "issuer": "Regione Piemonte",
-    "last_seen": "2026-11-30T17:26:39+00:00",
-    "link_checked_at": "2026-11-30T17:26:39+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opening_date": "2026-11-30",
-    "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "opportunity_type": "finanziamento potenziale",
-    "program_id": "regione-bandi",
-    "programme_objectives_excerpt": "PRIORITA’ Non è prevista alcuna priorità ed in caso di risorse non sufficienti a garantire la concessione del contributo regionale a copertura degli interessi nella misura sopra indicata a tutti i richiedenti, l’entità del contributo potrà essere ridotta in modo proporzionale a tutti i beneficiari al fine di",
-    "project_ideas": [],
-    "project_potential": "valutazione al censimento",
-    "public_id": 321,
-    "public_id_aliases": [],
-    "relevance": 20,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 1,
-    "requirements_excerpt": "Piemonte ed in possesso dei requisiti di cui all’articolo 1, commi 1 e 3, del D.Lgs. n. 99/2004 e s.m.i.; 2. l’importo del prestito di conduzione, su cui sono riconosciuti gli interessi come disciplinati al punto 3, non dovrà essere superiore alle anticipazioni, effettuate negli anni 2024 e 2025 dai Consorzi di Difesa del Piemonte, dei contributi nazionali e regionali concessi a imprenditori agricoli operanti in Piemonte ad essi",
-    "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "piemonte",
-    "source_open_confirmed": true,
-    "source_url": "https://bandi.regione.piemonte.it/",
-    "status": "aperto (pagina ufficiale)",
-    "status_basis": "Stato aperto esplicito nella scheda ufficiale",
-    "status_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "summary": "Disposizioni per la concessione di contributi a copertura degli interessi sostenuti negli anni 2024 e 2025 su prestiti contratti da Consorzi di Difesa del Piemonte conseguenti all’anticipo dei contributi nazionali e regionali concessi a imprenditori agricoli a",
-    "themes": [],
-    "title": "Per saperne di più su Contributi negli interessi sui contratti dai Consorzi di Difesa del Piemonte",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "evidenza_mancante:funded_activities_excerpt",
       "documenti_con_anomalie"
     ],
     "amount": "€ 60.000 (da verificare)",
@@ -2494,10 +2645,18 @@
     "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "applicant_comparison_counts": {
       "compatibile": 0,
-      "da_verificare": 0,
+      "da_verificare": 1,
       "potenzialmente_incompatibile": 0
     },
-    "applicant_requirement_comparison": [],
+    "applicant_requirement_comparison": [
+      {
+        "category": "natura_giuridica",
+        "reason": "Forma giuridica dichiarata: associazione culturale non riconosciuta; verificare la categoria ammessa e gli eventuali registri",
+        "requirement": "Enti locali piemontesi singoli o associati, escluse Province, Città metropolitana di Torino e beneficiari della misura analoga 2025 indicati nell'avviso.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
+        "status": "da_verificare"
+      }
+    ],
     "application_eligibility_verified": false,
     "application_next_actions": [
       "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
@@ -2505,9 +2664,9 @@
     "application_path": "non_attiva",
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
-    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-02T22:39:09+00:00",
-    "assessment_confidence": "limitata",
+    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
+    "assessment_checked_at": "2026-12-02",
+    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
     "assessment_document_diagnostics": [
       {
         "fields": [
@@ -2521,44 +2680,90 @@
       {
         "status": "nessuna_evidenza_estratta",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A22-1912-2026-Allegato_A_Elenco_istanze_ammesse.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "funded_activities_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "funded_activities_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
       }
     ],
-    "assessment_document_discrepancies": [],
+    "assessment_document_discrepancies": [
+      {
+        "field": "programme_objectives_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "requirements_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A22-1497-2026-All_1-Avviso_pubblico_Possesso_responsabile_2026.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf",
+        "status": "testi_diversi_da_verificare"
+      }
+    ],
     "assessment_document_issues": [
       {
         "reason": "nessuna_evidenza_estratta",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A22-1912-2026-Allegato_A_Elenco_istanze_ammesse.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
+      },
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
       }
     ],
-    "assessment_evidence_count": 3,
-    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD-A22_1912_2026%20-Possesso%20responsabile%20dei%20cani.pdf",
+    "assessment_evidence_count": 4,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "assessment_field_sources": {
-      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A22_1912_2026%20-Possesso%20responsabile%20dei%20cani.pdf",
-      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A22_1912_2026%20-Possesso%20responsabile%20dei%20cani.pdf"
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni"
     },
     "assessment_gaps": [
-      "Attività finanziabili non documentate."
+      "Pagina istituzionale consultata; conservare i limiti documentali e verificare integralmente gli allegati applicabili."
     ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "estrazione automatica di evidenze",
-    "assessment_missing_fields": [
-      "Attività finanziabili"
-    ],
-    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
-    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
-    "assessment_review_status": "PARZIALE",
-    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD-A22_1912_2026%20-Possesso%20responsabile%20dei%20cani.pdf",
-    "beneficiaries_excerpt": "Rivolto a Enti pubblici Risorse Risorse regionali Esito Approvazione elenchi istanze ammesse, assegnatarie, escluse - D.D. 1912 del 2.12.2026 Documento PDF - 384.69 KB Allegato A - Elenco istanze ammesse - D.D. 1912 Documento PDF - 71.66 KB Allegato B - Istanze non amme",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "revisione individuale della fonte",
+    "assessment_missing_fields": [],
+    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
+    "assessment_reason": "L'educazione al benessere animale non coincide con la missione lirica; non risulta un progetto specifico di Opera+.",
+    "assessment_review_status": "REVISIONE DOCUMENTALE",
+    "assessment_reviewed_at": "2026-12-02",
+    "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
+    "beneficiaries_excerpt": "Enti locali piemontesi singoli o associati, escluse Province, Città metropolitana di Torino e beneficiari della misura analoga 2025 indicati nell'avviso.",
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": "2026-10-30",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "deadline_verified_at": "2026-12-02T22:39:38+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "deadline_verified_at": "2026-12-02T22:48:16+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:39:38+00:00",
+    "detail_checked_at": "2026-12-02T22:48:16+00:00",
     "detail_version": 9,
+    "direct_application_blocker": "La candidatura è riservata agli enti locali piemontesi indicati, non ad associazioni culturali private.",
+    "document_policy_attempted": "724b6529da404e9a35d2a4c7fea853ff0b05d77d0525154d6f370aa13db346cb",
     "documents": [
       {
         "label": "Pagina del bando",
@@ -2601,18 +2806,26 @@
     ],
     "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
     "eligibility_condition_sources": [
-      "https://bandi.regione.piemonte.it/system/files/DD-A22_1912_2026%20-Possesso%20responsabile%20dei%20cani.pdf"
+      "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni"
     ],
     "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [],
-    "eligibility_specific_unchecked": 0,
+    "eligibility_specific_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Enti locali piemontesi singoli o associati, escluse Province, Città metropolitana di Torino e beneficiari della misura analoga 2025 indicati nell'avviso.",
+        "field": "revisione_documentale",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
+        "status": "requisito_documentato_da_verificare"
+      }
+    ],
+    "eligibility_specific_unchecked": 1,
     "first_seen": "2026-12-02T20:31:22+00:00",
-    "funded_activities_excerpt": null,
+    "funded_activities_excerpt": "Campagne educative e informative sulla relazione uomo-animale, adozioni responsabili, prevenzione del randagismo e del maltrattamento.",
     "funder_id": "piemonte",
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-02T22:39:09+00:00",
+    "last_seen": "2026-12-02T22:47:46+00:00",
     "link_checked_at": "2026-12-02T20:31:22+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -2620,17 +2833,24 @@
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
-    "programme_objectives_excerpt": "- nella redazione della graduatoria, in caso di parità di punteggio, si desse priorità al Comune o al gruppo di Comuni con popolazione residente maggiore; - in ogni caso, venisse finanziato, laddove presente ed ammissibile, almeno un progetto per ciascuna provincia del Piemonte;",
+    "programme_objectives_excerpt": "Promuovere il possesso responsabile di animali da compagnia e il benessere animale.",
     "project_ideas": [],
     "project_potential": "valutazione al censimento",
     "public_id": 336,
     "public_id_aliases": [],
     "relevance": 20,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "senza_requisiti_confrontabili",
-    "requirement_evidence_count": 0,
-    "requirements_excerpt": "- il progetto prevedesse un cofinanziamento da parte del gruppo richiedente pari ad almeno il 20% dell’importo complessivo di progetto; entro i termini sono pervenute 16 istanze; le risultanze del giudizio di ammissibilità sono riportate in apposite schede di valutazione conservate agli atti",
+    "requirement_coverage_status": "confronti_documentati",
+    "requirement_evidence_count": 1,
+    "requirements_excerpt": "Istanza con progetto, quadro economico, modulo A firmato digitalmente e avallo ASL competente; chiusura 30 ottobre 2026.",
     "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Enti locali piemontesi singoli o associati, escluse Province, Città metropolitana di Torino e beneficiari della misura analoga 2025 indicati nell'avviso.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni"
+      }
+    ],
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
@@ -2718,10 +2938,10 @@
     "deadline": "2027-02-24",
     "deadline_source": "https://www.fundingprogrammesportal.gov.cy/en/call/cerv-2026-citizens-values-en-2026/",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:40:48+00:00",
+    "detail_checked_at": "2026-12-02T22:49:23+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2874,10 +3094,10 @@
     "deadline": "2027-01-31",
     "deadline_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:40:48+00:00",
+    "detail_checked_at": "2026-12-02T22:49:24+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali documentati.",
     "documents": [
@@ -3013,10 +3233,10 @@
     "deadline": "2027-03-04",
     "deadline_source": "https://european-training-platform.e-justice.europa.eu/about-platform",
     "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T22:39:09+00:00",
+    "detail_attempted_at": "2026-12-02T22:47:46+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T22:40:49+00:00",
+    "detail_checked_at": "2026-12-02T22:49:24+00:00",
     "detail_version": 9,
     "documents": [
       {
