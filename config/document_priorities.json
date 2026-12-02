@@ -34,5 +34,87 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Linee-guida-Medtech_FAQ.pdf"
     ],
     "note": "Linee guida Medtech, pagine 5-6, specifiche della procedura; il regolamento istituzionale 2024 resta allegato di riferimento. FAQ da verificare, non approvata editorialmente."
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/avviso-pubblico-bruno-caccia-2026-promozione-della-legalita-iv-edizione/",
+    "public_id": 132,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2026/03/Avviso_BrunoCaccia2026.pdf",
+      "https://fpct.it/wp-content/uploads/2026/02/Graduatoria_Bruno-Caccia-2026.pdf"
+    ],
+    "note": "PDF graduatoria: testo indicizzato conferma tabella soggetto, punteggio, sostegno economico; anteprima visuale non accessibile. Avviso principale non verificato in questa sessione.",
+    "outcome_signatures": {
+      "https://fpct.it/wp-content/uploads/2026/02/Graduatoria_Bruno-Caccia-2026.pdf": [
+        "soggetto",
+        "punteggio",
+        "sostegno economico",
+        "non finanziato"
+      ]
+    }
+  },
+  {
+    "page": "https://www.erasmusplus.it/educazione_adulti/esiti/",
+    "public_id": 194,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.erasmusplus.it/wp-content/uploads/2026/10/PUB_PERVENUTI_120_1_2026_ADU_1791880507886.pdf",
+      "https://www.erasmusplus.it/wp-content/uploads/2026/08/PUB_Esiti_delle_candidature_121_1_ADU_2026_.pdf"
+    ],
+    "note": "Prima pagina di entrambi i PDF ufficiali verificata: elenchi di candidature ed esiti, non avvisi di candidatura.",
+    "outcome_signatures": {
+      "https://www.erasmusplus.it/wp-content/uploads/2026/10/PUB_PERVENUTI_120_1_2026_ADU_1791880507886.pdf": [
+        "candidature pervenute alla scadenza",
+        "codice attività",
+        "istituto",
+        "regione"
+      ],
+      "https://www.erasmusplus.it/wp-content/uploads/2026/08/PUB_Esiti_delle_candidature_121_1_ADU_2026_.pdf": [
+        "esiti azione chiave 1",
+        "codice progetto",
+        "tipologia accreditamento",
+        "contributo"
+      ]
+    }
+  },
+  {
+    "page": "https://bandi.regione.piemonte.it/contributi-finanziamenti/patrimonio-linguistico-dialettale-piemonte-avviso-pubblico-finanziamento-invito-alla-presentazione",
+    "public_id": 24,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.regione.piemonte.it/system/files/DD-A20-377-2026-All_1-Allegato_1_Avviso_pubblico_PLC.pdf",
+      "https://bandi.regione.piemonte.it/system/files/Patrimonio%20Linguistico_Graduatoria%20Soggetti%20No%20Profit.pdf"
+    ],
+    "note": "Ordine da etichette ufficiali del catalogo: avviso 2026 prima degli esiti. Contenuto dei PDF non recuperato durante questa revisione; nessuna chiusura delle anomalie."
+  },
+  {
+    "page": "https://www.fondazionecrt.it/talenti-comunita-1-edizione/",
+    "public_id": 249,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.fondazionecrt.it/wp-content/uploads/2021/12/bando-talenti-per-la-comunita-2021.pdf",
+      "https://www.fondazionecrt.it/wp-content/uploads/2021/10/2022-tpc-elenco-40-selezionati-def.pdf"
+    ],
+    "note": "Ordine da etichette ufficiali: bando prima dell'elenco candidati. Elenco non recuperato durante questa revisione."
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
+    "public_id": 186,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Call-IMPULSO-per-la-selezione-delle-organizzazioni-Impact-Regolamento.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/IMPULSO_Esiti-call-imprese-sociali_Allegato.pdf"
+    ],
+    "note": "Ordine da allegati ufficiali: regolamento specifico della call prima degli esiti. Esiti non recuperati durante questa revisione."
+  },
+  {
+    "page": "https://fpct.it/bandi-avvisi/rdo-5562248-servizio-di-ideazione-progettazione-produzione-e-gestione-exposed-torino-in-qualita-di-centrale-di-committenza-per-fondazione-per-la-cultura/",
+    "public_id": 140,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://fpct.it/wp-content/uploads/2025/11/Lettera_di_invito.pdf",
+      "https://fpct.it/wp-content/uploads/2025/11/Determina_IMPEGNO_PER_PROCEDURA_EXPOSED_2026.pdf"
+    ],
+    "note": "Ordine da etichette ufficiali: lettera di invito prima della determina di impegno. Nessuna valutazione di ammissibilità nuova."
   }
 ]
