@@ -123,5 +123,56 @@ class PdfEvidenceMergeTests(unittest.TestCase):
         self.assertEqual(len(annotate_assessment_coverage(row)["assessment_document_issues"]),1)
 
 
+    def test_outcome_tables_require_exact_page_and_current_text(self):
+        from pdf_evidence import document_priorities,pdf_text_status
+        from assessment_coverage import annotate_assessment_coverage
+        for policy in document_priorities().values():
+            for url,signatures in policy.get("outcome_signatures",{}).items():
+                with self.subTest(url=url):
+                    reader=Mock()
+                    reader.pages=[Mock()]
+                    reader.pages[0].extract_text.return_value=" ".join(signatures)
+                    with patch("pdf_evidence.PdfReader",return_value=reader):
+                        self.assertEqual(pdf_text_status(b"pdf",outcome_signatures=signatures),
+                                         "esito_accessorio_verificato")
+                        reader.pages[0].extract_text.return_value=signatures[0]
+                        self.assertEqual(pdf_text_status(b"pdf",outcome_signatures=signatures),
+                                         "nessuna_evidenza_estratta")
+                        reader.pages[0].extract_text.return_value=""
+                        self.assertEqual(pdf_text_status(b"pdf",outcome_signatures=signatures),
+                                         "testo_non_estratto")
+                    row={"assessment_document_diagnostics":[{"url":url,"status":"esito_accessorio_verificato"}]}
+                    self.assertEqual(annotate_assessment_coverage(row)["assessment_document_issues"],[])
+                    self.assertEqual(row["assessment_evidence_count"],0)
+
+    def test_bounded_inspection_does_not_forget_uninspected_diagnostics(self):
+        from pdf_evidence import merge_document_observations
+        old={"assessment_document_diagnostics":[
+            {"url":"a","status":"download_non_riuscito"},
+            {"url":"b","status":"nessuna_evidenza_estratta"}]}
+        current={"assessment_document_diagnostics":[
+            {"url":"a","status":"evidenze_estratte","fields":["requirements_excerpt"]},
+            {"url":"c","status":"testo_non_estratto"}]}
+        merged=merge_document_observations(old,current)
+        self.assertEqual({d["url"]:d["status"] for d in merged["assessment_document_diagnostics"]},
+                         {"a":"evidenze_estratte","b":"nessuna_evidenza_estratta","c":"testo_non_estratto"})
+        self.assertEqual(merge_document_observations(old,{}),old)
+
+    def test_old_disagreement_requires_fresh_comparison_of_same_field(self):
+        from pdf_evidence import merge_document_observations
+        key="assessment_document_discrepancies"
+        d={"first_source":"a","other_source":"b","field":"requirements_excerpt",
+           "status":"testi_diversi_da_verificare"}
+        old={key:[d]}
+        current={"assessment_document_diagnostics":[
+            {"url":"a","status":"evidenze_estratte","fields":["requirements_excerpt"]},
+            {"url":"b","status":"evidenze_estratte","fields":["beneficiaries_excerpt"]}]}
+        self.assertEqual(merge_document_observations(old,current)[key],[d])
+        current["assessment_document_diagnostics"][1]["fields"]=["requirements_excerpt"]
+        self.assertEqual(merge_document_observations(old,current)[key],[])
+        current[key]=[d]
+        self.assertEqual(merge_document_observations(old,current)[key],[d])
+
+
 if __name__ == "__main__":
     unittest.main()

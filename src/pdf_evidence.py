@@ -55,7 +55,7 @@ def reviewed_document_order(documents, source_url):
         item.get("url") if isinstance(item,dict) else None,len(ranks))),policy
 
 
-def pdf_text_status(data, form_signatures=()):
+def pdf_text_status(data, form_signatures=(), outcome_signatures=()):
     """Distinguish image-only PDFs from readable PDFs lacking labeled facts."""
     try:
         reader = PdfReader(BytesIO(data), strict=False)
@@ -67,7 +67,10 @@ def pdf_text_status(data, form_signatures=()):
                 if form_signatures and all(signature.casefold() in text
                                            for signature in form_signatures):
                     return "modulo_accessorio_verificato"
-                if not form_signatures:
+                if outcome_signatures and all(signature.casefold() in text
+                                              for signature in outcome_signatures):
+                    return "esito_accessorio_verificato"
+                if not form_signatures and not outcome_signatures:
                     return "nessuna_evidenza_estratta"
         return "nessuna_evidenza_estratta" if readable else "testo_non_estratto"
     except Exception:
@@ -123,11 +126,17 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
                 # Could be image-only, or a text PDF without recognized facts.
                 # Do not assert it was scanned without checking text extraction.
                 signatures=policy.get("form_signatures",{}).get(url,())
-                status=(pdf_text_status(bytes(data),signatures) if signatures
-                        else pdf_text_status(bytes(data)))
+                outcomes=policy.get("outcome_signatures",{}).get(url,())
+                if outcomes:
+                    status=pdf_text_status(bytes(data),outcome_signatures=outcomes)
+                elif signatures:
+                    status=pdf_text_status(bytes(data),signatures)
+                else:
+                    status=pdf_text_status(bytes(data))
                 diagnostics.append({"url":url,"status":status})
             else:
-                diagnostics.append({"url":url,"status":"evidenze_estratte"})
+                diagnostics.append({"url":url,"status":"evidenze_estratte",
+                                    "fields":sorted(k for k,v in extracted.items() if v)})
             for field, value in extracted.items():
                 if not value:
                     continue
@@ -155,3 +164,39 @@ def official_pdf_evidence(documents, source_url, session, allowed_to_fetch):
         found_fields["assessment_evidence_source"] = next(iter(field_sources.values()))
         found_fields["assessment_field_sources"] = field_sources
     return found_fields
+
+
+def merge_document_observations(previous, current):
+    """Preserve outstanding diagnostics when bounded inspection skips a PDF.
+
+    A previous disagreement can disappear only when both of its documents
+    yielded that same field in the current inspection and no disagreement
+    was reported. Merely reading some text is not enough.
+    """
+    diagnostic_key="assessment_document_diagnostics"
+    discrepancy_key="assessment_document_discrepancies"
+    old=previous or {}
+    fresh=current or {}
+    diagnostics={d["url"]:d for d in old.get(diagnostic_key) or []
+                 if isinstance(d,dict) and d.get("url")}
+    observed={d["url"]:d for d in fresh.get(diagnostic_key) or []
+              if isinstance(d,dict) and d.get("url")}
+    diagnostics.update(observed)
+    discrepancies=list(fresh.get(discrepancy_key) or [])
+    for d in old.get(discrepancy_key) or []:
+        if not isinstance(d,dict):
+            continue
+        first=observed.get(d.get("first_source"),{})
+        other=observed.get(d.get("other_source"),{})
+        field=d.get("field")
+        compared=(field and first.get("status")==other.get("status")=="evidenze_estratte"
+                  and field in (first.get("fields") or [])
+                  and field in (other.get("fields") or []))
+        if not compared and d not in discrepancies:
+            discrepancies.append(d)
+    result={}
+    if diagnostics or diagnostic_key in old or diagnostic_key in fresh:
+        result[diagnostic_key]=list(diagnostics.values())
+    if discrepancies or discrepancy_key in old or discrepancy_key in fresh:
+        result[discrepancy_key]=discrepancies
+    return result

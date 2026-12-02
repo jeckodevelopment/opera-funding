@@ -10,7 +10,7 @@ from status import annotate
 from fit import explain
 from crt_windows import extract_ordinarie_windows
 from detail import extract, DETAIL_SCHEMA_VERSION
-from pdf_evidence import official_pdf_evidence
+from pdf_evidence import official_pdf_evidence, merge_document_observations
 
 def official_alternative_facts(item, source, session, eligible):
     """Try explicitly curated same-host official page variants only when needed."""
@@ -71,7 +71,9 @@ def check_priority(item, source, session, eligible, now, previous=None):
                       "beneficiaries_excerpt","requirements_excerpt"):
             if not details.get(field) and pdf_facts.get(field):
                 details[field]=pdf_facts[field]
-        if pdf_facts and not details.get("assessment_evidence_source"):
+                if field in (pdf_facts.get("assessment_field_sources") or {}):
+                    details.setdefault("assessment_field_sources",{})[field]=pdf_facts["assessment_field_sources"][field]
+        if pdf_facts.get("assessment_evidence_source") and not details.get("assessment_evidence_source"):
             details["assessment_evidence_source"]=pdf_facts["assessment_evidence_source"]
         period_windows=extract_ordinarie_windows(response.text,response.url)
         base=classify(item["title"],"")
@@ -92,6 +94,9 @@ def check_priority(item, source, session, eligible, now, previous=None):
                       "assessment_evidence_source"):
             if details.get(field):
                 result[field]=details[field]
+        if details.get("assessment_field_sources"):
+            result["assessment_field_sources"]=details["assessment_field_sources"]
+        result.update(merge_document_observations(previous,pdf_facts))
         for k,v in facts.items():
             if v is not None:
                 result[k]=v

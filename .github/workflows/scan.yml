@@ -46,6 +46,8 @@ on:
       - 'config/assessment_reviews.json'
       - 'src/pdf_dates.py'
       - 'src/pdf_evidence.py'
+      - 'src/assessment_reviews.py'
+      - 'src/priority.py'
       - 'config/document_priorities.json'
       - 'src/structured.py'
       - 'src/priority.py'

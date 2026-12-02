@@ -260,6 +260,21 @@ class StructuredTests(unittest.TestCase):
         self.assertIn("Requisiti",result.get("requirements_excerpt",""))
         self.assertEqual(result["detail_version"],9)
 
+    def test_priority_page_keeps_document_diagnostics_without_pdf_evidence(self):
+        response=Mock(url=URL,status_code=200,headers={"Content-Type":"text/html"},text=PAGE)
+        response.iter_content.return_value=[PAGE.encode()]
+        session=Mock()
+        session.get.return_value=response
+        source={"name":"Regione Piemonte","id":"piemonte","url":"https://bandi.regione.piemonte.it/"}
+        target={"url":URL,"title":"Contributi eventi e manifestazioni culturali"}
+        diagnostic={"url":URL+"/call.pdf","status":"download_non_riuscito"}
+        older={"url":URL+"/old.pdf","status":"testo_non_estratto"}
+        with patch("priority.official_pdf_evidence",return_value={"assessment_document_diagnostics":[diagnostic]}):
+            result=check_priority(target,source,session,lambda u,s:True,"2026-11-16T19:00:00+00:00",
+                                  {"assessment_document_diagnostics":[older]})
+        self.assertIsNotNone(result)
+        self.assertEqual(result["assessment_document_diagnostics"],[older,diagnostic])
+
     def test_verified_priority_page(self):
         response=Mock(url=URL,status_code=200,headers={"Content-Type":"text/html"},text=PAGE)
         response.iter_content.return_value=[PAGE.encode()]
