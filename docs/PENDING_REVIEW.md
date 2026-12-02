@@ -5,3 +5,23 @@ Prima tranche: tre bandi comunali verificati (Circoscrizioni 6, 8, 3; #278, #298
 ## Seconda tranche — opportunità europee
 
 Report del 2 dicembre ore 22:04 UTC: 46 istruttorie, 8 esclusioni e 2 duplicati rimossi dalla coda; nessuna nuova pubblicazione confermata. Riviste sette opportunità: #34 CREA-CULT-2027-LIT (https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion); #114 CREA-MEDIA-2027-CODEV (https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV, condizioni riassunte dal Desk Irlanda https://www.creativeeuropeireland.eu/funding-opportunities/call/european-co-development, documento integrale non letto); #325–329 Erasmus+ 2027. La Commissione annuncia la call aperta il 18 novembre (https://erasmus-plus.ec.europa.eu/whats-new/news/over-eur53-billion-for-wider-opportunities-under-erasmus-2027-call); le scadenze e condizioni sono documentate nelle pagine specifiche della guida, collegate nei record. #327: la scheda aggregata comprende azioni diverse; revisione centrata sugli scambi, non sostituisce le regole per gli animatori. Nessuna attestazione di ammissibilità. Le verifiche manuali sono datate 2 dicembre e valide fino al 9 dicembre, poi richiedono rinnovo; conservate le precedenti versioni per audit. Una risposta live dell'API UE o una verifica issuer della stessa scansione prevale su snapshot manuali; il codice UE 31094501 è futuro, 31094502 aperto, 31094503 chiuso. Corretto il recupero dei metadati di stato dalle query puntuali. Non si amplia il budget delle richieste. Le sette schede sono soggette al gate ordinario di ammissione; pubblicazione da verificare nel prossimo report.
+
+## Terza tranche — storico Europa Creativa 2021–2026
+
+Revisionate 15 edizioni chiuse con fonti specifiche, senza usare i requisiti delle edizioni successive. Le schede #282, #284 hanno affinità media potenziale in progetti intersettoriali o di alfabetizzazione mediatica; le altre hanno affinità bassa. #294: elenco LCC non include Italia. #324: rete di almeno 400 cinema in 20 Paesi MEDIA. #288: mantenuta la finestra del 15 marzo 2022, senza unire la seconda scadenza. #289 e #290: consultati i call document 2022, rispettivamente pp. 9 e 6/9. Per le altre schede utilizzati riepiloghi istituzionali o Desk della specifica edizione, non lettura integrale di ogni PDF. #291 integra i requisiti dal riepilogo AMCC 2023 oltre alla fonte regionale. #285 rimane in istruttoria: codice generico CREA-CULT-2023-COOP, titolo Large Scale e data 09/03/2023; il portale istituzionale cipriota riporta il topic CREA-CULT-2023-COOP-3 con scadenza originaria 23/02/2023 (https://www.fundingprogrammesportal.gov.cy/en/call/european-cooperation-projects-large-scale-2/). Non si sceglie arbitrariamente tra date/identità. Nessuna modifica alle regole di ammissione o allo storico pubblico. Gli snapshot di chiusura si riferiscono esclusivamente all'edizione indicata.
+
+- #282: https://www.fundingprogrammesportal.gov.cy/en/call/innovation-lab/
+- #283: https://ec14-20.europacriativa.eu/calls/callsandresult/152
+- #284: https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy/
+- #286: https://www.fundingprogrammesportal.gov.cy/en/call/networks-of-european-cinemas/
+- #287: https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution/
+- #288: https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/
+- #289: https://kreatywna-europa.eu/wp-content/uploads/2022/02/call-fiche_crea-media-2022-filmsales_en.pdf
+- #290: https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf
+- #291: https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/cultura/attivita-culturali-spettacolo/europa-creativa-sviluppo-videogame-e-contenuti-immersivi-RLA12022034202
+- #292: https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution-4/
+- #293: https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026
+- #294: https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate
+- #295: https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution
+- #304: https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/
+- #324: https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet

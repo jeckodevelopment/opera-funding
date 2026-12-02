@@ -256,5 +256,140 @@
     "reviewed_at": "2026-12-02",
     "review_valid_until": "2026-12-09",
     "opening_date": "2026-09-30"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-INNOVLAB",
+    "official_url": "https://www.fundingprogrammesportal.gov.cy/en/call/innovation-lab/",
+    "deadline": "2021-10-05",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-JOURPART",
+    "official_url": "https://ec14-20.europacriativa.eu/calls/callsandresult/152",
+    "deadline": "2021-08-26",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2022-MEDIALITERACY",
+    "official_url": "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy/",
+    "deadline": "2022-04-06",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-CINNET",
+    "official_url": "https://www.fundingprogrammesportal.gov.cy/en/call/networks-of-european-cinemas/",
+    "deadline": "2022-07-28",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMDIST",
+    "official_url": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution/",
+    "deadline": "2022-04-05",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMOVE",
+    "official_url": "https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/",
+    "deadline": "2022-03-15",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMSALES",
+    "official_url": "https://kreatywna-europa.eu/wp-content/uploads/2022/02/call-fiche_crea-media-2022-filmsales_en.pdf",
+    "deadline": "2022-06-14",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-MARKETNET",
+    "official_url": "https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf",
+    "deadline": "2022-06-28",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2023-DEVVGIM",
+    "official_url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/cultura/attivita-culturali-spettacolo/europa-creativa-sviluppo-videogame-e-contenuti-immersivi-RLA12022034202",
+    "deadline": "2023-03-01",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2025-FILMDIST",
+    "official_url": "https://www.fundingprogrammesportal.gov.cy/en/call/european-film-distribution-4/",
+    "deadline": "2025-04-24",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-CODEV",
+    "official_url": "https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026",
+    "deadline": "2026-02-25",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-DEVMINISLATE",
+    "official_url": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate",
+    "deadline": "2026-09-22",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-FILMDIST",
+    "official_url": "https://www.creativeeuropeireland.eu/funding-opportunities/call/european-film-distribution",
+    "deadline": "2026-04-23",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2025-LIT",
+    "official_url": "https://www.fundingprogrammesportal.gov.cy/en/call/circulation-of-european-literary-works-5/",
+    "deadline": "2025-02-11",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "source_id": "eufunding",
+    "match_host": "ec.europa.eu",
+    "match_path": "/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-CINNET",
+    "official_url": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet",
+    "deadline": "2026-07-09",
+    "evidence": "official_expired_application_deadline",
+    "reviewed_at": "2026-12-02"
   }
 ]
