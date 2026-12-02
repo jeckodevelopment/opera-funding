@@ -400,7 +400,7 @@
     "beneficiaries_excerpt": "Partenariati tra almeno due dipartimenti appartenenti a due diversi atenei fra Università di Torino, Politecnico di Torino, Università del Piemonte Orientale e Università di Genova. Ulteriori partner ammissibili secondo il regolamento della Fondazione.",
     "requirements_excerpt": "Almeno due dipartimenti di atenei distinti tra i quattro indicati, uno capofila; attività di ricerca e sviluppo in tecnologie mediche da TRL 2. Scadenza 28 gennaio 2027. Eventuali altri partner devono soddisfare i requisiti istituzionali della Fondazione.",
     "assessment_gaps": [
-      "Non suggerire una candidatura autonoma. Eventuale ruolo aggiuntivo subordinato a un progetto di ricerca medica pertinente e alla verifica delle condizioni istituzionali."
+      "Non suggerire una candidatura autonoma. Eventuale ruolo aggiuntivo subordinato a un progetto di ricerca medica pertinente e alla verifica delle condizioni istituzionali. FAQ consultata: ulteriori soggetti ammissibili secondo il regolamento, non automaticamente qualsiasi associazione."
     ],
     "reviewed_at": "2026-12-02",
     "catalog_title": "Linee guida Medtech",
@@ -408,7 +408,7 @@
       {
         "category": "partenariato",
         "excerpt": "Minimo due dipartimenti appartenenti a diversi atenei fra i quattro indicati; un dipartimento è capofila.",
-        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_contributi_Linee-guida-Medtech.pdf"
+        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/csp_Linee-guida-Medtech_FAQ.pdf"
       },
       {
         "category": "capacita_operativa",
@@ -992,6 +992,176 @@
       "funded_activities_excerpt": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari",
       "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari",
       "requirements_excerpt": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari"
+    }
+  },
+  {
+    "public_id": 180,
+    "source_id": "sanpaolo",
+    "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
+    "evidence_url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Il bando richiede un progetto integrato di salute mentale giovanile, non una generica iniziativa culturale. Le attività culturali possono contribuire soltanto a un intervento specialistico con rete territoriale e competenze dimostrate.",
+    "programme_objectives_excerpt": "Prevenzione del disagio mentale giovanile, contrasto allo stigma, partecipazione dei giovani e rafforzamento dei servizi territoriali.",
+    "funded_activities_excerpt": "Progetti integrati di durata biennale, con azioni di partecipazione, sensibilizzazione e prevenzione, supporti personalizzati e collaborazione tra servizi.",
+    "beneficiaries_excerpt": "Enti ammissibili alla Fondazione con sede operativa in Piemonte o Liguria, in partenariati con almeno due ETS esperti in salute mentale e l'ASL competente.",
+    "requirements_excerpt": "Partenariato con due ETS con esperienza documentata e ASL; attività in Piemonte fuori dalla città di Torino o in Liguria, da gennaio 2027 a dicembre 2028. Domande ROL entro il 15 giugno 2026 alle 12.",
+    "assessment_gaps": [
+      "Verificare eventuale ruolo specialistico o educativo in una rete ammissibile; non presumere competenze cliniche o esperienza documentata."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Almeno due ETS con esperienza dimostrabile in salute mentale e ASL territorialmente competente.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/"
+      },
+      {
+        "category": "territorio",
+        "excerpt": "Attività in Piemonte, esclusa la città di Torino, o Liguria; sede operativa in una delle due regioni.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
+      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
+      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
+      "requirements_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/"
+    }
+  },
+  {
+    "public_id": 184,
+    "source_id": "sanpaolo",
+    "url": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
+    "evidence_url": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La procedura seleziona un partenariato competente in mobilità sostenibile e sicurezza stradale. Le capacità divulgative possono essere utili, ma non sostituiscono l'esperienza tematica e la rete richieste.",
+    "programme_objectives_excerpt": "Promozione della mobilità attiva, del benessere, della sicurezza stradale e dell'educazione civica.",
+    "funded_activities_excerpt": "Percorsi educativi, informativi e partecipativi dedicati alla mobilità sostenibile; intervento da definire in co-progettazione.",
+    "beneficiaries_excerpt": "Soggetti ammissibili ai contributi della Fondazione che partecipano in partenariato, con un ente capofila e competenze pertinenti.",
+    "requirements_excerpt": "Esperienza nella mobilità sostenibile, sicurezza stradale o educazione civica/ambientale; accordo tra partner e allegato firmato dal capofila. Candidatura PEC entro il 30 maggio 2026 alle 15. Contributo da definire durante la co-progettazione.",
+    "assessment_gaps": [
+      "Il modulo richiede dati dell'ente e delle attività precedenti; eventuale collaborazione va verificata in una rete con esperienza specifica."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Candidatura esclusivamente in partenariato, con capofila e accordo tra partner.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/"
+      },
+      {
+        "category": "esperienza_pregressa",
+        "excerpt": "Esperienza in mobilità sostenibile, sicurezza stradale o educazione civica o ambientale.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
+      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
+      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
+      "requirements_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/"
+    }
+  },
+  {
+    "public_id": 186,
+    "source_id": "sanpaolo",
+    "url": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
+    "evidence_url": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "IMPULSO è un percorso di consolidamento commerciale B2B per imprese sociali iscritte alla sezione dedicata del RUNTS, con attività e offerta già definite. Non è un contributo economico automatico per progetti culturali.",
+    "programme_objectives_excerpt": "Sviluppo di competenze organizzative e relazioni commerciali tra imprese sociali e clienti business.",
+    "funded_activities_excerpt": "Formazione, mentoring e incontri con potenziali clienti; eventuale sostegno economico valutato separatamente, non automatico.",
+    "beneficiaries_excerpt": "Organizzazioni dell'economia sociale iscritte alla sezione Imprese sociali del RUNTS, con sede operativa in Piemonte, Liguria o Valle d'Aosta.",
+    "requirements_excerpt": "Struttura stabile, prodotti o servizi B2B già definiti, capacità produttiva e maturità intermedia; massimo due partecipanti interni. Domande entro il 29 luglio 2026 alle 12.",
+    "assessment_gaps": [
+      "Iscrizione nella sezione Imprese sociali del RUNTS e offerta B2B consolidata non documentate; non confondere la formazione con un finanziamento diretto."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Iscrizione al RUNTS nella sezione Imprese sociali.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Organizzazione stabile e prodotti o servizi B2B già definiti.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
+      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
+      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
+      "requirements_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/"
+    }
+  },
+  {
+    "public_id": 187,
+    "source_id": "sanpaolo",
+    "url": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/",
+    "evidence_url": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "I laboratori di divulgazione musicale per bambini sono tematicamente pertinenti. L'accesso richiede però esperienza educativa, disponibilità di spazi o percorsi in presenza e capacità di gestione autonoma; un corso online non è sufficiente.",
+    "programme_objectives_excerpt": "Ampliare le opportunità culturali ed educative dei bambini e ragazzi dei centri estivi torinesi.",
+    "funded_activities_excerpt": "Laboratori artistici, culturali, educativi e creativi per gruppi di bambini fra 6 e 13 anni; attività in presenza o percorsi guidati.",
+    "beneficiaries_excerpt": "Organizzazioni non profit di Torino e prima cintura con attività culturali, ambientali o di promozione territoriale.",
+    "requirements_excerpt": "Esperienza precedente nella didattica per bambini, capacità organizzativa autonoma e spazi idonei o percorsi guidati; almeno una nuova attività sul tema del gioco. Domande entro il 29 aprile 2026. Per enti non museali compenso fino a 5 euro per ingresso, mediante accordo.",
+    "assessment_gaps": [
+      "Documentare esperienza educativa, personale e capacità di accoglienza; progettare laboratori in presenza in una futura edizione."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "esperienza_pregressa",
+        "excerpt": "Esperienza nella didattica o nelle attività ludico-educative per bambini.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/"
+      },
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Disponibilità di spazi idonei oppure capacità di guidare gruppi, personale e materiali per realizzare le attività.",
+        "source": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/",
+      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/",
+      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/",
+      "requirements_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026/"
+    }
+  },
+  {
+    "public_id": 191,
+    "source_id": "sanpaolo",
+    "url": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-nuovi-spazi-di-partecipazione-attiva/",
+    "evidence_url": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-nuovi-spazi-di-partecipazione-attiva/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "Uno spazio culturale partecipativo può essere coerente con Opera+, ma la procedura richiede disponibilità effettiva di uno spazio o un percorso di co-progettazione con la PA già documentato. Non finanzia la ricerca di una sede né lavori di ristrutturazione.",
+    "programme_objectives_excerpt": "Accompagnare la nascita o trasformazione sostanziale di spazi fisici di partecipazione culturale e civica.",
+    "funded_activities_excerpt": "Assessment, accompagnamento e rafforzamento delle competenze di gestione; esclusi lavori di ristrutturazione o rifunzionalizzazione.",
+    "beneficiaries_excerpt": "Enti non profit ammissibili alla Fondazione, anche in partenariato, con spazio in Piemonte, Liguria o Valle d'Aosta; enti pubblici esclusi.",
+    "requirements_excerpt": "Disponibilità documentata dello spazio o co-progettazione già avviata con la PA; attività dello spazio non ancora pienamente operative. Le FAQ chiariscono che l'iscrizione al RUNTS non è obbligatoria se sono soddisfatti gli altri requisiti.",
+    "assessment_gaps": [
+      "Verificare un titolo di gestione o un percorso di co-progettazione documentato; nessun requisito di RUNTS inventato."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Titolo di gestione dello spazio o percorso documentato di co-progettazione con la PA già avviato.",
+        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/FAQ-LG-Nuovi-spazi-di-partecipazione-attiva.pdf"
+      },
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Iscrizione al RUNTS non obbligatoria, restano gli altri requisiti delle Linee guida.",
+        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/FAQ-LG-Nuovi-spazi-di-partecipazione-attiva.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-nuovi-spazi-di-partecipazione-attiva/",
+      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-nuovi-spazi-di-partecipazione-attiva/",
+      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-nuovi-spazi-di-partecipazione-attiva/",
+      "requirements_excerpt": "https://www.compagniadisanpaolo.it/wp-content/uploads/FAQ-LG-Nuovi-spazi-di-partecipazione-attiva.pdf"
     }
   }
 ]
