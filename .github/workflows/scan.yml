@@ -54,15 +54,11 @@ on:
       - '.github/workflows/scan.yml'
   schedule:
     # Avoid the top-of-hour GitHub Actions scheduling congestion.
-    # Daily discovery/review, including weekends: new calls never wait for Monday.
-    # Staggered retries reduce missed/delayed GitHub scheduled events.
-    # A freshness gate below prevents repeated daily scans.
-    - cron: '41 5 * * *'
-    - cron: '23 6 * * *'
-    - cron: '11 7 * * *'
-    # Afternoon/evening recovery for dropped morning events and pending emails.
-    - cron: '47 13 * * *'
-    - cron: '37 19 * * *'
+    # Five planned acquisitions per week (Monday-Friday).
+    # One fallback checks the published checkpoint before scanning; a healthy
+    # same-day catalogue is reused for pending notifications, not reacquired.
+    - cron: '41 5 * * 1-5'
+    - cron: '47 13 * * 1-5'
 permissions:
   contents: write
 concurrency:

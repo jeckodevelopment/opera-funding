@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Idempotent daily GitHub schedule gate for Opera+ Funding.
 
-GitHub may delay or drop scheduled workflow events. Multiple morning triggers
-are deliberately configured, but a successful scan is needed only once per
-Europe/Rome calendar day. Push/dispatch still run immediately.
+GitHub may delay or drop scheduled workflow events. A morning trigger and
+one fallback are configured on weekdays; a successful scan is needed only
+once per Europe/Rome calendar day. Push/dispatch still run immediately.
 """
 import json
 import os

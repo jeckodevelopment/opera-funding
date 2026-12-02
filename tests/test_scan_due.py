@@ -56,8 +56,8 @@ class ScheduledScanFreshnessTests(unittest.TestCase):
 
     def test_yaml_has_staggered_windows_gate_and_integrity(self):
         yml=(Path(__file__).resolve().parents[1]/".github/workflows/scan.yml").read_text(encoding="utf-8")
-        for t in ("'41 5 * * *'","'23 6 * * *'","'11 7 * * *'","'47 13 * * *'","'37 19 * * *'"):
-            self.assertIn(t,yml)
+        cron_lines=[line.strip() for line in yml.splitlines() if line.strip().startswith("- cron:")]
+        self.assertEqual(cron_lines,["- cron: '41 5 * * 1-5'","- cron: '47 13 * * 1-5'"])
         self.assertIn("group: funding-scan",yml)
         self.assertLess(yml.index("git reset --hard origin/main"),
                         yml.index("python src/scan_due.py"))
