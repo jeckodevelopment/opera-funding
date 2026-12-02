@@ -203,5 +203,16 @@ class PdfEvidenceMergeTests(unittest.TestCase):
         self.assertIn(d,merge_document_observations({key:[d]},facts)[key])
 
 
+    def test_reverse_document_order_does_not_duplicate_same_field_comparison(self):
+        from pdf_evidence import merge_document_observations
+        key="assessment_document_discrepancies"
+        d={"first_source":"a","other_source":"b","field":"requirements_excerpt",
+           "status":"testi_diversi_da_verificare"}
+        reverse=dict(d,first_source="b",other_source="a")
+        other=dict(d,field="beneficiaries_excerpt")
+        merged=merge_document_observations({key:[d,other]}, {key:[reverse]})
+        self.assertEqual(merged[key],[reverse,other])
+
+
 if __name__ == "__main__":
     unittest.main()

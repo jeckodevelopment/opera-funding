@@ -154,8 +154,14 @@
       "Preparare progetto di dettaglio, sintesi, preventivo con costi diretti/indiretti, altre fonti di finanziamento, allegati e accesso SPID/CIE del legale rappresentante o delegato. Verificare imposta di bollo o esenzione.",
       "Entro 26/11/2026 presentare esclusivamente il form online: il titolo deve iniziare con 'EVENTI CULTURALI ANNO 2027' e proseguire con il titolo proprio. Soglia minima 7/28 nella valutazione; l'iniziativa si svolge anche senza contributo."
     ],
-    "reviewed_at": "2026-11-20",
-    "evidence_url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/13_Avviso_Eventi_Culturali_2027.pdf"
+    "reviewed_at": "2026-12-02",
+    "evidence_url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/13_Avviso_Eventi_Culturali_2027.pdf",
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/13_Avviso_Eventi_Culturali_2027.pdf",
+      "funded_activities_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/13_Avviso_Eventi_Culturali_2027.pdf",
+      "beneficiaries_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/13_Avviso_Eventi_Culturali_2027.pdf",
+      "requirements_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4576/13_Avviso_Eventi_Culturali_2027.pdf"
+    }
   },
   {
     "public_id": 143,
@@ -1380,5 +1386,135 @@
       "Conservare il documento e le diagnostiche nello storico; non interpretare l'avviso come contributo diretto. Requisiti ulteriori non certificati."
     ],
     "reviewed_field_sources": {}
+  },
+  {
+    "public_id": 11,
+    "source_id": "torino",
+    "url": "https://bandi.comune.torino.it/avviso/terzo-avviso-pubblico-concessione-lerogazione-contributi-ordinari-altri-benefici-economici",
+    "evidence_url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_reason": "Il terzo avviso della Circoscrizione 3 è pertinente solo a progetti locali di valorizzazione del commercio di prossimità o inclusione delle persone fragili. Un evento musicale partecipativo può contribuire alla seconda finalità, ma la divulgazione online isolata non basta. Edizione chiusa.",
+    "programme_objectives_excerpt": "Sostegno a iniziative locali per valorizzare il commercio di prossimità e favorire la socializzazione e l'inclusione delle fasce fragili.",
+    "funded_activities_excerpt": "Manifestazioni stagionali o natalizie e iniziative culturali e ricreative rivolte a contrastare l'isolamento sociale, da realizzare entro il 31 dicembre 2026.",
+    "beneficiaries_excerpt": "Associazioni con sede o attività comunale e iscrizione nell'apposito registro; comitati formalmente costituiti, altri soggetti non profit con personalità giuridica e organismi non profit anche senza sede cittadina per iniziative rivolte alla comunità locale.",
+    "requirements_excerpt": "Domanda tramite Torino Facile con identità digitale, progetto e documentazione; contributo massimo pari all'80% del preventivo al netto delle entrate, se previste; spese esigibili nel 2026. Esclusi soggetti con pendenze amministrative verso il Comune.",
+    "assessment_gaps": [
+      "Verificare registro, progetto e budget. Scadenza originaria 12 ottobre 2026 prorogata al 19 ottobre 2026 alle 12, come da pagina ufficiale; non confondere la data del PDF con quella vigente."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "territorio",
+        "excerpt": "Progetti riferiti alla comunità locale della Circoscrizione 3.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf"
+      },
+      {
+        "category": "cofinanziamento",
+        "excerpt": "Contributo massimo pari all'80% del preventivo al netto delle entrate, ove previste.",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf",
+      "funded_activities_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf",
+      "beneficiaries_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf",
+      "requirements_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4519/TERZO_AVVISO_CONTRIBUTI_2026-signed.pdf"
+    }
+  },
+  {
+    "public_id": 3,
+    "source_id": "torino",
+    "url": "https://bandi.comune.torino.it/avviso/approvazione-contributo-straordinario-euro-3000000-favore-della-federazione-italiana-rugby",
+    "evidence_url": "https://bandi.comune.torino.it/avviso/approvazione-contributo-straordinario-euro-3000000-favore-della-federazione-italiana-rugby",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Contributo straordinario di 30.000 euro già destinato alla Federazione Italiana Rugby per la realizzazione e divulgazione di un video. Non è una procedura aperta ad altri proponenti.",
+    "assessment_gaps": [
+      "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
+    ]
+  },
+  {
+    "public_id": 7,
+    "source_id": "torino",
+    "url": "https://bandi.comune.torino.it/avviso/contributo-servizi-allassociazione-ana-associazione-nazionale-alpini-sezione-torino-0",
+    "evidence_url": "https://bandi.comune.torino.it/avviso/contributo-servizi-allassociazione-ana-associazione-nazionale-alpini-sezione-torino-0",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Contributo in servizi già attribuito alla sezione torinese ANA per una commemorazione del 3 novembre 2026. Non è una candidatura a contributo; il programma dell'evento resta un allegato senza testo estratto.",
+    "assessment_gaps": [
+      "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
+    ]
+  },
+  {
+    "public_id": 9,
+    "source_id": "torino",
+    "url": "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-2027",
+    "evidence_url": "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-2027",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Indirizzi della Circoscrizione 7 per la valutazione delle proposte 2027; il Comune rimanda a specifici avvisi successivi. Non costituisce autonomo invito a candidarsi.",
+    "assessment_gaps": [
+      "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
+    ]
+  },
+  {
+    "public_id": 170,
+    "source_id": "mic",
+    "url": "https://spettacolo.cultura.gov.it/contributi-fnsv-fondo-nazionale-per-lo-spettacolo-dal-vivo/",
+    "evidence_url": "https://spettacolo.cultura.gov.it/contributi-fnsv-fondo-nazionale-per-lo-spettacolo-dal-vivo/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Pagina di riferimento normativo del Fondo Nazionale per lo Spettacolo dal Vivo. Non equivale a uno sportello aperto: consultare le procedure per settore e annualità, con requisiti di attività professionale. Errori di download delle norme storiche conservati.",
+    "assessment_gaps": [
+      "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
+    ]
+  },
+  {
+    "public_id": 194,
+    "source_id": "erasmusitalia",
+    "url": "https://www.erasmusplus.it/educazione_adulti/esiti/",
+    "evidence_url": "https://www.erasmusplus.it/educazione_adulti/esiti/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Archivio nazionale Erasmus+ degli esiti e delle domande per l'educazione degli adulti: non è un invito a presentare proposte. Tabelle KA120/KA121 consultate, altre tabelle non riesaminate integralmente.",
+    "assessment_gaps": [
+      "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
+    ]
+  },
+  {
+    "public_id": 198,
+    "source_id": "erasmusitalia",
+    "url": "https://www.erasmusplus.it/programma/per-partecipare/come-fare-domanda/",
+    "evidence_url": "https://www.erasmusplus.it/programma/per-partecipare/come-fare-domanda/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Guida nazionale alla presentazione delle domande Erasmus+, con indicazioni sulle piattaforme e sulla registrazione. Non è un singolo bando di finanziamento; il tutorial non è stato riesaminato.",
+    "assessment_gaps": [
+      "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
+    ]
+  },
+  {
+    "public_id": 214,
+    "source_id": "crt",
+    "url": "https://www.fondazionecrt.it/15-maggio-presentazione-percorsi-europei-la-progettazione-dei-comuni-piemontesi-in-europa/",
+    "evidence_url": "https://www.fondazionecrt.it/15-maggio-presentazione-percorsi-europei-la-progettazione-dei-comuni-piemontesi-in-europa/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Presentazione del percorso ANCI Piemonte e Fondazione CRT dedicato al rafforzamento della capacità di progettazione europea dei Comuni. Non è un bando diretto per associazioni; invito PDF non riesaminato.",
+    "assessment_gaps": [
+      "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
+    ]
+  },
+  {
+    "public_id": 249,
+    "source_id": "crt",
+    "url": "https://www.fondazionecrt.it/talenti-comunita-1-edizione/",
+    "evidence_url": "https://www.fondazionecrt.it/talenti-comunita-1-edizione/",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Prima edizione 2022 del corso gratuito Talenti per la Comunità, destinato a persone impegnate nello sviluppo locale. I costi organizzativi sono sostenuti da CRT; non è un contributo per progetti associativi. L'elenco dei candidati ammessi è stato consultato.",
+    "assessment_gaps": [
+      "Conservare documenti e diagnostiche; consultare le specifiche procedure di finanziamento quando applicabili."
+    ]
   }
 ]

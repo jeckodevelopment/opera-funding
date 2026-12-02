@@ -43,6 +43,23 @@ class DetailTests(unittest.TestCase):
         info=extract(html,"https://example.org/bando")
         self.assertIn("associazioni culturali",info["beneficiaries_excerpt"])
 
+    def test_late_reviewed_document_retained_without_increasing_link_budget(self):
+        from detail import MAX_DETAIL_LINKS
+        page="https://example.org/calls"
+        primary="https://example.org/culture.pdf"
+        absent="https://example.org/not-on-page.pdf"
+        foreign="https://foreign.example/culture.pdf"
+        policy={"preferred":[absent,foreign,primary]}
+        html="<main>"+ "".join(f'<a href="/{i}.pdf">Avviso {i}</a>' for i in range(17))+f'<a href="{primary}">Avviso culturale</a><a href="{foreign}">Esterno</a></main>'
+        with patch("pdf_evidence.document_priorities",return_value={page:policy}):
+            info=extract(html,page)
+        urls=[d["url"] for d in info["documents"]]
+        self.assertEqual(len(urls),MAX_DETAIL_LINKS)
+        self.assertEqual(urls[0],page)
+        self.assertIn(primary,urls)
+        self.assertNotIn(absent,urls)
+        self.assertNotIn(foreign,urls)
+
     def test_publication_date_is_not_deadline(self):
         info=extract("<main>Pubblicato il 02/03/2026</main>","https://example.org/bando")
         self.assertIsNone(info["deadline"])

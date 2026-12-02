@@ -5,7 +5,7 @@ from datetime import date, datetime, timezone
 from bs4 import BeautifulSoup
 from classify import parse_deadline
 from pdf_dates import pdf_deadline_from_documents
-from pdf_evidence import official_pdf_evidence, merge_document_observations, document_policy_token
+from pdf_evidence import official_pdf_evidence, merge_document_observations, document_policy_token, reviewed_document_order
 from structured import structured_facts
 from evidence import official_evidence
 
@@ -105,8 +105,13 @@ def extract(html, page_url):
             continue
         documents.append({"label":label or "Documento ufficiale","url":link})
         seen.add(link)
-        if len(documents) >= MAX_DETAIL_LINKS:
-            break
+    # A configured attachment may appear after the ordinary link cap, e.g.
+    # one thematic call among many. Scan links in the bounded HTML already
+    # downloaded, then select at most the original cap. Keep the page first;
+    # only URLs actually present and same-origin can receive priority.
+    ordered,policy=reviewed_document_order(documents[1:],page_url)
+    retained={d["url"] for d in ordered[:MAX_DETAIL_LINKS-1]}
+    documents=documents[:1]+[d for d in documents[1:] if d["url"] in retained]
     facts=official_evidence(html,page_url)
     assessment_evidence=extract_assessment_evidence(main,page_url)
     matched_beneficiaries = beneficiaries or facts["beneficiaries_excerpt"] or assessment_evidence.get("beneficiaries_excerpt")
