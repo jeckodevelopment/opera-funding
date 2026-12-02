@@ -1,4 +1,4 @@
-"""Bounded, explicit dispositions for the 39 archival PDF diagnostics.
+"""Bounded, explicit dispositions for archival PDF diagnostics.
 
 A review based on procedural type and publisher metadata must never be
 presented as verification of PDF contents. Preserve original diagnostic data;
@@ -56,6 +56,16 @@ def apply_archive_reviews(rows,reviews,review_date):
                         row.get("url","").rstrip("/")==review["url"].rstrip("/"))
         unchanged=_signatures(row)==review["observed_issue_signatures"]
         historical=row.get("funding_status") in ("CHIUSO","INFORMATIVO")
+        if valid_identity and historical and not _signatures(row):
+            # No current diagnostic is not proof of complete PDF verification.
+            # Do not reclassify the record from its old archival decision.
+            row["archive_case_review"]={
+                "disposition":"nessuna_anomalia_corrente",
+                "review_date":review_date,
+                "reason":"Nessuna diagnostica documentale residua nell'acquisizione corrente",
+                "pdf_contents_verified":False,
+                "original_diagnostics_preserved":True}
+            continue
         if not (valid_identity and unchanged and historical):
             row["archive_case_review"]={
                 "disposition":"riesame_necessario","review_date":review_date,
@@ -63,7 +73,7 @@ def apply_archive_reviews(rows,reviews,review_date):
             continue
         row["archive_case_review"]={
             "disposition":review["disposition"],
-            "review_date":review_date,
+            "review_date":review.get("reviewed_at",review_date),
             "reason":review["motive"],
             "evidence_level":"metadati_e_natura_del_procedimento",
             "pdf_contents_verified":False,
@@ -83,15 +93,20 @@ def archive_review_summary(rows,reviews):
     reviewed=[r for r in rows if r.get("public_id") in expected]
     decisions=Counter((r.get("archive_case_review") or {}).get("disposition","non_applicata")
                       for r in reviewed)
+    active={"APERTO","IN ARRIVO"}
     unlisted=[r.get("public_id") for r in rows
-              if r.get("assessment_document_issues") and r.get("public_id") not in expected]
+              if r.get("assessment_document_issues") and r.get("public_id") not in expected
+              and r.get("funding_status") not in active]
+    current=[r.get("public_id") for r in rows
+             if r.get("assessment_document_issues") and r.get("funding_status") in active]
     return {
         "registry_total":len(reviews),
         "matching_catalog_records":len(reviewed),
         "by_disposition":dict(sorted(decisions.items())),
         "new_unreviewed_ids":sorted(unlisted),
+        "active_document_issue_ids":sorted(current),
         "missing_registry_ids":sorted(expected-{r.get("public_id") for r in reviewed}),
         "known_raw_diagnostic_count":sum(len(r.get("assessment_document_issues") or [])
                                           for r in reviewed),
-        "note":"39 casi storici con decisione esplicita; gli allegati non letti non sono attestati come verificati."
+        "note":f"{len(reviews)} casi nel registro storico; le anomalie attive sono distinte e gli allegati non letti non sono attestati come verificati."
     }
