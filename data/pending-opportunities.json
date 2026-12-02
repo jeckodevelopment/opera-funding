@@ -1,483 +1,6 @@
 [
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
-    "adequacy_verification_flags": [
-      "fonti_requisiti_da_confrontare"
-    ],
-    "admission_reasons": [
-      "documenti_con_anomalie"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 1,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "territorio",
-        "reason": "Sede dichiarata: Torino, Piemonte; verificare se la regola riguarda sede legale, operativa o sede del partner",
-        "requirement": "Enti non profit operanti nella cultura con sede legale o operativa in Piemonte, Liguria o Valle d'Aosta ed enti pubblici per propri servizi culturali.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-11-19",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [
-      {
-        "fields": [
-          "beneficiaries_excerpt",
-          "programme_objectives_excerpt",
-          "requirements_excerpt"
-        ],
-        "status": "evidenze_estratte",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf"
-      },
-      {
-        "fields": [
-          "beneficiaries_excerpt",
-          "programme_objectives_excerpt",
-          "requirements_excerpt"
-        ],
-        "status": "evidenze_estratte",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
-      }
-    ],
-    "assessment_document_discrepancies": [
-      {
-        "field": "programme_objectives_excerpt",
-        "first_excerpt": "della ricerca affidata al CLES, sulle finalità generali che la Compagnia si pone per intervenire nel quadriennio 2025-28 e sugli strumenti integrati che intende mettere in campo. Periodo di validità: 2026",
-        "first_fingerprint": "36915e0941a3c0bb8d22d22b968dd7913ac84e2f69d751621156448dcf8abc47",
-        "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
-        "other_excerpt": "Nel 2025 la Compagnia ha affidato al CLES la realizzazione di una ricerca con l’obiettivo generale di supportare strategicamente la Fondazione nella pianificazione e programmazione delle attivit à",
-        "other_fingerprint": "c3087b597524233158a3d12385f36730ccb0f1d007c072521876a37275a42a03",
-        "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "requirements_excerpt",
-        "first_excerpt": "content/uploads/Philanthropy_Lab_Condizioni_abilitanti_per_le_carriere_culturali.pdf Elementi di contesto e di scenario Nel Documento Programmatico Pluriennale 2025–2028, la Compagnia di San Paolo riconosce la cultura come leva strategica per lo sviluppo sostenibile e per la crescita delle competenze de lle",
-        "first_fingerprint": "ca98f0e36e97a362afa3340656ab2bc2715e0ab44ef21a08426342ba65792892",
-        "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
-        "other_excerpt": "delle c.d. condizioni abilitanti, intese come quei fattori suscettibili di favorire la valorizzazione, l’affermazione professionale e la qualità del lavoro culturale. Qui si riporta una sintesi dello studio, pubblicato sul sito della Fondazione: Negli ultimi anni il settore culturale e creativo ha assunto un ruolo crescente nelle dinamiche di sviluppo",
-        "other_fingerprint": "73f8d828ef81a88cbb43077a0748e7d20ddb624b03899020dfc69fbd5437b5ca",
-        "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "first_excerpt": "Soggetti ammissibili Sono considerati ammissibili gli enti in possesso dei requisiti soggettivi indispe nsabili per la presentazione di richieste secondo quanto indicato nelle Linee applicative del Regolamento dell e attività istituzionali2. In particolare, Lo Strumento si rivolge a tutti gli enti non profit operanti",
-        "first_fingerprint": "183a10db89382258f7a554dd0dd0ab07b4ba47afd87bf8a20989fe503d815bed",
-        "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
-        "other_excerpt": "l’attrattività in e out per i beneficiari. • Un sostegno, in corso, alla rete F.i.Re. - Formazione in rete1, una rete informale che riunisce soggetti operanti in Piemonte, Liguria e Valle D’Aosta e attivi nella promozione di percorsi formativi rivolti a operatori culturali, artisti e creativi.",
-        "other_fingerprint": "6a2f54cbd7bdcf50eab92b5f902f682c48c30132e516efd307fc1f765ccf1570",
-        "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf",
-        "status": "testi_diversi_da_verificare"
-      }
-    ],
-    "assessment_document_issues": [
-      {
-        "field": "programme_objectives_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
-      },
-      {
-        "field": "requirements_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
-      }
-    ],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "assessment_field_sources": {
-      "requirements_excerpt": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf"
-    },
-    "assessment_gaps": [
-      "Linea A non percorribile nel novembre 2026 per l'anzianità dell'associazione: nessuno può esservi attivo da almeno un anno.",
-      "Verificare l'esistenza effettiva di dipendenti neoassunti per linea B; non è documentata nel profilo.",
-      "Linea C ipotizzabile solo predisponendo un tirocinio extracurricolare regolare, con giovane eleggibile, promotore e budget aggiuntivo, non il rimborso obbligatorio.",
-      "Per candidarsi su ROL servono destinatari nominativi, analisi fabbisogni, relazione formativa dettagliata e piano economico; senza questi elementi il progetto non è operativo."
-    ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "Soggettivamente coerente come ente culturale non profit con sede piemontese, ma finanzia esclusivamente formazione professionale di lavoratori e collaboratori contrattualizzati o tirocini extracurricolari qualificati; Opera+ non ha documentato personale o tirocinanti idonei. Linea A richiede almeno un anno presso l'ente, temporalmente impossibile per un ente costituito nel 2026 alla data attuale. Linea B richiede neoassunti entro un anno; linea C tirocinanti con soggetto promotore. Giudizio MEDIA condizionato a un progetto concreto, senza considerare il corso Rigoletto rivolto al pubblico come attività finanziabile.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-11-19",
-    "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "beneficiaries_excerpt": "Enti non profit operanti nella cultura con sede legale o operativa in Piemonte, Liguria o Valle d'Aosta ed enti pubblici per propri servizi culturali. I destinatari devono essere dipendenti, soci o collaboratori continuativi contrattualizzati dall'ente o giovani tirocinanti in percorsi previsti.",
-    "beneficiaries_source": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "catalog_fingerprint": "fd1a84d1d18c9c1fc430e809a5b3b2b50a43497b0c1ce256b41b87464640ab6c",
-    "catalog_tracking_version": 3,
-    "catalog_updated_at": "2026-11-18T20:19:28+00:00",
-    "closure_confirmed": true,
-    "deadline": null,
-    "deadline_verified_at": "2026-11-17T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:21:37+00:00",
-    "detail_version": 9,
-    "document_policy_attempted": "fa2d5c711771dbc4dcd02d993e57e18fec9581397b0eee252a332abd75ab505c",
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/"
-      },
-      {
-        "label": "Scarica il documento",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf"
-      },
-      {
-        "label": "Scarica il documento",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
-      },
-      {
-        "label": "Scarica il documento",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/03-Learning-LAB_30-06.pdf"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Confrontare la categoria dei beneficiari con lo statuto e i requisiti di Opera+",
-      "Verificare la disponibilità attuale dei fondi e le condizioni della procedura a sportello",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "territorio",
-        "excerpt": "Enti non profit operanti nella cultura con sede legale o operativa in Piemonte, Liguria o Valle d'Aosta ed enti pubblici per propri servizi culturali.",
-        "field": "beneficiaries_excerpt",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 1,
-    "first_seen": "2026-11-16T18:50:43+00:00",
-    "funded_activities_excerpt": "Voucher fino a 10.000 euro, con contributo fino al 100% per percorsi di formazione qualificante di dipendenti e collaboratori continuativi degli enti culturali e tirocini extracurricolari di giovani; non per formazione amatoriale o destinatari generici.",
-    "funder_id": "sanpaolo",
-    "funding_status": "CHIUSO",
-    "id": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura",
-    "issuer": "Fondazione Compagnia di San Paolo",
-    "last_seen": "2026-11-16T19:29:54+00:00",
-    "link_checked_at": "2026-11-16T19:29:54+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "non classificato",
-    "program_id": "sanpaolo-contributi",
-    "programme_objectives_excerpt": "Sviluppo delle competenze professionali dei lavoratori culturali e sostegno agli enti nella formazione del proprio personale e nell'avvio delle carriere dei giovani.",
-    "project_ideas": [
-      "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
-      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
-      "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
-    ],
-    "project_potential": "da valutare",
-    "public_id": 183,
-    "public_id_aliases": [],
-    "relevance": 20,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 1,
-    "requirements_excerpt": "Strumento a sportello sino a esaurimento fondi, domanda ROL modulo 'Buoni formazione per la cultura', una per ente. Destinatari e posizioni individuati, fabbisogni, relazione descrittiva con programma e tempi e piano economico obbligatori. Linea A: lavoratori/collaboratori attivi da almeno un anno (impossibile oggi per un ente costituito nel 2026). Linea B: dipendenti neoassunti entro un anno. Linea C: tirocinio extracurricolare con promotore, giovani con studi terminati da non oltre 12 mesi; rimborso obbligatorio non finanziabile. Interventi dopo il 30/04/2026 e conclusi entro settembre 2027. Contributo 2.000-10.000 EUR, sino al 100% delle spese; cofinanziamento criterio preferenziale, non obbligo generale.",
-    "resolved_url": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "reviewed_official_at": "2026-12-02",
-    "reviewed_official_basis": "official_closed_application_window",
-    "rolling_confirmed": false,
-    "rolling_evidence": null,
-    "rolling_guidance": "Possibile candidatura a sportello; verificare nel bando ufficiale le condizioni di apertura e disponibilità dei fondi.",
-    "rolling_guidance_source": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con accesso e promozione della cultura (titolo); Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con attività culturali e spettacolo dal vivo (contenuto della scheda).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "sanpaolo",
-    "source_open_confirmed": false,
-    "source_url": "https://www.compagniadisanpaolo.it/it/cosa-facciamo/contributi/",
-    "status": "chiuso",
-    "status_basis": "Chiusura esplicita nella pagina ufficiale; data di chiusura non pubblicata",
-    "status_evidence": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "themes": [],
-    "title": "Buoni formazione per la cultura",
-    "type_reason": "Informazioni insufficienti per determinare la tipologia",
-    "url": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "La Circoscrizione 8 ammette progetti culturali territoriali. Per Opera+ è pertinente un progetto di divulgazione lirica con iniziative rivolte alla cittadinanza; non è dimostrata l'ammissibilità dell'associazione né la disponibilità di partner, luoghi e budget.",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "documenti_con_anomalie"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 2,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "territorio",
-        "reason": "Sede dichiarata: Torino, Piemonte; verificare se la regola riguarda sede legale, operativa o sede del partner",
-        "requirement": "Progetto con ricaduta nella Circoscrizione 8 nell'anno 2027.",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
-        "status": "da_verificare"
-      },
-      {
-        "category": "capacita_operativa",
-        "reason": "Confronto non conclusivo: requisito, profilo o documentazione insufficienti",
-        "requirement": "Progetto coerente con le linee guida, preventivo, capacità organizzativa e coinvolgimento del territorio.",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Recuperare bando integrale e requisiti ufficiali di candidatura",
-      "Verificare sede e ambito territoriale",
-      "Confrontare le fonti ufficiali che riportano requisiti differenti",
-      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate."
-    ],
-    "application_path": "integrare_verifica_documentale",
-    "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-12-02",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [
-      {
-        "fields": [
-          "beneficiaries_excerpt",
-          "programme_objectives_excerpt"
-        ],
-        "status": "evidenze_estratte",
-        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
-      },
-      {
-        "fields": [
-          "programme_objectives_excerpt"
-        ],
-        "status": "evidenze_estratte",
-        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf"
-      },
-      {
-        "fields": [
-          "programme_objectives_excerpt",
-          "requirements_excerpt"
-        ],
-        "reviewed_passage_comparisons": [
-          {
-            "field": "programme_objectives_excerpt",
-            "passages": {
-              "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf": "fcfcb0748691d4f7dc8aeb572170adbad4951b6978a8d1029c609fd9601ee108",
-              "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf": "d462f152d72575d910bfabde3be90f337f5bd675aa513978ce2498e7f80003b6"
-            },
-            "reason": "L'avviso elenca gli ambiti delle commissioni, le linee guida sviluppano il singolo ambito sociale: elenco generale e obiettivo settoriale complementari, non esclusione della cultura.",
-            "reviewed_at": "2026-12-03"
-          }
-        ],
-        "status": "evidenze_estratte",
-        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
-      }
-    ],
-    "assessment_document_discrepancies": [
-      {
-        "field": "programme_objectives_excerpt",
-        "first_excerpt": "finalità sociale; - Integrazione; - Pari opportunità e contrasto alla violenza di genere; V Commissione: - Cultura; - Istruzione e politiche giovanili; - Sport; - Sport e disabilità; VI Commissione: Ambiente, verde, ecologia; ",
-        "first_fingerprint": "fcfcb0748691d4f7dc8aeb572170adbad4951b6978a8d1029c609fd9601ee108",
-        "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-        "other_excerpt": "guida annuali”, riferite ai contributi ordinari, contenenti priorità e attività ricorrenti da svolgere tramite il coinvolgimento di associazioni e/o organismi no-profit, ricadenti nell'ambito di applicazione di cui all'art. 7 del suddetto Regolamento, nonché il riferimento percentuale riservato ai contributi ordinari, in relazione allo stanziamento complessivo del servizio interessato.",
-        "other_fingerprint": "b6afcdbe5ae92668b93f5ad529e78b6dcac1d9bb2d98ff6fc327bb4eed01afa4",
-        "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf",
-        "status": "testi_diversi_da_verificare"
-      }
-    ],
-    "assessment_document_issues": [
-      {
-        "field": "programme_objectives_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf"
-      }
-    ],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-    "assessment_field_sources": {
-      "beneficiaries_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-      "funded_activities_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
-      "programme_objectives_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
-      "requirements_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
-    },
-    "assessment_gaps": [
-      "Verificare iscrizione al registro, statuto, progetto territoriale, sostenibilità economica e documenti. Le differenze fra avviso, linee guida e atto di approvazione rimangono in istruttoria finché non riconciliate."
-    ],
-    "assessment_label": "MEDIA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "La Circoscrizione 8 ammette progetti culturali territoriali. Per Opera+ è pertinente un progetto di divulgazione lirica con iniziative rivolte alla cittadinanza; non è dimostrata l'ammissibilità dell'associazione né la disponibilità di partner, luoghi e budget.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-12-02",
-    "assessment_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-    "beneficiaries_excerpt": "Associazioni iscritte all'apposito registro con sede o attività nel Comune; comitati formalmente costituiti, altri soggetti non profit con personalità giuridica e organismi non profit anche senza sede cittadina per progetti riguardanti la comunità locale.",
-    "beneficiaries_source": null,
-    "closure_confirmed": false,
-    "deadline": "2027-01-11",
-    "deadline_source": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "deadline_verified_at": "2026-12-02T23:22:32+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:22:32+00:00",
-    "detail_version": 9,
-    "document_policy_attempted": "03f3d52234d153a2b9447aaa700df211bc9932e2a712acfa30975475580056e6",
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari"
-      },
-      {
-        "label": "Avviso",
-        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
-      },
-      {
-        "label": "DELIBERA LINEE GUIDA CIRCOSCRIZIONE 8 (DELCI8 86/2026)",
-        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/86_Linee_guida_2027.pdf"
-      },
-      {
-        "label": "LINEE GUIDA DELLA CITTÀ",
-        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
-      },
-      {
-        "label": "DD 7652/2026",
-        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/DD-7652-2026.pdf"
-      },
-      {
-        "label": "NOTA INFORMATIVA SULL’EROGAZIONE DEI CONTRIBUTI",
-        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Nota_informativa.pdf"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "territorio",
-        "excerpt": "Progetto con ricaduta nella Circoscrizione 8 nell'anno 2027.",
-        "field": "revisione_documentale",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf",
-        "status": "requisito_documentato_da_verificare"
-      },
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto coerente con le linee guida, preventivo, capacità organizzativa e coinvolgimento del territorio.",
-        "field": "revisione_documentale",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 2,
-    "first_seen": "2026-11-24T16:25:53+00:00",
-    "funded_activities_excerpt": "Iniziative culturali di qualità, festival musicali e teatrali, reti con musei e associazioni; svolgimento nel 2027.",
-    "funder_id": "torino",
-    "funding_status": "APERTO",
-    "id": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "issuer": "Città di Torino",
-    "last_seen": "2026-12-02T23:21:07+00:00",
-    "link_checked_at": "2026-11-24T16:25:53+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opening_date": "2026-11-27",
-    "opening_evidence": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "opportunity_type": "finanziamento potenziale",
-    "program_id": "torino-contributi",
-    "programme_objectives_excerpt": "Valorizzazione della vita culturale dei quartieri, partecipazione e cooperazione tra enti locali.",
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 298,
-    "public_id_aliases": [],
-    "relevance": 40,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 2,
-    "requirements_excerpt": "Domanda online dal 27 novembre 2026 all'11 gennaio 2027 ore 12; contributo massimo 80% delle spese preventivate al netto delle entrate; valutazione della coerenza, della ricaduta locale, delle risorse e del volontariato.",
-    "resolved_url": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "reviewed_requirements": [
-      {
-        "category": "territorio",
-        "excerpt": "Progetto con ricaduta nella Circoscrizione 8 nell'anno 2027.",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
-      },
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto coerente con le linee guida, preventivo, capacità organizzativa e coinvolgimento del territorio.",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
-      },
-      {
-        "category": "cofinanziamento",
-        "excerpt": "Contributo fino all'80% delle spese preventivate al netto delle entrate.",
-        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf"
-      }
-    ],
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "torino",
-    "source_open_confirmed": true,
-    "source_url": "https://bandi.comune.torino.it/avvisi/contributi",
-    "status": "aperto (pagina ufficiale)",
-    "status_basis": "Stato aperto esplicito nella scheda ufficiale",
-    "status_evidence": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "themes": [
-      "accessibilità e partecipazione"
-    ],
-    "title": "PRIMO AVVISO PUBBLICO “LINEE GUIDA PER LA CONCESSIONE ED EROGAZIONE DI CONTRIBUTI ORDINARI” CIRCOSCRIZIONE 8 - ANNO 2027",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
     "adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
@@ -546,6 +69,26 @@
     "assessment_document_discrepancies": [
       {
         "field": "requirements_excerpt",
+        "first_excerpt": "al rispetto delle condizioni previste dalla normati va europea per la concessione degli aiuti di Stato in esenzione o degli aiuti “ de minimis ”;  sono stati acquisiti e riportati nell’allegato A al la presente determinazione, i relativi codici COR",
+        "first_fingerprint": "7b804f56da07f9c7911245a10b427d5eb8b15d02f4ee91796c36d1f467eff84a",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf",
+        "other_excerpt": "Aiuti costituisce condizione legale di efficacia dei provvedimenti che dispongono concessioni ed erogazione degli aiuti. La registrazione dei dati dei beneficiari e dei relativi contributi nel “Registro Nazionale Aiuti di Stato” ed il conseguente rilascio di specifici “Codici concessione RNA – COR” è condizione propedeutica",
+        "other_fingerprint": "b604b248092437445270c541142b818a98c3711fcd256d0d7355c73bb99a1fcd",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "first_excerpt": "aiuti a favore di ogni beneficiario ed i codici CUP (Codice Unico di Progetto) per il funzionamento del Sistema di Monitoraggio degli Investimenti Pubblici (MIP);  verificata la situazione contributiva dei soggetti indicati nell’Allegato A che risultano regolari, come",
+        "first_fingerprint": "07379f30393722af91db2a7ba4e3ba7149acc4a63a5f3d34d1eeabf1e7b0665e",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf",
+        "other_excerpt": "La registrazione dei dati dei beneficiari e dei relativi contributi nel “Registro Nazionale Aiuti di Stato” ed il conseguente rilascio di specifici “Codici concessione RNA – COR” è condizione propedeutica all’emanazione del provvedimento di concessione e di erogazione degli aiuti. Le agevolazioni previste sono concesse nel rispetto del “de minimis”, di cui al Regolamento (UE) n.",
+        "other_fingerprint": "1a600e6a169bd0de2e34d39ed5b722d26e18398afb535f5e6bbf80070b8bbf5b",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "requirements_excerpt",
         "first_excerpt": "I periodici editi dai soggetti beneficiari devono possedere i seguenti requisiti: a) devono essere pubblicati: 1. con regolarità da almeno due anni rispetto all’an nualità del bando; 2. con frequenza non quotidiana e a carattere almeno settimanale;",
         "first_fingerprint": "af2527d94d92c6caa451bb3445da2053547364d0e4a729f115eebe2a20ba4da0",
         "first_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
@@ -561,18 +104,6 @@
         "first_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20Allegato%20N%C2%B0%201%20-%20DD-A19-338-2026-All_1-Alleg_A_Editoria2026.pdf",
         "other_excerpt": "La registrazione dei dati dei beneficiari e dei relativi contributi nel “Registro Nazionale Aiuti di Stato” ed il conseguente rilascio di specifici “Codici concessione RNA – COR” è condizione propedeutica all’emanazione del provvedimento di concessione e di erogazione degli aiuti. Le agevolazioni previste sono concesse nel rispetto del “de minimis”, di cui al Regolamento (UE) n.",
         "other_fingerprint": "1a600e6a169bd0de2e34d39ed5b722d26e18398afb535f5e6bbf80070b8bbf5b",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "requirements_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/dda1900000530_10600_1.pdf",
         "other_source": "https://bandi.regione.piemonte.it/system/files/Rep__DD-A19_28_07_2026_0000338_I%20-%20File%20primario%20-%20DD-A19-338-2026.pdf",
         "status": "testi_diversi_da_verificare"
       }
@@ -623,11 +154,11 @@
     "closure_confirmed": false,
     "deadline": "2026-09-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-    "deadline_verified_at": "2026-12-02T23:22:04+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
+    "deadline_verified_at": "2026-12-02T23:26:45+00:00",
+    "detail_attempted_at": "2026-12-02T23:26:15+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:22:04+00:00",
+    "detail_checked_at": "2026-12-02T23:26:45+00:00",
     "detail_version": 9,
     "document_policy_attempted": "429d067f8e1cf2fe8b73c1dd3b6ecef19b14ea79196eaf897ca4cde9a76acc47",
     "documents": [
@@ -809,6 +340,26 @@
     "assessment_document_discrepancies": [
       {
         "field": "requirements_excerpt",
+        "first_excerpt": "norma del regolamento (UE) 2021/2115 del Parlamento europeo e del Consiglio e ai requisiti in materia di informazione, pubblicità e visibilità inerenti al sostegno dell’Unione e ai piani strategici della PAC; Pag 1 di 19 r_piemon - Rep. DD-A17 02/11/2026.0001027.I Copia conforme dell'originale sottoscritto digitalmente da CLAUDIA GUASCO",
+        "first_fingerprint": "7ec78149b50f595f5a5161cd3ed44a6647e2d2e36b5fa1b9f9675030d11eaad9",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
+        "other_excerpt": "norma del regolamento (UE) 2021/2115 del Parlamento europeo e del Consiglio e ai requisiti in materia di Pag 1 di 5 r_piemon - Rep. DD-A17 26/11/2026.0001134.I Copia conforme dell'originale sottoscritto digitalmente da CLAUDIA GUASCO",
+        "other_fingerprint": "4a716793b6d011314b0e8fb2b59e30d2a36ed2f2e72317120d6ab537d3e4027c",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_excerpt": "n. 545 del 25.05.2026, n. 463 domande con punteggio di priorità pari o superiore al punteggio minimo previsto, pari a 8 punti (in base ai dati indicati nelle domande medesime e/o nel fascicolo aziendale e facendo riferimento ai punteggi ed al metodo di calcolo indicati al paragrafo B.6 “criteri di selezione e graduatoria” del bando);",
+        "first_fingerprint": "cd5ab8d178bc79a457db698aea1f5fbe035c96fe28bb942ac9f38b210c25f63d",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
+        "other_excerpt": "di assegnazione dei pesi degli obiettivi dei Direttori del ruolo della Giunta regionale per l'anno 2026\"; DETERMINA sulla base delle considerazioni riportate in premessa, in riferimento al bando SRE01/1/2026 dell’Intervento",
+        "other_fingerprint": "4d7fdb4ee5b3fa9507a9f195e67cee3b3ab7b4048b756aa5213594f5ee22dda1",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "requirements_excerpt",
         "first_excerpt": "norma del regolamento (UE) 2021/2115 del Parlamento europeo e del Consiglio e ai requisiti in materia di informazione, pubblicità e visibilità inerenti al sostegno dell’Unione e ai piani strategici della PAC; Pag 1 di 84",
         "first_fingerprint": "f824d5775046a80901b2440648e62ba359288cfd0a73e79a96cacfa941227085",
         "first_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20545%20del%2025.05.2026%20Approvazione%20bando%20SRE01%202026.pdf",
@@ -816,35 +367,23 @@
         "other_fingerprint": "0ccbd2348e1f68533949ed64554d09cfff3dc6f1bd59edd7da417beb29013961",
         "other_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf",
         "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "requirements_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "programme_objectives_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201027%20del%2002.11.2026%20Approvazione%20graduatoria%20provvisoria%20SRE01%202026.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf",
-        "status": "testi_diversi_da_verificare"
       }
     ],
     "assessment_document_issues": [
       {
         "field": "requirements_excerpt",
         "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf"
-      },
-      {
-        "field": "requirements_excerpt",
-        "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf"
       },
       {
         "field": "programme_objectives_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201134%20del%2026.11.2026%20Proroga%20documentazione%20integrativa%20SRE01%202026.pdf"
+      },
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20787%20del%2030.07.2026%20Proroga%20SRE01%202026.pdf"
       }
     ],
     "assessment_evidence_count": 4,
@@ -871,11 +410,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-02",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
-    "deadline_verified_at": "2026-12-02T23:22:07+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
+    "deadline_verified_at": "2026-12-02T23:26:48+00:00",
+    "detail_attempted_at": "2026-12-02T23:26:15+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:22:07+00:00",
+    "detail_checked_at": "2026-12-02T23:26:48+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Opera+ non è un giovane agricoltore al primo insediamento.",
     "document_policy_attempted": "ecf94e7ad82f0aec8361cb21a3902481282ebd8483d90647ab5c4dcc59613b9b",
@@ -1063,6 +602,16 @@
     "assessment_document_discrepancies": [
       {
         "field": "beneficiaries_excerpt",
+        "first_excerpt": "Soggetto beneficiario Prov. Codice Fiscale Punti 2 2084 SALBERTRAND TO 94506780017 >/= 60 € 12.636,00 € 6.318,00 € 6.318,00 3 12173 BOSIO AL 01550320061 >/= 60 € 20.160,00 € 10.080,00 € 10.080,00 4 315084 VALDIERI CN 96009220045 >/= 60 € 14.359,00 € 7.179,50 € 7.179,50",
+        "first_fingerprint": "c971ba7c051e3123a2f2827beb6d12115de521317ae8d7fcf985693f1db6fc20",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf",
+        "other_excerpt": "Soggetto beneficiario Prov. Codice Fiscale Punti 1 132925 AT 92028640057 >/= 60 € 40.419,00 € 723,50 € 20.209,50 € 20.209,50 5 43436 PETTENASCO NO 93016190030 >/= 60 € 33.952,00 € 608,00 € 16.976,00 € 16.976,00 7 134498 SETTIMO TORINESE TO 97679160016 >/= 60 € 40.419,00 € 723,50 € 20.209,50 € 20.209,50",
+        "other_fingerprint": "18b57e8c2050e2971fa74d3e0ecb12e3f83e7194312017fe988e07bc946f234e",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "beneficiaries_excerpt",
         "first_excerpt": "la mitigazione dell’impatto degli oneri finanziari a favore di soggetti culturali privati beneficiari di contributi in spesa corrente a seguito di procedura ad evidenza pubblica espletati ai sensi dell’art. 7, comma 1, lettera c), della l.r. 11/2018 e s.m.i. stabilendo, fra l’altro, che a favore di tali beneficiari – nell’anno 2025 e nell’anno 2026 – viene riconosciuto un incremento del 2% nel limite",
         "first_fingerprint": "a757356c5bd38e7f3601e0f022fb5b829e56ee970f7269c77246940c11a83235",
         "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
@@ -1080,15 +629,14 @@
         "other_fingerprint": "5a51981be1519d4f0a6c0d77599afb7a31111fc305c09081be6dfb6f65c82cff",
         "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf",
         "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/Allegato%20A%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PUBBLICI%202026.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf",
-        "status": "testi_diversi_da_verificare"
       }
     ],
     "assessment_document_issues": [
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf"
+      },
       {
         "field": "beneficiaries_excerpt",
         "reason": "testi_diversi_da_verificare",
@@ -1098,11 +646,6 @@
         "field": "programme_objectives_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026%20d.d.%20approvazione%20bando.pdf"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20-%20TABELLA%20ASSEGNAZIONE_CONTRIBUTI_PRIVATI%202026.pdf"
       }
     ],
     "assessment_evidence_count": 4,
@@ -1129,11 +672,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
-    "deadline_verified_at": "2026-12-02T23:22:10+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
+    "deadline_verified_at": "2026-12-02T23:26:50+00:00",
+    "detail_attempted_at": "2026-12-02T23:26:15+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:22:10+00:00",
+    "detail_checked_at": "2026-12-02T23:26:50+00:00",
     "detail_version": 9,
     "document_policy_attempted": "7cf3252550f226d3f9e4d5edfd09f44da38018405b4c862f8acaf9c1b4e98905",
     "documents": [
@@ -1238,281 +781,6 @@
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
-    "adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
-    "adequacy_verification_flags": [
-      "fonti_requisiti_da_confrontare"
-    ],
-    "admission_reasons": [
-      "documenti_con_anomalie"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 3,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "partenariato",
-        "reason": "Disponibilità dichiarata al partenariato, ma partner e accordi idonei non ancora confermati",
-        "requirement": "Da due a quattro enti eleggibili; accordo formale e capofila in Italia, esclusi atenei, enti pubblici ed enti esteri.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-        "status": "da_verificare"
-      },
-      {
-        "category": "capacita_operativa",
-        "reason": "Confronto non conclusivo: requisito, profilo o documentazione insufficienti",
-        "requirement": "Progetto di ricerca o anticipazione territoriale con competenze scientifiche e conoscenza del contesto raccomandate.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-        "status": "da_verificare"
-      },
-      {
-        "category": "territorio",
-        "reason": "Sede dichiarata: Torino, Piemonte; verificare se la regola riguarda sede legale, operativa o sede del partner",
-        "requirement": "Competenze scientifiche e territoriali raccomandate, sede operativa nel Nord Ovest preferenziale.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Valutare se esiste un progetto coerente prima di investire nella candidatura",
-      "Verificare requisiti e accordi di partenariato",
-      "Verificare sede e ambito territoriale",
-      "Confrontare le fonti ufficiali che riportano requisiti differenti",
-      "Verificare requisiti generali del Regolamento e disponibilità di una rete scientifica, budget e progetto pertinente. I PDF non sono stati integralmente riconciliati."
-    ],
-    "application_path": "bassa_priorita_progettuale",
-    "application_path_reason": "Adeguatezza progettuale BASSA; mantenere l'opportunità consultabile e verificare soltanto eventuali motivi concreti per rivalutarla",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-12-02",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [
-      {
-        "fields": [
-          "beneficiaries_excerpt",
-          "programme_objectives_excerpt",
-          "requirements_excerpt"
-        ],
-        "status": "evidenze_estratte",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
-      },
-      {
-        "fields": [
-          "beneficiaries_excerpt",
-          "funded_activities_excerpt",
-          "programme_objectives_excerpt",
-          "requirements_excerpt"
-        ],
-        "status": "evidenze_estratte",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf"
-      }
-    ],
-    "assessment_document_discrepancies": [
-      {
-        "field": "requirements_excerpt",
-        "first_excerpt": "locale rappresenta una condizione essenziale per rafforzare la competitività, la resilienza , l’inclusività e la sostenibilità dello sviluppo dei territori, in particolare quelli dell’Italia del Nord Ovest. Per rispondere a tali sfide, il presente bando della Fondazione Compagnia di San Paolo (di seguito anche “la Fondazione” o “la Compagnia”) si propone di stimolare iniziative orientate alla produzione",
-        "first_fingerprint": "3ec64f9a8f6b3873938e7fb0e509e31f7a82d70e3ebd9c32026b9fba0a5ea2e3",
-        "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
-        "other_excerpt": "Specificazione dei requisiti soggettivi e oggettivi indispensabili per la presentazione di richieste  1. Sono esclusi dall'accesso a contributi da parte della Compagnia di San Paolo - nella forma di erogazione o sovvenzione o qualsivoglia altro contributo a fondo perduto - gl i enti aventi",
-        "other_fingerprint": "db138480d301e50f7aac136bff6ec1980339d0ad0d7135f47a0a373bbcb1c0c6",
-        "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "programme_objectives_excerpt",
-        "first_excerpt": "La strategia della Fondazione Compagnia di San Paolo e le finalità generali del bando La Compagnia presta particolare attenzione ai grandi cambiamenti globali e alla loro traduzione in opportunità di sviluppo per i territori , in particolare quelli del Nord Ovest (Piemonte, Liguria, Valle",
-        "first_fingerprint": "47e1d5bf20f6950bea623cb19f54641e996a321f2ed5ae34bd59c1d8e58a6e85",
-        "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
-        "other_excerpt": "- enti territoriali aventi finalità di carattere generale, quali comuni, regioni, città metropolitane, comunità montane, unioni di comuni o enti senza fini di lucro da essi parteci pati, limitatamente a iniziative connotate da particolare rilievo esclusivamente nel la sfera dei settori rilevanti;",
-        "other_fingerprint": "a223599bd2eb3edbf314a0e1790f5e0c62d67a3dd41b805bd11a5699fce56efd",
-        "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "first_excerpt": "Soggetti ammissibili Sono ammessi a partecipare al presente bando esclusivamente enti senza fini di lucro , italiani o esteri, ammissibili al sostegno della Fondazione Compagnia di San Paolo, organizzati in partenariati composti da un minimo di due a un massimo di quattro soggetti tra: atenei, enti pubblici,",
-        "first_fingerprint": "daa785590aa40fd015ebee58f72a6b088210156239a71a6f9c50092ccf7d1f35",
-        "first_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
-        "other_excerpt": "beneficiari finali, delle modalità del perseguimento, nonché dei risultati attesi e delle modalità della loro verifica.  6. Non potranno essere considerate ammissibili:",
-        "other_fingerprint": "d748f93d1fcfc26a0e7c7da0111be87f523cfef0c40077d2eef5dd05d5e7b4f9",
-        "other_source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
-        "status": "testi_diversi_da_verificare"
-      }
-    ],
-    "assessment_document_issues": [
-      {
-        "field": "requirements_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
-      },
-      {
-        "field": "programme_objectives_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
-      }
-    ],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "assessment_field_sources": {
-      "beneficiaries_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-      "funded_activities_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-      "programme_objectives_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-      "requirements_excerpt": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
-    },
-    "assessment_gaps": [
-      "Verificare requisiti generali del Regolamento e disponibilità di una rete scientifica, budget e progetto pertinente. I PDF non sono stati integralmente riconciliati."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "La divulgazione è prevista come parte di ricerca e previsione strategica, ma non basta un corso di opera o una piattaforma culturale autonoma; eventuale ruolo da verificare in rete scientifica.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-12-02",
-    "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "beneficiaries_excerpt": "Partenariati di 2–4 enti non profit ammissibili, italiani o esteri; capofila in Italia, non ateneo, ente pubblico o ente estero.",
-    "beneficiaries_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "closure_confirmed": false,
-    "deadline": "2027-03-01",
-    "deadline_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "deadline_verified_at": "2026-12-02T23:21:14+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:21:14+00:00",
-    "detail_version": 9,
-    "document_policy_attempted": "c1e3974a997958966df4c77fa99190682390bb12346e9dae74ba8c19b492ae14",
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
-      },
-      {
-        "label": "Linee applicative del Regolamento per le Attività Istituzionali della Fondazione Compagni",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
-      },
-      {
-        "label": "Scarica il documento",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf"
-      },
-      {
-        "label": "Scarica il documento",
-        "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Call-for-proposals-to-anticipate-the-local-impact-of-geopolitical-demographic-and-technological-changes-1.pdf"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Controllare se il partenariato è obbligatorio e con quali caratteristiche",
-      "Confrontare la categoria dei beneficiari con lo statuto e i requisiti di Opera+",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "partenariato",
-        "excerpt": "Da due a quattro enti eleggibili; accordo formale e capofila in Italia, esclusi atenei, enti pubblici ed enti esteri.",
-        "field": "revisione_documentale",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-        "status": "requisito_documentato_da_verificare"
-      },
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto di ricerca o anticipazione territoriale con competenze scientifiche e conoscenza del contesto raccomandate.",
-        "field": "revisione_documentale",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-        "status": "requisito_documentato_da_verificare"
-      },
-      {
-        "category": "territorio",
-        "excerpt": "Competenze scientifiche e territoriali raccomandate, sede operativa nel Nord Ovest preferenziale.",
-        "field": "requirements_excerpt",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 3,
-    "first_seen": "2026-11-30T17:26:39+00:00",
-    "funded_activities_excerpt": "Analisi di scenario, ricerca policy-oriented, mappe di rischio, raccomandazioni e formazione o divulgazione legate ai risultati; spese ordinarie escluse.",
-    "funder_id": "sanpaolo",
-    "funding_status": "APERTO",
-    "id": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche",
-    "issuer": "Fondazione Compagnia di San Paolo",
-    "last_seen": "2026-12-02T23:21:07+00:00",
-    "link_checked_at": "2026-11-30T17:26:39+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opportunity_type": "finanziamento potenziale",
-    "program_id": "sanpaolo-contributi",
-    "programme_objectives_excerpt": "Accrescere capacità di anticipazione, resilienza e innovazione dei territori mediante analisi delle trasformazioni globali.",
-    "project_ideas": [
-      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
-      "Progetti culturali con scuole, teatri, enti locali o altri partner"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 331,
-    "public_id_aliases": [],
-    "relevance": 45,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 3,
-    "requirements_excerpt": "Massimo 110.000 euro e 75% del budget, cofinanziamento minimo 25%, durata fino a 18 mesi e avvio entro 3 mesi dalla delibera; domanda e allegati in inglese via ROL entro 1 marzo 2027 ore 12; atto formale di collaborazione. Competenze scientifiche e territoriali raccomandate, sede operativa nel Nord Ovest preferenziale.",
-    "resolved_url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "reviewed_requirements": [
-      {
-        "category": "partenariato",
-        "excerpt": "Da due a quattro enti eleggibili; accordo formale e capofila in Italia, esclusi atenei, enti pubblici ed enti esteri.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
-      },
-      {
-        "category": "cofinanziamento",
-        "excerpt": "Copertura minima del 25% con risorse proprie, partner o altre fonti.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
-      },
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto di ricerca o anticipazione territoriale con competenze scientifiche e conoscenza del contesto raccomandate.",
-        "source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/"
-      }
-    ],
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con partecipazione territoriale e inclusione (titolo); Possibilità progettuale in partenariato (contenuto della scheda).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "sanpaolo",
-    "source_open_confirmed": true,
-    "source_url": "https://www.compagniadisanpaolo.it/it/cosa-facciamo/contributi/",
-    "status": "aperto (pagina ufficiale)",
-    "status_basis": "Stato aperto esplicito nella scheda ufficiale",
-    "status_evidence": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "summary": "Il bando mira a promuovere la mobilitazione coordinata di competenze multidisciplinari e la costruzione di reti di collaborazione.",
-    "themes": [
-      "formazione e giovani"
-    ],
-    "title": "Bando per l’anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche",
-    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
-    "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
     "adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: Opera+ non appartiene ai soggetti pubblici cui è riservata la candidatura diretta.; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "candidatura_diretta_non_dimostrata",
@@ -1582,6 +850,36 @@
     ],
     "assessment_document_discrepancies": [
       {
+        "field": "requirements_excerpt",
+        "first_excerpt": "• la definizione degli accordi di partenariato e della documentazione progettuale definitiva; Pag 1 di 3",
+        "first_fingerprint": "bf52be430cd13d06699aded3dca2b90116e8911c1490dc6ac6c272ea3a2566bc",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
+        "other_excerpt": "disoccupate in condizione di svantaggio e per persone con disabilità, di cui alla DGR 3 giugno 2024, n. 17-8702. Approvazione seconda finestra temporale e modifica di alcune disposizioni dei Bandi. Vista la Legge regionale 24 novembre 2023, n. 32 “Sistema integrato delle politiche e dei servizi per",
+        "other_fingerprint": "04637e7dc0665dbac06bd62ab4e191efa545214e4ebd34922ccef4e32455313b",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_excerpt": "progettazioni condivise, complete e coerenti con gli obiettivi della misura; ritenuto pertanto opportuno accogliere le richieste formulate dagli enti interessati, al fine di favorire la più ampia partecipazione possibile alla seconda finestra temporale, consentendo la presentazione di progetti maggiormente strutturati e qualitativamente adeguati;",
+        "first_fingerprint": "83aba8017e6eaf7f3335166490343353f3e96818a19e8a7e87557692739cec9a",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
+        "other_excerpt": "4 lettera a) e b) ed articolo 45 comma 1. Approvazione Atto di indirizzo ''Progetti di Pubblica Utilità'' Priorità III, Ob. Specifico h, settore d'intervento 153: Misura 13 (A) - a valere sul PR FSE plus 2021-2027 di cui alle D.G.R. n. 4-5458 del 03/08/2022 e D.G.R. n. 1-7601 del 30 ottobre 2023; Misura 96 (B) - a valere sul ''Fondo Regionale per l'occupazione dei disabili'' di cui alla D.G.R. n. 5-3144 del 30 aprile 2021 e ss.mm.ii.",
+        "other_fingerprint": "c95213b4f5e991e88001254209472908232ac41e313309d081a59420ca1777ad",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "first_excerpt": "potenzialmente beneficiari della misura; rilevato che gli enti interessati hanno rappresentato l’oggettiva difficoltà di completare entro il termine previsto gli adempimenti amministrativi, finanziari e progettuali necessari alla predisposizione delle candidature;",
+        "first_fingerprint": "5ccbbfe6ecb9a0b4eea24a0dd9df588e665af0093501de5982c25b106799072c",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
+        "other_excerpt": "beneficiari a seguito della pubblicazione di appositi bandi; richiamata la determinazione dirigenziale n. 486 del 5 settembre 2024 con la quale sono stati approvati i Bandi e i relativi Manuali di Valutazione per l’attuazione dei Progetti di Pubblica Utilità (PPU); considerato che, a seguito della chiusura della prima finestra temporale per la presentazione dei progetti, si",
+        "other_fingerprint": "ac8bd6b0eebcc65badae5fb874a69ad599913f785061100421f1f0f9d114c7ba",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
         "field": "beneficiaries_excerpt",
         "first_excerpt": "3.DESTINATARI...................................................................................................................................6 4.SOGGETTI BENEFICIARI...................................................................................................................6 4.1 Beneficiario dell’operazione..................................................................................................................................6 4.2 Titolarità effettiva......................................................................................................................................................7",
         "first_fingerprint": "80831f351ce64f782acd7797d9c7efcbb4c874440922936b3b6ff8fa2c8527f5",
@@ -1610,43 +908,10 @@
         "other_fingerprint": "83aba8017e6eaf7f3335166490343353f3e96818a19e8a7e87557692739cec9a",
         "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
         "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "requirements_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "programme_objectives_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf",
-        "status": "testi_diversi_da_verificare"
       }
     ],
     "assessment_document_issues": [
       {
-        "field": "beneficiaries_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
-      },
-      {
-        "field": "requirements_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
-      },
-      {
-        "field": "programme_objectives_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
-      },
-      {
         "field": "requirements_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf"
@@ -1660,6 +925,21 @@
         "field": "beneficiaries_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU.pdf"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
+      },
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026_0.pdf"
       }
     ],
     "assessment_evidence_count": 4,
@@ -1686,11 +966,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-    "deadline_verified_at": "2026-12-02T23:22:13+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
+    "deadline_verified_at": "2026-12-02T23:26:52+00:00",
+    "detail_attempted_at": "2026-12-02T23:26:15+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:22:13+00:00",
+    "detail_checked_at": "2026-12-02T23:26:52+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Opera+ non appartiene ai soggetti pubblici cui è riservata la candidatura diretta.",
     "document_policy_attempted": "c55f79da8c5b87aaa89675fcbaf0ff329b65da35400e93d93c3e9fe5f640348a",
@@ -1862,6 +1142,36 @@
     ],
     "assessment_document_discrepancies": [
       {
+        "field": "requirements_excerpt",
+        "first_excerpt": "• la definizione degli accordi di partenariato e della documentazione progettuale definitiva; Pag 1 di 3",
+        "first_fingerprint": "bf52be430cd13d06699aded3dca2b90116e8911c1490dc6ac6c272ea3a2566bc",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
+        "other_excerpt": "disoccupate in condizione di svantaggio e per persone con disabilità, di cui alla DGR 3 giugno 2024, n. 17-8702. Approvazione seconda finestra temporale e modifica di alcune disposizioni dei Bandi. Vista la Legge regionale 24 novembre 2023, n. 32 “Sistema integrato delle politiche e dei servizi per",
+        "other_fingerprint": "04637e7dc0665dbac06bd62ab4e191efa545214e4ebd34922ccef4e32455313b",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_excerpt": "progettazioni condivise, complete e coerenti con gli obiettivi della misura; ritenuto pertanto opportuno accogliere le richieste formulate dagli enti interessati, al fine di favorire la più ampia partecipazione possibile alla seconda finestra temporale, consentendo la presentazione di progetti maggiormente strutturati e qualitativamente adeguati;",
+        "first_fingerprint": "83aba8017e6eaf7f3335166490343353f3e96818a19e8a7e87557692739cec9a",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
+        "other_excerpt": "4 lettera a) e b) ed articolo 45 comma 1. Approvazione Atto di indirizzo ''Progetti di Pubblica Utilità'' Priorità III, Ob. Specifico h, settore d'intervento 153: Misura 13 (A) - a valere sul PR FSE plus 2021-2027 di cui alle D.G.R. n. 4-5458 del 03/08/2022 e D.G.R. n. 1-7601 del 30 ottobre 2023; Misura 96 (B) - a valere sul ''Fondo Regionale per l'occupazione dei disabili'' di cui alla D.G.R. n. 5-3144 del 30 aprile 2021 e ss.mm.ii.",
+        "other_fingerprint": "c95213b4f5e991e88001254209472908232ac41e313309d081a59420ca1777ad",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "first_excerpt": "potenzialmente beneficiari della misura; rilevato che gli enti interessati hanno rappresentato l’oggettiva difficoltà di completare entro il termine previsto gli adempimenti amministrativi, finanziari e progettuali necessari alla predisposizione delle candidature;",
+        "first_fingerprint": "5ccbbfe6ecb9a0b4eea24a0dd9df588e665af0093501de5982c25b106799072c",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
+        "other_excerpt": "beneficiari a seguito della pubblicazione di appositi bandi; richiamata la determinazione dirigenziale n. 486 del 5 settembre 2024 con la quale sono stati approvati i Bandi e i relativi Manuali di Valutazione per l’attuazione dei Progetti di Pubblica Utilità (PPU); considerato che, a seguito della chiusura della prima finestra temporale per la presentazione dei progetti, si",
+        "other_fingerprint": "ac8bd6b0eebcc65badae5fb874a69ad599913f785061100421f1f0f9d114c7ba",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
         "field": "beneficiaries_excerpt",
         "first_excerpt": "3. DESTINATARI................................................................................................................................................................6 4. SOGGETTI BENEFICIARI.............................................................................................................................................7 4.1 Beneficiario dell’operazione.......................................................................................................................................7 4.2 Titolarità effettiva...................................................................................................................",
         "first_fingerprint": "1a5f905aba0b9b444203e952ce123656982d21299f71b6204626938b74d96a0e",
@@ -1890,43 +1200,10 @@
         "other_fingerprint": "83aba8017e6eaf7f3335166490343353f3e96818a19e8a7e87557692739cec9a",
         "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
         "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "requirements_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "programme_objectives_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf",
-        "status": "testi_diversi_da_verificare"
-      },
-      {
-        "field": "beneficiaries_excerpt",
-        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf",
-        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf",
-        "status": "testi_diversi_da_verificare"
       }
     ],
     "assessment_document_issues": [
       {
-        "field": "beneficiaries_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
-      },
-      {
-        "field": "requirements_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
-      },
-      {
-        "field": "programme_objectives_excerpt",
-        "reason": "testi_diversi_da_verificare",
-        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
-      },
-      {
         "field": "requirements_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf"
@@ -1940,6 +1217,21 @@
         "field": "beneficiaries_excerpt",
         "reason": "testi_diversi_da_verificare",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_460_2026%20-%20DD%202%20sportello%20PPU%20%281%29.pdf"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
+      },
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A15_529_2026%20proroga%20sportello%20PPU%20al%2018122026.pdf"
       }
     ],
     "assessment_evidence_count": 4,
@@ -1966,11 +1258,11 @@
     "closure_confirmed": false,
     "deadline": "2026-12-18",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-    "deadline_verified_at": "2026-12-02T23:22:17+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
+    "deadline_verified_at": "2026-12-02T23:26:53+00:00",
+    "detail_attempted_at": "2026-12-02T23:26:15+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:22:17+00:00",
+    "detail_checked_at": "2026-12-02T23:26:53+00:00",
     "detail_version": 9,
     "direct_application_blocker": "La candidatura diretta è riservata agli enti pubblici individuati; Opera+ è un'associazione culturale privata.",
     "document_policy_attempted": "0353de0e9d2d1fcbaa90571c50cb47fd0710eab1ae9c2c6a97acfdbeb042f3e4",
@@ -2207,11 +1499,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-30",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
-    "deadline_verified_at": "2026-12-02T23:21:57+00:00",
-    "detail_attempted_at": "2026-12-02T23:21:07+00:00",
+    "deadline_verified_at": "2026-12-02T23:26:43+00:00",
+    "detail_attempted_at": "2026-12-02T23:26:15+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-02T23:21:57+00:00",
+    "detail_checked_at": "2026-12-02T23:26:43+00:00",
     "detail_version": 9,
     "direct_application_blocker": "La candidatura è riservata agli enti locali piemontesi indicati, non ad associazioni culturali private.",
     "document_policy_attempted": "57c0303b53137b15334a0cb41009584c999a3fe3091b77b3c87ccdd29a28c149",
@@ -2276,7 +1568,7 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/possesso-responsabile-animali-compagnia-finanziamenti-ai-comuni",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-02T23:21:07+00:00",
+    "last_seen": "2026-12-02T23:26:15+00:00",
     "link_checked_at": "2026-12-02T20:31:22+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
