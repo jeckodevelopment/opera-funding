@@ -329,5 +329,38 @@ class PdfEvidenceMergeTests(unittest.TestCase):
                 a,b=d["passages"]
                 self.assertIsNone(reviewed_passage_comparison(p,d["field"],a,"testo diverso",b,"altro testo"))
 
+    def test_piemonte_exact_passage_decisions(self):
+        from pdf_evidence import document_priorities, reviewed_passage_comparison
+        by_id={p["public_id"]:p for p in document_priorities().values()}
+        for public_id,count in {308:4,307:3,318:3,322:6,323:6,336:2}.items():
+            policy=by_id[public_id]
+            decisions=policy["reviewed_passage_pairs"]
+            self.assertEqual(len(decisions),count)
+            for d in decisions:
+                self.assertEqual(len(d["passages"]),2)
+                self.assertTrue(set(d["passages"]).issubset(policy["comparison_documents"]))
+                self.assertTrue(d["reason"])
+                for digest in d["passages"].values():
+                    self.assertRegex(digest,r"^[0-9a-f]{64}$")
+                a,b=d["passages"]
+                self.assertIsNone(reviewed_passage_comparison(
+                    policy,d["field"],a,"nuovo passaggio",b,"altro passaggio"))
+        self.assertTrue(by_id[336]["outcome_signatures"])
+
+    def test_reviewed_outcome_with_unresolved_diagnostic_is_revisited(self):
+        from pdf_evidence import comparison_document_order
+        a,b,c="https://example.org/a.pdf","https://example.org/b.pdf","https://example.org/outcome.pdf"
+        docs=[{"url":a},{"url":b},{"url":c}]
+        policy={"capture_comparison_passages":True,"comparison_documents":[a,b],
+                "preferred":[a,b],"outcome_signatures":{c:["elenco istanze ammesse","importo progetto"]}}
+        old={"assessment_document_diagnostics":[{"url":c,"status":"nessuna_evidenza_estratta"}]}
+        self.assertEqual([d["url"] for d in comparison_document_order(docs,policy,old)],[a,c,b])
+        self.assertEqual(comparison_document_order(docs[:2],policy,old),docs[:2])
+        old["assessment_document_discrepancies"]=[{"first_source":a,"other_source":b}]
+        self.assertEqual(comparison_document_order(docs,policy,old),docs)
+        old["assessment_document_discrepancies"]=[]
+        old["assessment_document_diagnostics"][0]["status"]="esito_accessorio_verificato"
+        self.assertEqual(comparison_document_order(docs,policy,old),docs)
+
 if __name__ == "__main__":
     unittest.main()
