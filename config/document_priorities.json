@@ -535,5 +535,35 @@
       "https://bandi.regione.piemonte.it/system/files/DD-A22_1497_2026%20-%20Possesso%20responsabile_prenotaz.%20spesa%202026.pdf"
     ],
     "note": "Priorità ai testi operativi e agli atti pertinenti all'edizione; preservare tutte le anomalie pregresse e la scadenza verificata. L'ordine non attesta lettura integrale."
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura/",
+    "public_id": 183,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
+    ],
+    "note": "Testo operativo e documento complementare già allegati. Acquisire coppie esatte, conservare discrepanze finché non riconciliate.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_Buoni-formazione-per-la-cultura_20_042026.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Allegato_A-1.pdf"
+    ]
+  },
+  {
+    "page": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+    "public_id": 331,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf"
+    ],
+    "note": "Testo operativo e documento complementare già allegati. Acquisire coppie esatte, conservare discrepanze finché non riconciliate.",
+    "capture_comparison_passages": true,
+    "comparison_documents": [
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf"
+    ]
   }
 ]
