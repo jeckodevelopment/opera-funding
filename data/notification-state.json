@@ -16,6 +16,7 @@
     "https://www.cittametropolitana.torino.it/sites/default/files/pagina/ra6/documenti/politiche%20giovanili/esito%20avviso%20pubblico%20amare.pdf",
     "https://www.cittametropolitana.torino.it/sites/default/files/pagina/ra6/documenti/politiche%20giovanili/festival%20giovani/avviso%20di%20manifestazione%20di%20interesse%20festival%20giovani.pdf",
     "https://www.cittametropolitana.torino.it/sites/default/files/pagina/ra6/documenti/politiche%20giovanili/guida%20sicura%2026/dd_363_2026%20-%20determina%20approvazione%20avviso.pdf",
+    "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-i-festival-partecipativi-2027",
     "https://www.comune.rivoli.to.it/ocmultibinary/download/5839/124709/5/c8fede5d77292d746efa498315c98a33.pdf/file/avviso%2bcontributi.pdf"
   ],
   "sent_days": {
@@ -23,11 +24,11 @@
     "2026-11-19": 2,
     "2026-11-20": 8,
     "2026-11-24": 2,
-    "2026-12-02": 2
+    "2026-12-02": 4
   },
   "sent_months": {
     "2026-11": 20,
-    "2026-12": 2
+    "2026-12": 4
   },
   "statuses": {
     "https://bandi.comune.torino.it": "ALTRO",
@@ -246,7 +247,7 @@
     "https://www.compagniadisanpaolo.it/it/contributi/la-bella-stagione-2026": "ALTRO",
     "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-06-alleanze-ad-alta-intensita-educativa": "ALTRO",
     "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-medtech": "ALTRO",
-    "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-i-festival-partecipativi-2027": "ALTRO",
+    "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-i-festival-partecipativi-2027": "APERTO",
     "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-nuovi-spazi-di-partecipazione-attiva": "ALTRO",
     "https://www.compagniadisanpaolo.it/it/i-progetti/progetti-di-cambiamento-sistemico": "ALTRO",
     "https://www.compagniadisanpaolo.it/it/i-progetti/progetti-di-sviluppo": "ALTRO",
