@@ -174,7 +174,7 @@ def validate_scan(rows, report, now=None, max_age_minutes=30, pending_rows=None)
     if archive_report is not None:
         reviews=load_archive_reviews(ROOT/"config/archive_catalog_reviews.json")
         if archive_report!=archive_review_summary(rows,reviews):
-            problems.append("Consolidamento archivio non coerente con 39 schede")
+            problems.append("Consolidamento archivio non coerente con il registro corrente")
     audit=report.get("catalog_audit")
     if isinstance(audit,dict):
         if audit.get("records_checked")!=len(rows):
