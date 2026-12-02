@@ -46,8 +46,16 @@ def _open_review_priority(item, now):
     return 1
 
 
+def pending_document_policy(item):
+    from pdf_evidence import document_policy_token
+    token=document_policy_token(item.get("url"))
+    return bool(token and item.get("document_policy_attempted")!=token)
+
+
 def needs_review(item, now=None):
     now=now or datetime.now(timezone.utc)
+    if pending_document_policy(item):
+        return True
     if item.get("detail_version")!=SCHEMA_VERSION or not item.get("detail_checked"):
         return True
     last=_when(item.get("detail_checked_at"))
@@ -198,7 +206,17 @@ def pick_for_review(found, existing, limit, now=None):
         if needs_review(combined,now):
             eligible.append(combined)
     eligible.sort(key=lambda x:queue_key(x,now))
-    return {x["id"] for x in eligible[:limit]}
+    # Reserve up to two ordinary quota slots for newly configured document
+    # priorities, after new and urgent records. Never add requests to the quota.
+    protected=[x for x in eligible if not x.get("_already_indexed")
+               or (queue_key(x,now)[0]==3 and _open_review_priority(x,now)==0)]
+    chosen=protected[:limit]
+    chosen_ids={x["id"] for x in chosen}
+    reserved=[x for x in eligible if x["id"] not in chosen_ids and pending_document_policy(x)]
+    chosen.extend(reserved[:max(0,min(2,limit-len(chosen)))])
+    chosen_ids={x["id"] for x in chosen}
+    chosen.extend([x for x in eligible if x["id"] not in chosen_ids][:max(0,limit-len(chosen))])
+    return {x["id"] for x in chosen}
 
 
 def coverage(rows, sources):

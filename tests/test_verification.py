@@ -256,5 +256,23 @@ class VerificationTests(unittest.TestCase):
         self.assertEqual(report["totals"]["unverified"],1)
         self.assertEqual(report["totals"]["dated_with_source"],1)
         self.assertEqual(report["by_source"]["piemonte"]["total"],2)
+class DocumentPolicyQueueTests(unittest.TestCase):
+    def test_changed_policy_revisits_fresh_records_without_expanding_quota(self):
+        from pdf_evidence import document_priorities,document_policy_token
+        from verification import needs_review,pick_for_review
+        from datetime import datetime,timezone
+        now=datetime(2026,12,2,12,tzinfo=timezone.utc)
+        page=next(iter(document_priorities()))
+        token=document_policy_token(page)
+        record={"id":"policy","url":page,"detail_checked":True,"detail_version":9,
+                "detail_checked_at":now.isoformat(),"detail_attempted_at":now.isoformat(),
+                "funding_status":"CHIUSO","opportunity_type":"finanziamento potenziale"}
+        self.assertTrue(needs_review(record,now))
+        self.assertFalse(needs_review(dict(record,document_policy_attempted=token),now))
+        routine=dict(record,id="routine",url="https://example.org/call",detail_checked_at="2026-11-01T00:00:00+00:00")
+        self.assertEqual(pick_for_review([record,routine],{"policy":record,"routine":routine},1,now),{"policy"})
+        new={"id":"new","url":"https://example.org/new"}
+        self.assertEqual(pick_for_review([record,new],{"policy":record},1,now),{"new"})
+
 if __name__=="__main__":
     unittest.main()

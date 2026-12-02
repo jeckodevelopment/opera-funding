@@ -10,7 +10,7 @@ from status import annotate
 from fit import explain
 from crt_windows import extract_ordinarie_windows
 from detail import extract, DETAIL_SCHEMA_VERSION
-from pdf_evidence import official_pdf_evidence, merge_document_observations
+from pdf_evidence import official_pdf_evidence, merge_document_observations, document_policy_token
 
 def official_alternative_facts(item, source, session, eligible):
     """Try explicitly curated same-host official page variants only when needed."""
@@ -97,6 +97,9 @@ def check_priority(item, source, session, eligible, now, previous=None):
         if details.get("assessment_field_sources"):
             result["assessment_field_sources"]=details["assessment_field_sources"]
         result.update(merge_document_observations(previous,pdf_facts))
+        token=document_policy_token(url)
+        if token:
+            result["document_policy_attempted"]=token
         for k,v in facts.items():
             if v is not None:
                 result[k]=v

@@ -851,5 +851,147 @@
       "Predisporre budget, calendario, documenti e istanza entro il 27 novembre 2026 alle 12:00, solo se il progetto è già concretamente sostenibile."
     ],
     "reviewed_at": "2026-11-20"
+  },
+  {
+    "public_id": 26,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027",
+    "evidence_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La misura finanzia progetti di servizio civile regionale di enti accreditati, non corsi autonomi. Eventuali attività culturali devono inserirsi negli obiettivi sociali previsti e nelle sedi accreditate; l'iscrizione SCU di Opera+ non è documentata.",
+    "programme_objectives_excerpt": "Contrasto delle dipendenze, disagio giovanile, povertà educativa e degrado urbano; attività sociali, ambientali e di turismo sostenibile.",
+    "funded_activities_excerpt": "Progetti di servizio civile di otto mesi e 765 ore, con impiego di giovani volontari nelle sedi accreditate.",
+    "beneficiaries_excerpt": "Enti iscritti all'Albo del servizio civile universale alla pubblicazione del bando, con almeno una sede operativa piemontese.",
+    "requirements_excerpt": "Sede di attuazione accreditata SCU, volontari nel numero autorizzato; progetto presentato tramite Helios e istanza firmata inviata via PEC entro il 16 novembre 2026 alle 12. Restano da verificare le condizioni dell'articolo 8.",
+    "assessment_gaps": [
+      "Verificare iscrizione all'Albo SCU, eventuale ente titolare e sedi accreditate; PDF dell'allegato A non recuperato in questa sessione."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "natura_giuridica",
+        "excerpt": "Iscrizione all'Albo del servizio civile universale alla pubblicazione dell'avviso.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027"
+      },
+      {
+        "category": "territorio",
+        "excerpt": "Almeno una sede operativa in Piemonte; sede di attuazione accreditata.",
+        "source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027",
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027"
+    }
+  },
+  {
+    "public_id": 27,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/sostegno-progetti-favore-dei-minori-vittime-violenza-assistita-azione-5",
+    "evidence_url": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_0.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "L'azione 5 finanzia poli di accompagnamento specializzati per minori vittime di violenza assistita, non progetti culturali generici. I proponenti sono centri antiviolenza iscritti all'albo in accordo con la rete dei servizi; eventuali collaborazioni richiedono un ruolo pertinente esplicitamente ammesso.",
+    "programme_objectives_excerpt": "Sostegno ai minori vittime di violenza assistita attraverso poli territoriali di accompagnamento.",
+    "funded_activities_excerpt": "Interventi specialistici di accompagnamento, in rete con servizi sociali e sanitari, organizzati per quadrante piemontese.",
+    "beneficiaries_excerpt": "Centri antiviolenza iscritti all'albo regionale, in partenariato formale con altri centri, case rifugio, enti socio-assistenziali, ASL e soggetti specializzati.",
+    "requirements_excerpt": "Un partenariato per quadrante; un progetto per capofila sulla stessa azione. Dotazione azione 5: 284.500 euro, massimo 56.900 euro per progetto; cofinanziamento obbligatorio del 20%. Istanza con allegato 5 tramite PEC entro il 17 novembre 2026 alle 12.",
+    "assessment_gaps": [
+      "Verificare eventuale partecipazione nella rete specializzata; il bando completo contiene quattro azioni distinte, non trasferire i requisiti di altre azioni."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "partenariato",
+        "excerpt": "Centri antiviolenza iscritti all'albo in accordo formale con case rifugio e rete socio-sanitaria.",
+        "source": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_0.pdf"
+      },
+      {
+        "category": "cofinanziamento",
+        "excerpt": "Cofinanziamento obbligatorio del 20%, anche tramite valorizzazione di risorse umane, beni e servizi.",
+        "source": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_0.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_0.pdf",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_0.pdf",
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_0.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/Allegato%201%20DD%20n.%201636_A2202C_15.10.026%20Bando%20Piano%20strategico%202026_0.pdf"
+    }
+  },
+  {
+    "public_id": 256,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/formazione-individuale-continua-permanente-2023-2027-avviso-aggiornato",
+    "evidence_url": "https://bandi.regione.piemonte.it/system/files/avviso_aggiornato_seconda_modifica%20%281%29.pdf",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "La misura finanzia corsi professionali tramite agenzie formative accreditate e titolari di corsi inseriti nel catalogo regionale. Non è un contributo diretto per un corso lirico autonomo; l'accreditamento di Opera+ non è documentato.",
+    "programme_objectives_excerpt": "Aggiornamento e riqualificazione professionale individuale mediante un catalogo regionale e buoni formazione.",
+    "funded_activities_excerpt": "Corsi professionali di norma da 16 a 300 ore, con certificazione delle competenze; specifici corsi di qualifica o specializzazione fino a 600 ore.",
+    "beneficiaries_excerpt": "Enti di formazione previsti dalla LR 63/1995, art. 11, lettere a-c, accreditati per la formazione professionale.",
+    "requirements_excerpt": "Accreditamento professionale, registrazione nell'anagrafe degli operatori e ammissione dei corsi nel catalogo regionale prima dell'accesso ai contributi. Avviso consolidato con DD 51 del 9 febbraio 2026; gli sportelli periodici hanno termini distinti.",
+    "assessment_gaps": [
+      "Verificare accreditamento, requisiti professionali dei corsi e FAQ aggiornata. Non confondere validità del catalogo al 2027 con apertura dello sportello."
+    ],
+    "reviewed_requirements": [
+      {
+        "category": "capacita_operativa",
+        "excerpt": "Accreditamento per la formazione professionale e inserimento dei corsi nel catalogo regionale.",
+        "source": "https://bandi.regione.piemonte.it/system/files/avviso_aggiornato_seconda_modifica%20%281%29.pdf"
+      }
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/avviso_aggiornato_seconda_modifica%20%281%29.pdf",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/system/files/avviso_aggiornato_seconda_modifica%20%281%29.pdf",
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/system/files/avviso_aggiornato_seconda_modifica%20%281%29.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/avviso_aggiornato_seconda_modifica%20%281%29.pdf"
+    }
+  },
+  {
+    "public_id": 269,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento",
+    "evidence_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_reason": "Il finanziamento è rivolto ai comuni piemontesi per investimenti strutturali nei mercati rionali, non alle associazioni per attività culturali. Anche se un mercato è gestito da un ente terzo, il comune presenta la domanda.",
+    "programme_objectives_excerpt": "Modernizzazione, ampliamento e riqualificazione dei mercati rionali, inclusi sicurezza, accessibilità ed efficienza energetica.",
+    "funded_activities_excerpt": "Investimenti strutturali nei mercati rionali istituiti e operativi, o nei mercati riconosciuti di valore storico.",
+    "beneficiaries_excerpt": "Comuni piemontesi con mercati rionali che soddisfano i criteri del bando; istanza del comune anche in caso di gestione affidata a terzi.",
+    "requirements_excerpt": "Una sola domanda per comune; mercato presente nella banca dati MERCAP alla data della deliberazione del 27 luglio 2026. Domanda via PEC entro il 28 settembre 2026 alle 9.",
+    "direct_application_blocker": "La domanda è riservata ai Comuni della Regione Piemonte.",
+    "assessment_gaps": [
+      "Conservare nello storico; nessuna candidatura autonoma dell'associazione."
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento",
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento"
+    }
+  },
+  {
+    "public_id": 267,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari",
+    "evidence_url": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari",
+    "reviewed_at": "2026-12-02",
+    "assessment_label": "INFORMATIVA",
+    "assessment_reason": "Procedura di selezione di intermediari bancari per distribuire finanziamenti BEI a imprese, non bando rivolto direttamente a enti culturali.",
+    "programme_objectives_excerpt": "Individuazione di intermediari per il riparto della provvista BEI destinata a prestiti alle imprese piemontesi.",
+    "funded_activities_excerpt": "Erogazione di finanziamenti alle medie imprese e alle imprese a media capitalizzazione, con riserve per investimenti verdi e mobilità.",
+    "beneficiaries_excerpt": "Intermediari bancari autorizzati ad erogare credito al pubblico in Italia.",
+    "requirements_excerpt": "Almeno 30 sportelli in Piemonte, presenti in almeno 6 province inclusa Torino, rating almeno BB- e impegno a cofinanziare la provvista con risorse proprie. Istanza entro il 26 ottobre 2026.",
+    "assessment_gaps": [
+      "Non trattare la selezione degli intermediari come opportunità diretta di finanziamento per Opera+."
+    ],
+    "reviewed_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari",
+      "funded_activities_excerpt": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari",
+      "beneficiaries_excerpt": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari"
+    }
   }
 ]
