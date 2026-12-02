@@ -1,0 +1,74 @@
+[
+  {
+    "public_id": 141,
+    "source_id": "culturatorino",
+    "url": "https://fpct.it/index.php/bandi-e-avvisi/",
+    "category": "indice",
+    "reason": "Indice di bandi e avvisi, non singola procedura.",
+    "evidence_url": "https://fpct.it/bandi-avvisi/",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "public_id": 297,
+    "source_id": "torino",
+    "url": "https://www.comune.torino.it/servizi/istanza-contributo",
+    "category": "servizio",
+    "reason": "Modulo comunale generico di richiesta contributi, non singolo avviso.",
+    "evidence_url": "https://www.comune.torino.it/servizi/istanza-contributo",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "public_id": 300,
+    "source_id": "torino",
+    "url": "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo",
+    "category": "servizio",
+    "reason": "Servizio di presentazione delle istanze della Circoscrizione 8, non nuova edizione.",
+    "evidence_url": "https://decentramento.comune.torino.it/circoscrizione8/servizi/istanza-contributo",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "public_id": 301,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione",
+    "category": "appalto",
+    "reason": "Consultazione di mercato per manutenzione impianti.",
+    "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "public_id": 302,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso",
+    "category": "appalto",
+    "reason": "Manifestazione di interesse per lavori idraulici sul Sesia.",
+    "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "public_id": 303,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune",
+    "category": "appalto",
+    "reason": "Affidamento di lavori sul torrente Elvo.",
+    "evidence_url": "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "public_id": 309,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti",
+    "category": "nomina",
+    "reason": "Selezione di otto componenti dell'Osservatorio.",
+    "evidence_url": "https://bandi.regione.piemonte.it/nomine/osservatorio-regionale-lascolto-contrasto-allabbandono-sociale-nomina-otto-componenti",
+    "reviewed_at": "2026-12-02"
+  },
+  {
+    "public_id": 337,
+    "source_id": "piemonte",
+    "url": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
+    "category": "nomina",
+    "reason": "Nomina di un componente del consiglio di amministrazione SCR.",
+    "evidence_url": "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-9-2026-societa-committenza-piemonte-spa-scr-spa-1-componente-consiglio",
+    "reviewed_at": "2026-12-02"
+  }
+]

@@ -430,5 +430,34 @@
       "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/02/DM-25-ottobre-2021-FUS-2022-2024-e-modifiche-al-DM-27-luglio-2017.pdf"
     ],
     "note": "Pagina normativa MiC: dare precedenza al decreto del triennio 2025-2027 e al precedente triennio. Contenuto del decreto non verificato in questa sessione; mantenere gli errori dei PDF storici."
+  },
+  {
+    "page": "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
+    "public_id": 278,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/_21744/AVVISO_CONTRIBUTI_2027_0.pdf"
+    ],
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione."
+  },
+  {
+    "page": "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
+    "public_id": 298,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/Avviso.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4817/LINEE_GUIDA_2027.pdf"
+    ],
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione."
+  },
+  {
+    "page": "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
+    "public_id": 311,
+    "reviewed_at": "2026-12-02",
+    "preferred": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/AVVISO_PUBBLICO_LINEE_GUIDA_2027-signed.pdf",
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4834/DELCI3-81-2026-ALL._1_LINEE_GUIDA_2027.pdf"
+    ],
+    "note": "Avviso operativo consultato e, ove indicato, linee guida culturali. Conservare le precedenti diagnostiche; non superare il gate di ammissione mediante la sola revisione."
   }
 ]
