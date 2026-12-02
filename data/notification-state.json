@@ -1,6 +1,7 @@
 {
   "alerted_ids": [
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-individuazione-soggetti-idonei-alle-direzioni-ssr",
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026",
     "https://bandi.regione.piemonte.it/gare-appalto/avviso-gara-lassegnazione-affitto-fondi-rustici-buttigliera-alta-rosta-to",
     "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
@@ -21,10 +22,12 @@
     "2026-11-18": 8,
     "2026-11-19": 2,
     "2026-11-20": 8,
-    "2026-11-24": 2
+    "2026-11-24": 2,
+    "2026-12-02": 2
   },
   "sent_months": {
-    "2026-11": 20
+    "2026-11": 20,
+    "2026-12": 2
   },
   "statuses": {
     "https://bandi.comune.torino.it": "ALTRO",
@@ -56,7 +59,7 @@
     "https://bandi.regione.piemonte.it/concorsi-incarichi-stage/concorso-pubblico-assunzioni-tempo-indeterminato-area-istruttori-bando-n-227-istruttore-tecnico": "ALTRO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti": "ALTRO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/aiuti-allo-spettacolo-dal-vivo": "ALTRO",
-    "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026": "ALTRO",
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026": "APERTO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026": "APERTO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-educazione-alla-cittadinanza-globale-sostenibilita-solidarieta-internazionale-anno-2026": "ALTRO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-dei-santuari-animali": "ALTRO",
