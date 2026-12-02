@@ -104,7 +104,7 @@ def catalog_quality(rows):
             "total_diagnostics":sum(len(x["issues"]) for x in document_cases),
             "reasons":dict(sorted(reasons.items())),
             "review_classes":dict(sorted(review_classes.items())),
-            "by_state":dict(sorted(Counter(x["funding_status"] for x in document_cases).items())),
+            "by_state":dict(sorted(Counter(x["funding_status"] or "NON SPECIFICATO" for x in document_cases).items())),
             "by_review_scope":dict(sorted(Counter(x["review_scope"] for x in document_cases).items())),
             "cases":document_cases,
         },

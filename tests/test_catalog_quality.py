@@ -73,6 +73,8 @@ class CatalogQualityTests(unittest.TestCase):
         result=catalog_quality(rows)["document_issues"]
         self.assertEqual(result["total_records"],3)
         self.assertEqual(result["total_diagnostics"],3)
+        self.assertEqual(result["by_state"],{"CHIUSO":1,"NON SPECIFICATO":2})
+        self.assertIsNone(next(x for x in result["cases"] if x["public_id"]==3)["funding_status"])
         self.assertEqual(result["by_review_scope"],{
             "opportunita_potenziale":1,"avviso_non_finanziario_revisionato":1,
             "avviso_non_finanziario_da_rivedere":1})
