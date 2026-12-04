@@ -1,1 +1,334 @@
-[]
+[
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "evidenza_mancante:funded_activities_excerpt",
+      "documenti_con_anomalie"
+    ],
+    "amount": "€ 17.600.000,00 (da verificare)",
+    "amount_kind": "dotazione finanziaria",
+    "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
+    "assessment_checked_at": "2026-12-04T06:18:53+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": [
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A17-909-2026%20%281%29.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/Graduatoria%20cereali%20SRD13%20B%202025.%20DD%20942%2002.10.2026.pdf"
+      }
+    ],
+    "assessment_document_discrepancies": [
+      {
+        "field": "programme_objectives_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A17-909-2026%20%281%29.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/Graduatoria%20cereali%20SRD13%20B%202025.%20DD%20942%2002.10.2026.pdf",
+        "status": "testi_diversi_da_verificare"
+      }
+    ],
+    "assessment_document_issues": [
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/Graduatoria%20cereali%20SRD13%20B%202025.%20DD%20942%2002.10.2026.pdf"
+      }
+    ],
+    "assessment_evidence_count": 3,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD-A17-909-2026%20%281%29.pdf",
+    "assessment_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A17-909-2026%20%281%29.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A17-909-2026%20%281%29.pdf"
+    },
+    "assessment_gaps": [
+      "Attività finanziabili non documentate."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Attività finanziabili"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Dalla documentazione consultata emergono: educazione, scuole e giovani. La tipologia della procedura non è ancora accertata.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD-A17-909-2026%20%281%29.pdf",
+    "beneficiaries_excerpt": "Rivolto a Imprese e liberi professionisti Risorse FEASR/PSR/CSR Esito D.D. n. 909 del 28.09.2026 - Approvazione graduatoria settore produttivo “Altri prodotti” Documento PDF - 121.18 KB D.D. n. 942 del 02.10.2026 - Approvazione graduatoria settore produttivo “Cereali, r",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": "2026-04-16",
+    "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
+    "deadline_verified_at": "2026-12-04T06:19:23+00:00",
+    "detail_attempted_at": "2026-12-04T06:18:53+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-04T06:19:23+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025"
+      },
+      {
+        "label": "D.D. n. 909 del 28.09.2026 - Approvazione graduatoria settore produttivo “Altri prodotti”",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A17-909-2026%20%281%29.pdf"
+      },
+      {
+        "label": "D.D. n. 942 del 02.10.2026 - Approvazione graduatoria settore produttivo “Cereali, riso, p",
+        "url": "https://bandi.regione.piemonte.it/system/files/Graduatoria%20cereali%20SRD13%20B%202025.%20DD%20942%2002.10.2026.pdf"
+      },
+      {
+        "label": "D.D. n. 1082 del 10.11.2026 - Approvazione graduatoria corretta settore produttivo “Latte ",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A17_1082_2026%20-%20graduatoria%20corretta%20latte.pdf"
+      },
+      {
+        "label": "D.D. n. 1159 del 01.12.2026 - Approvazione graduatoria settore produttivo “Ortofrutta”",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A17_1159_2026.graduatoria.ortofrutta.pdf"
+      },
+      {
+        "label": "D.D. n. 235 del 06.03.2026 - Proroga di presentazione domande di sostegno",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A17-235-2026.proroga.pdf"
+      },
+      {
+        "label": "D.D. n. 393 del 10.04.2026 - Proroga di presentazione domande di sostegno",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A17_393_2026%20-%20File%20primario%20-%20DD-A17-393-2026.pdf"
+      },
+      {
+        "label": "FAQ SRD13 - Bando 2025",
+        "url": "https://bandi.regione.piemonte.it/system/files/FAQ%20SRD13%20bando%202025.pdf"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "La cifra indicata può essere la dotazione complessiva, non il contributo ottenibile dal singolo progetto",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://bandi.regione.piemonte.it/system/files/DD-A17-909-2026%20%281%29.pdf"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-04T06:18:53+00:00",
+    "funded_activities_excerpt": null,
+    "funder_id": "piemonte",
+    "funding_status": "CHIUSO",
+    "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
+    "issuer": "Regione Piemonte",
+    "last_seen": "2026-12-04T06:18:53+00:00",
+    "link_checked_at": "2026-12-04T06:18:53+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "opening_date": "2026-01-08",
+    "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
+    "opportunity_type": "non classificato",
+    "program_id": "regione-bandi",
+    "programme_objectives_excerpt": "PRIORITA' A PARITA' DI PUNTEGGIO DOMANDE DI SOSTEGNO IDONEE E FINANZIABILI 1 20231154483 385.018,00 154.007,20 23,33 2,92 13",
+    "project_ideas": [
+      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 338,
+    "public_id_aliases": [],
+    "relevance": 45,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": "sostegno, dei requisiti previsti e della validità tecnico-economica dell’iniziativa. 3. L’istruttoria di ammissione ai fini dell’approvazione delle domande idonee e finanziabili avverrà a seguito di acquisizione d’ufficio di documentazione amministrativa ed a seguito di presentazione, da parte del beneficiario entro i termini che saranno indicati in apposita comunicazione, della documentazione integrativa",
+    "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo).",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "piemonte",
+    "source_open_confirmed": false,
+    "source_url": "https://bandi.regione.piemonte.it/",
+    "status": "chiuso",
+    "status_basis": "scadenza trascorsa",
+    "summary": "L’intervento sostiene investimenti che riguardano la trasformazione e la commercializzazione dei prodotti agricoli di cui all'allegato I del TFUE ad eccezione dei prodotti della pesca.L’intervento è dedicato alle imprese che trasformano materie prime acquistat",
+    "themes": [
+      "formazione e giovani"
+    ],
+    "title": "Per saperne di più su CSR 2023-2027. Investimenti per la trasformazione e commercializzazione dei prodotti agricoli (SRD13) - Bando 2025",
+    "type_reason": "Informazioni insufficienti per determinare la tipologia",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "stato_candidatura_non_verificato",
+      "evidenza_mancante:programme_objectives_excerpt",
+      "evidenza_mancante:funded_activities_excerpt",
+      "evidenza_mancante:requirements_excerpt"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari",
+    "assessment_checked_at": "2026-12-04T06:18:53+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": null,
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [],
+    "assessment_evidence_count": 1,
+    "assessment_evidence_source": null,
+    "assessment_field_sources": null,
+    "assessment_gaps": [
+      "Attività finanziabili non documentate.",
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Finalità del programma",
+      "Attività finanziabili",
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Nelle evidenze disponibili non emergono attività finanziabili compatibili con i possibili progetti culturali ed educativi di Opera+.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+    "beneficiaries_excerpt": "beneficiari FUS  (2) Domande on line. Accedi  (1) News e avvisi sui contributi FNSV  (491) Archivio Notizie Contributi FUS  (41) Vademecum e F.A.Q.  (12) Direzione  (75) Bandi di Gara e Concorsi  (14) Compiti istituzionali  (1) Info e URP  (10) Faq  (6) Organizzazione e",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": null,
+    "detail_attempted_at": "2026-12-04T06:18:53+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-04T06:20:44+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/"
+      },
+      {
+        "label": "Bando Accessibilità",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-accessibilita/"
+      },
+      {
+        "label": "Bando DM 107/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-107-2021/"
+      },
+      {
+        "label": "Bando DM 236/2022",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-236-2022/"
+      },
+      {
+        "label": "Bando DM 354/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-354-2021/"
+      },
+      {
+        "label": "Bando DM 363/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-363-2021/"
+      },
+      {
+        "label": "Bando DM 369/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-369-2021/"
+      },
+      {
+        "label": "Bando DM 381/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-381-2021/"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-04T06:18:53+00:00",
+    "funded_activities_excerpt": null,
+    "funding_status": "DA VERIFICARE",
+    "id": "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo",
+    "issuer": "Ministero della Cultura",
+    "last_seen": "2026-12-04T06:18:53+00:00",
+    "link_checked_at": "2026-12-04T06:18:53+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "opportunity_type": "finanziamento potenziale",
+    "programme_objectives_excerpt": null,
+    "project_ideas": [
+      "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 340,
+    "public_id_aliases": [],
+    "relevance": 20,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Coerenza con attività culturali e spettacolo dal vivo (titolo).",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "mic",
+    "source_open_confirmed": false,
+    "source_url": "https://spettacolo.cultura.gov.it/",
+    "status": "non verificato",
+    "status_basis": "stato non confermato",
+    "themes": [],
+    "title": "Bando TEATRO URBANO, SOCIALE e DI STRADA / 2027 – Apertura della modulistica online per la presentazione delle domande di contributo",
+    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
+    "url": "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+    "verified": false
+  }
+]

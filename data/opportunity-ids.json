@@ -39,6 +39,7 @@
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-dei-santuari-animali": 333,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026": 307,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-produttivi-agricoli-competitivita-aziende-agricole-rivolto-agli": 20,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025": 338,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-pagamento-compensativo-zone-forestali-natura-2000-src02-bando-campagna-2026": 21,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-reti-antigrandine-srd06-intervento-121-bando-2026": 22,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026": 318,
@@ -60,6 +61,7 @@
     "https://bandi.regione.piemonte.it/crowdfunding": 28,
     "https://bandi.regione.piemonte.it/gare-appalto/avviso-consultazione-preliminare-mercato-verifica-infungibilita-inerente-al-servizio-gestione": 301,
     "https://bandi.regione.piemonte.it/gare-appalto/avviso-gara-lassegnazione-affitto-fondi-rustici-buttigliera-alta-rosta-to": 270,
+    "https://bandi.regione.piemonte.it/gare-appalto/avviso-indagine-mercato-affidamento-servizio-igiene-ambientale-pulizia-esterni-intorno-al": 339,
     "https://bandi.regione.piemonte.it/gare-appalto/lavori-interventi-sistemazione-idraulica-fiume-sesia-frazione-quare-comune-campertogno-vc-avviso": 302,
     "https://bandi.regione.piemonte.it/gare-appalto/lavori-ripristino-difesa-spondale-movimentazione-materiale-lapideo-sul-torrente-elvo-nel-comune": 303,
     "https://bandi.regione.piemonte.it/nomine/avviso-nomina-n-4-2026-agenzia-accoglienza-promozione-turistica-locale-turismo-torino-provincia-scrl": 253,
@@ -236,11 +238,13 @@
     "https://spettacolo.cultura.gov.it/bando-per-la-promozione-della-musica-jazz-attivazione-della-modulistica-online-per-la-presentazione-dei-consuntivi-2026": 164,
     "https://spettacolo.cultura.gov.it/bando-per-laccessibilita-di-artiste-i-con-disabilita-allo-spettacolo-dal-vivo-2027-assegnazione-dei-contributi": 335,
     "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2026-assegnazione-dei-contributi": 165,
+    "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo": 340,
     "https://spettacolo.cultura.gov.it/category/attivita/attivita-musica/contributi-musica": 166,
     "https://spettacolo.cultura.gov.it/category/contributi-extra-fus": 167,
     "https://spettacolo.cultura.gov.it/category/contributi-fus/news-avvisi-contributi-fus": 168,
     "https://spettacolo.cultura.gov.it/contributi-extra-fus": 169,
     "https://spettacolo.cultura.gov.it/contributi-fnsv-fondo-nazionale-per-lo-spettacolo-dal-vivo": 170,
+    "https://spettacolo.cultura.gov.it/fnsv-2026-circo-e-spettacolo-viaggiante-acquisto-di-nuove-attrazioni-impianti-macchinari-attrezzature-e-beni-strumentali-assegnazione-dei-contributi": 341,
     "https://spettacolo.cultura.gov.it/fnsv-triennio-2025-2027-anno-2026-assegnazione-contributi-ambito-teatro": 171,
     "https://spettacolo.cultura.gov.it/fnsv-triennio-2025-2027-anno-2026-assegnazione-contributi-danza": 172,
     "https://spettacolo.cultura.gov.it/news-avvisi-contributi-fus": 173,
@@ -338,6 +342,6 @@
     "https://www.fondazionecrt.it/vivomeglio-dalla-poesia-alleconomia-circolare-al-via-117-progetti-per-linclusione": 250,
     "https://www.regione.piemonte.it/web/bandi-per-enti-locali": 251
   },
-  "next_id": 338,
+  "next_id": 342,
   "version": 1
 }
