@@ -37,6 +37,8 @@
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-educazione-alla-cittadinanza-globale-sostenibilita-solidarieta-internazionale-anno-2026": 299,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte": 321,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-dei-santuari-animali": 333,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026": 342,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico": 343,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026": 307,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-produttivi-agricoli-competitivita-aziende-agricole-rivolto-agli": 20,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025": 338,
@@ -56,6 +58,7 @@
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0": 322,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita": 323,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-strategici-rilevanza-regionale-missione-b-7": 281,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici": 344,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/sostegno-progetti-bilinguismo-italiano-lis-2026-2027": 273,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/sostegno-progetti-favore-dei-minori-vittime-violenza-assistita-azione-5": 27,
     "https://bandi.regione.piemonte.it/crowdfunding": 28,
@@ -342,6 +345,6 @@
     "https://www.fondazionecrt.it/vivomeglio-dalla-poesia-alleconomia-circolare-al-via-117-progetti-per-linclusione": 250,
     "https://www.regione.piemonte.it/web/bandi-per-enti-locali": 251
   },
-  "next_id": 342,
+  "next_id": 345,
   "version": 1
 }

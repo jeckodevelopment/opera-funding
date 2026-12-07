@@ -26,7 +26,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-04T06:18:53+00:00",
+    "assessment_checked_at": "2026-12-07T17:29:48+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -86,11 +86,11 @@
     "closure_confirmed": false,
     "deadline": "2026-04-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
-    "deadline_verified_at": "2026-12-04T06:19:23+00:00",
-    "detail_attempted_at": "2026-12-04T06:18:53+00:00",
+    "deadline_verified_at": "2026-12-07T17:31:45+00:00",
+    "detail_attempted_at": "2026-12-07T17:29:48+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-04T06:19:23+00:00",
+    "detail_checked_at": "2026-12-07T17:31:45+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -214,10 +214,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-04T06:18:53+00:00",
+    "assessment_checked_at": "2026-12-07T17:29:48+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 1,
     "assessment_evidence_source": null,
@@ -241,10 +241,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-04T06:18:53+00:00",
+    "detail_attempted_at": "2026-12-07T17:29:48+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-04T06:20:44+00:00",
+    "detail_checked_at": "2026-12-07T17:33:39+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -297,7 +297,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo",
     "issuer": "Ministero della Cultura",
-    "last_seen": "2026-12-04T06:18:53+00:00",
+    "last_seen": "2026-12-07T17:29:48+00:00",
     "link_checked_at": "2026-12-04T06:18:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -329,6 +329,506 @@
     "title": "Bando TEATRO URBANO, SOCIALE e DI STRADA / 2027 – Apertura della modulistica online per la presentazione delle domande di contributo",
     "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
     "url": "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "evidenza_mancante:funded_activities_excerpt",
+      "evidenza_mancante:requirements_excerpt",
+      "documenti_con_anomalie"
+    ],
+    "amount": "€ 199.000,00 (da verificare)",
+    "amount_kind": "dotazione finanziaria",
+    "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, contenuto della scheda",
+    "assessment_checked_at": "2026-12-07T17:29:48+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": [
+      {
+        "status": "documento_troppo_grande",
+        "url": "https://bandi.regione.piemonte.it/system/files/A2001D_730_20261204%20ConsBL26.pdf"
+      },
+      {
+        "status": "nessuna_evidenza_estratta",
+        "url": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20istanze%20finanziate%20della%20determinazione%20dirigenziale%20730%20del%2004dic2026.pdf"
+      }
+    ],
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [
+      {
+        "reason": "documento_troppo_grande",
+        "source": "https://bandi.regione.piemonte.it/system/files/A2001D_730_20261204%20ConsBL26.pdf"
+      },
+      {
+        "reason": "nessuna_evidenza_estratta",
+        "source": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20istanze%20finanziate%20della%20determinazione%20dirigenziale%20730%20del%2004dic2026.pdf"
+      }
+    ],
+    "assessment_evidence_count": 2,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "assessment_field_sources": null,
+    "assessment_gaps": [
+      "Attività finanziabili non documentate.",
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Attività finanziabili",
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Dalla documentazione consultata emergono: promozione e accesso alla cultura, comunità, inclusione e partecipazione, produzione audiovisiva e digitale.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "beneficiaries_excerpt": "Rivolto a Enti pubblici Terzo settore Risorse Risorse regionali Esito Determinazione dirigenziale 730/A2001D/2026 del 04/12/2026 Documento PDF - 7.56 MB Approvazione della graduatoria, assegnazione dei contributi e dinieghi motivati Istanze finanziate Documento PDF - 10",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": "2026-10-05",
+    "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "deadline_verified_at": "2026-12-07T17:31:02+00:00",
+    "detail_attempted_at": "2026-12-07T17:29:48+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-07T17:31:02+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico"
+      },
+      {
+        "label": "Determinazione dirigenziale 730/A2001D/2026 del 04/12/2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/A2001D_730_20261204%20ConsBL26.pdf"
+      },
+      {
+        "label": "Istanze finanziate",
+        "url": "https://bandi.regione.piemonte.it/system/files/Allegato%20B%20istanze%20finanziate%20della%20determinazione%20dirigenziale%20730%20del%2004dic2026.pdf"
+      },
+      {
+        "label": "Determinazione dirigenziale 424/A2001D/2026 del 03/09/2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A20-424-2026.pdf"
+      },
+      {
+        "label": "Testo dell'avviso pubblico",
+        "url": "https://bandi.regione.piemonte.it/system/files/Avviso%20ConsBL%20Allegato%201_1.pdf"
+      },
+      {
+        "label": "Regole di compilazione della domanda telematica",
+        "url": "https://bandi.regione.piemonte.it/system/files/Regole%20di%20compilazione_Conservazione%20Beni%20Librari%202026_V03.pdf"
+      },
+      {
+        "label": "Vademecum per richiesta di autorizzazione alla Soprintendenza",
+        "url": "https://bandi.regione.piemonte.it/system/files/Vademecum_Autorizzazione_Soprintendenza_1.pdf"
+      },
+      {
+        "label": "Determinazione dirigenziale 75/A2000C/2026 del 19/02/2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD_75_2026_8.pdf"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "La cifra indicata può essere la dotazione complessiva, non il contributo ottenibile dal singolo progetto",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-07T17:29:48+00:00",
+    "funded_activities_excerpt": null,
+    "funder_id": "piemonte",
+    "funding_status": "CHIUSO",
+    "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "issuer": "Regione Piemonte",
+    "last_seen": "2026-12-07T17:29:48+00:00",
+    "link_checked_at": "2026-12-07T17:29:48+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "opening_date": "2026-09-10",
+    "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "opportunity_type": "finanziamento potenziale",
+    "program_id": "regione-bandi",
+    "programme_objectives_excerpt": "Obiettivo prioritario dell'avviso è contribuire al sostegno degli enti pubblici e privati piemontesi che intendano realizzare interventi di conservazione, catalogazione e digitalizzazione del patrimonio bibliografico di interesse culturale.",
+    "project_ideas": [
+      "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
+      "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 343,
+    "public_id_aliases": [],
+    "relevance": 95,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Coerenza con accesso e promozione della cultura (titolo); Coerenza con contenuti culturali digitali (titolo).",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "piemonte",
+    "source_open_confirmed": false,
+    "source_url": "https://bandi.regione.piemonte.it/",
+    "status": "chiuso",
+    "status_basis": "scadenza trascorsa",
+    "summary": "Obiettivo prioritario dell'avviso è contribuire al sostegno degli enti pubblici e privati piemontesi che intendano realizzare interventi di conservazione, catalogazione e digitalizzazione del patrimonio bibliografico di interesse culturale.Interventi ammessi a",
+    "themes": [
+      "cultura e spettacolo",
+      "innovazione e contenuti digitali",
+      "accessibilità e partecipazione"
+    ],
+    "title": "Per saperne di più su Contributo 2026 per interventi di conservazione, catalogazione e digitalizzazione del patrimonio bibliografico di interesse culturale Enti privati e pubblici",
+    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "evidenza_mancante:funded_activities_excerpt",
+      "documenti_con_anomalie"
+    ],
+    "amount": "€ 4.713.002,09 (da verificare)",
+    "amount_kind": "dotazione finanziaria",
+    "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
+    "assessment_checked_at": "2026-12-07T17:29:48+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": [
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf"
+      },
+      {
+        "status": "nessuna_evidenza_estratta",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10-545-2026.pdf"
+      }
+    ],
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [
+      {
+        "reason": "nessuna_evidenza_estratta",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A10-545-2026.pdf"
+      }
+    ],
+    "assessment_evidence_count": 3,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf",
+    "assessment_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf"
+    },
+    "assessment_gaps": [
+      "Attività finanziabili non documentate."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Attività finanziabili"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf",
+    "beneficiaries_excerpt": "Rivolto a Enti pubblici Risorse Risorse statali Risorse regionali Esito Graduatoria contributi gestione associata - anno 2026 Documento PDF - 132.31 KB Con la D.D. n. 590 del 04/12/2026 è stata approvata la graduatoria delle Unioni di comuni idonee all’assegnazione dei",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": "2026-11-22",
+    "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
+    "deadline_verified_at": "2026-12-07T17:31:12+00:00",
+    "detail_attempted_at": "2026-12-07T17:29:48+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-07T17:31:12+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026"
+      },
+      {
+        "label": "Graduatoria contributi gestione associata - anno 2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf"
+      },
+      {
+        "label": "Determina di approvazione Bando",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10-545-2026.pdf"
+      },
+      {
+        "label": "Allegato 1 al Bando",
+        "url": "https://bandi.regione.piemonte.it/system/files/ALLEGATO1-BANDO_2026.pdf"
+      },
+      {
+        "label": "Moduli Bando 2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/Moduli%20Bando%202026_0.zip"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "La cifra indicata può essere la dotazione complessiva, non il contributo ottenibile dal singolo progetto",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-07T17:29:48+00:00",
+    "funded_activities_excerpt": null,
+    "funder_id": "piemonte",
+    "funding_status": "CHIUSO",
+    "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
+    "issuer": "Regione Piemonte",
+    "last_seen": "2026-12-07T17:29:48+00:00",
+    "link_checked_at": "2026-12-07T17:29:48+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "opening_date": "2026-11-06",
+    "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
+    "opportunity_type": "finanziamento potenziale",
+    "program_id": "regione-bandi",
+    "programme_objectives_excerpt": "di procedere con il presente provvedimento, per le finalità e motivazioni indicate in premessa, all’approvazione della graduatoria delle Unioni di Comuni idonee all’assegnazione del contributo a sostegno della gestione associata delle funzioni fondamentali comunali, in conto anno 2026, di cui all’Allegato A) del presente provvedimento, che di questo costituisce parte integrante e sostanziale, in osservanza ai criteri",
+    "project_ideas": [],
+    "project_potential": "valutazione al censimento",
+    "public_id": 342,
+    "public_id_aliases": [],
+    "relevance": 20,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": "• Unione Montana Dora Baltea poiché la domanda non soddisfa le condizioni di cui al Capitolo 3) del Bando, secondo cui destinatarie dei contributi sono le Unioni inserite nella Carta delle Forme associative del Piemonte, Sedicesimo Stralcio; • Unione dei Comuni Comunità Collinare della Serra poiché la domanda non soddisfa le condizioni di cui",
+    "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "piemonte",
+    "source_open_confirmed": false,
+    "source_url": "https://bandi.regione.piemonte.it/",
+    "status": "chiuso",
+    "status_basis": "scadenza trascorsa",
+    "summary": "E' stato approvato, con la D.D. 6 novembre n. 545, il Bando per la presentazione delle domande finalizzate ad ottenere i contributi in conto anno 2026, a sostegno della gestione associata di funzioni fondamentali comunali delle Unioni di Comuni inserite nelle ",
+    "themes": [],
+    "title": "Per saperne di più su Contributi a sostegno della gestione associata di funzioni fondamentali comunali - Anno 2026",
+    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "evidenza_mancante:funded_activities_excerpt",
+      "documenti_con_anomalie"
+    ],
+    "amount": "€ 102.371,44 (da verificare)",
+    "amount_kind": "dotazione finanziaria",
+    "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
+    "assessment_checked_at": "2026-12-07T17:29:48+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": [
+      {
+        "fields": [
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD%201173%20del%2003.12.26%20COMPLETA_1.pdf"
+      },
+      {
+        "status": "nessuna_evidenza_estratta",
+        "url": "https://bandi.regione.piemonte.it/system/files/Graduatoria%20definitiva%20per%20sito_0.pdf"
+      }
+    ],
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [
+      {
+        "reason": "nessuna_evidenza_estratta",
+        "source": "https://bandi.regione.piemonte.it/system/files/Graduatoria%20definitiva%20per%20sito_0.pdf"
+      }
+    ],
+    "assessment_evidence_count": 3,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD%201173%20del%2003.12.26%20COMPLETA_1.pdf",
+    "assessment_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD%201173%20del%2003.12.26%20COMPLETA_1.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD%201173%20del%2003.12.26%20COMPLETA_1.pdf"
+    },
+    "assessment_gaps": [
+      "Attività finanziabili non documentate."
+    ],
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Attività finanziabili"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Nelle evidenze disponibili non emergono attività finanziabili compatibili con i possibili progetti culturali ed educativi di Opera+. La tipologia della procedura non è ancora accertata.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD%201173%20del%2003.12.26%20COMPLETA_1.pdf",
+    "beneficiaries_excerpt": "Rivolto a Imprese e liberi professionisti Risorse Risorse regionali Esito Graduatoria con approvazione scorrimento della graduatoria d.d. 1173 del 3 dicembre 2026 Documento PDF - 183.61 KB Graduatoria definitiva con scorrimento Documento PDF - 66.5 KB Graduatoria defini",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": "2026-03-30",
+    "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
+    "deadline_verified_at": "2026-12-07T17:31:17+00:00",
+    "detail_attempted_at": "2026-12-07T17:29:48+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-07T17:31:17+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici"
+      },
+      {
+        "label": "Graduatoria con approvazione scorrimento della graduatoria d.d. 1173 del 3 dicembre 2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD%201173%20del%2003.12.26%20COMPLETA_1.pdf"
+      },
+      {
+        "label": "Graduatoria definitiva con scorrimento",
+        "url": "https://bandi.regione.piemonte.it/system/files/Graduatoria%20definitiva%20per%20sito_0.pdf"
+      },
+      {
+        "label": "Graduatoria definitiva di ammissione domande di sostegno d.d. 883 del 21 settembre 2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD%20883%20del%2021.09.26.pdf"
+      },
+      {
+        "label": "Graduatoria bando d.d. n. 600 del 12 giugno 2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A17_600_2026%20-%20File%20primario%20-%20DD-A17-600-2026.pdf"
+      },
+      {
+        "label": "Graduatoria bando d.d. n. 533 del 21 maggio 2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD%20533%20del%2021.05.26%20Graduatoria%20Bando%20macchine.pdf"
+      },
+      {
+        "label": "Determinazione di proroga istruttoria domande di sostegno",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD%20798%20del%2006.08.26_1_0.pdf"
+      },
+      {
+        "label": "Determinazione di approvazione del bando",
+        "url": "https://bandi.regione.piemonte.it/system/files/dda1710001191_10400.pdf"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "La cifra indicata può essere la dotazione complessiva, non il contributo ottenibile dal singolo progetto",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://bandi.regione.piemonte.it/system/files/DD%201173%20del%2003.12.26%20COMPLETA_1.pdf"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-07T17:29:48+00:00",
+    "funded_activities_excerpt": null,
+    "funder_id": "piemonte",
+    "funding_status": "CHIUSO",
+    "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
+    "issuer": "Regione Piemonte",
+    "last_seen": "2026-12-07T17:29:48+00:00",
+    "link_checked_at": "2026-12-07T17:29:48+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "opening_date": "2025-12-19",
+    "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
+    "opportunity_type": "non classificato",
+    "program_id": "regione-bandi",
+    "programme_objectives_excerpt": "merito delle domande ordinate per punteggio e, in caso di parità, secondo i criteri di priorità accessoria, distinguendo tra domande con copertura finanziaria e domande senza copertura finanziaria; vista la determinazione dirigenziale n. 600 del 12 giugno 2026, con la quale è stata rettificata la graduatoria delle domande ammissibili approvata con la Determinazione dirigenziale n. 533 del 21 maggio 2026;",
+    "project_ideas": [],
+    "project_potential": "valutazione al censimento",
+    "public_id": 344,
+    "public_id_aliases": [],
+    "relevance": 20,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": "- da atto che gli aiuti sono conformi alle condizioni del Regolamento (UE) n. 2831/2023, sono considerati aiuti che non soddisfano tutti i criteri di cui all’articolo 107, paragrafo 1, del Trattato e sono pertanto esentati dall’obbligo di notifica di cui all’articolo 108, paragrafo 3, tenuto conto che l’importo complessivo degli aiuti in regime “de minimis” concessi da uno Stato membro a un’impresa unica non supera euro 300.000,00",
+    "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "piemonte",
+    "source_open_confirmed": false,
+    "source_url": "https://bandi.regione.piemonte.it/",
+    "status": "chiuso",
+    "status_basis": "scadenza trascorsa",
+    "summary": "La D.G.R. 2-1897 del 1° dicembre 2025, in applicazione della LR 20/2022 prevede la predisposizione, ai sensi degli artt. 4 e 7 della legge regionale 15 dicembre 2022 n. 20, del presente programma di finanziamento finalizzato alla concessione di contributi per ",
+    "themes": [],
+    "title": "Per saperne di più su Ristrutturazione e ammodernamento dei siti e degli impianti di produzione, macchinari e strumenti per birrifici artigianali Bando 2025",
+    "type_reason": "Informazioni insufficienti per determinare la tipologia",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
     "verified": false
   }
 ]
