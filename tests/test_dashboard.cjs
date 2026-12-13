@@ -6,7 +6,7 @@ const context={
  document:{getElementById:()=>({addEventListener(){}}),querySelectorAll:()=>[]},
  URL,Date,console,window:{addEventListener(){}}
 };
-vm.runInNewContext(src+"\nglobalThis.exposed={state,dateLabel,sortRows,sourceHealth,opportunitySummary,safeUrl,PAGE_SIZE,statusLabel,updateStateCounts,reviewSignals,changeBadge,evaluationData,opportunityRequirementFacts,opportunityUrl,requestedOpportunity,findOpportunity,readWatchlist,isFollowed,cleanWorkflow,assessmentLabel,adequacyLevel,adequacyLabel,makeAdequacy,requirementChecklist,isRolling,matchesCatalogStatus};",context);
+vm.runInNewContext(src+"\nglobalThis.exposed={adequacyPercent,projectDimensions,state,dateLabel,sortRows,sourceHealth,opportunitySummary,safeUrl,PAGE_SIZE,statusLabel,updateStateCounts,reviewSignals,changeBadge,evaluationData,opportunityRequirementFacts,opportunityUrl,requestedOpportunity,findOpportunity,readWatchlist,isFollowed,cleanWorkflow,assessmentLabel,adequacyLevel,adequacyLabel,makeAdequacy,requirementChecklist,isRolling,matchesCatalogStatus};",context);
 const {state,dateLabel,sortRows,sourceHealth,opportunitySummary,safeUrl,PAGE_SIZE,statusLabel,updateStateCounts,reviewSignals,changeBadge,evaluationData,opportunityRequirementFacts,opportunityUrl,requestedOpportunity,findOpportunity,readWatchlist,isFollowed,cleanWorkflow,assessmentLabel,adequacyLevel,adequacyLabel,makeAdequacy,requirementChecklist,isRolling,matchesCatalogStatus}=context.exposed;
 assert.equal(PAGE_SIZE,12);
 const sportello={opportunity_type:"finanziamento potenziale",rolling_confirmed:true,
@@ -326,3 +326,6 @@ assert.doesNotMatch(printableSource,/Elementi utilizzati:/);
 assert.doesNotMatch(printableSource,/d\.methodology|d\.coverage|d\.basis/);
 assert.match(printableSource,/d\.adequacyReason/);
 assert.match(printableSource,/print-disclaimer/);
+
+assert.equal(context.exposed.adequacyPercent({project_affinity:[{id:'atlas',label:'Atlas',score:95},{id:'education',label:'Corsi',score:20}]}),95);
+assert.match(html,/id="dimension"/);

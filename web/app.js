@@ -178,6 +178,8 @@ function adequacyLevel(o){
 }
 function adequacyLabel(o){return ["INFORMATIVA","BASSA","MEDIA","ALTA"][adequacyLevel(o)];}
 function adequacyPercent(o){
+ const dimensions=projectDimensions(o);
+ if(dimensions.length)return Math.max(...dimensions.map(d=>d.score));
  const level=adequacyLevel(o);
  if(level===0)return 0;
  const value=Number(o.adequacy_score ?? o.relevance);
@@ -185,6 +187,28 @@ function adequacyPercent(o){
  const bands={1:[1,39],2:[40,74],3:[75,100]};
  const [minimum,maximum]=bands[level];
  return Math.round(minimum+(maximum-minimum)*fraction);
+}
+function projectDimensions(o){
+ return Array.isArray(o.project_affinity)?o.project_affinity.filter(d=>d&&typeof d.id==="string"&&typeof d.label==="string"&&Number.isInteger(d.score)&&d.score>=0&&d.score<=100):[];
+}
+function projectAffinitySection(o){
+ const dimensions=projectDimensions(o);
+ if(!dimensions.length)return null;
+ const section=el("section",undefined,"dialog-section");
+ section.append(el("h3","Adeguatezza per ambito progettuale"));
+ for(const d of dimensions){
+  const item=el("div",undefined,"adequacy");
+  const heading=el("div",undefined,"adequacy-heading");
+  heading.append(el("span",d.label,"adequacy-label"),el("strong",d.score+"%","adequacy-value"));
+  const track=el("div",undefined,"adequacy-track");
+  track.style.setProperty("--adequacy-percent",d.score+"%");
+  track.setAttribute("role","progressbar");track.setAttribute("aria-label",d.label);track.setAttribute("aria-valuemin","0");track.setAttribute("aria-valuemax","100");track.setAttribute("aria-valuenow",String(d.score));
+  const fill=el("div",undefined,"adequacy-fill");fill.style.width=d.score+"%";track.append(fill);
+  item.append(heading,track,el("p",String(d.basis||"Evidenze da verificare")));section.append(item);
+ }
+ section.append(el("p","Il valore complessivo è il massimo dei cinque punteggi. Affinità tematica, non probabilità di finanziamento o ammissibilità."));
+ if(o.project_affinity_review_needed)section.append(el("p","La precedente revisione individuale richiede un riesame alla luce del nuovo perimetro."));
+ return section;
 }
 function affinityRank(o){return adequacyPercent(o);}
 function makeAdequacy(o){
@@ -229,15 +253,16 @@ function sortRows(rows,order){
  return rows;
 }
 function filteredRows(){
- const term=$("search").value.trim().toLocaleLowerCase("it"),stateFilter=$("status").value,issuer=$("issuer").value,kind=$("kind").value,minimum=Number($("level").value);
+ const term=$("search").value.trim().toLocaleLowerCase("it"),stateFilter=$("status").value,issuer=$("issuer").value,kind=$("kind").value,minimum=Number($("level").value),dimension=$("dimension").value;
  return sortRows(all.filter(o=>{
   if(!matchesCatalogStatus(o,stateFilter))return false;
   if(kind==="funding"&&!["finanziamento potenziale","call progettuale da verificare"].includes(o.opportunity_type))return false;
   if(kind&&kind!=="funding"&&kind!==o.opportunity_type)return false;
   if(issuer&&issuer!==o.issuer)return false;
   if(affinityRank(o)<minimum)return false;
+  if(dimension&&!projectDimensions(o).some(d=>d.id===dimension&&d.score>=40))return false;
   if(!term)return true;
-  return [o.title,o.issuer,o.beneficiaries_excerpt,...(o.themes||[])].filter(Boolean).join(" ").toLocaleLowerCase("it").includes(term);
+  return [o.title,o.issuer,o.beneficiaries_excerpt,...(o.themes||[]),...projectDimensions(o).filter(d=>d.score>=40).map(d=>d.label)].filter(Boolean).join(" ").toLocaleLowerCase("it").includes(term);
  }),$("sort").value);
 }
 function opportunitySummary(o){
@@ -646,6 +671,7 @@ function renderOpportunity(o){
  addLink(actions,"Apri il bando ufficiale ↗",o.link_status==="non disponibile"?o.source_url:(o.resolved_url||o.url),"detail-official-link");
  actions.append(followButton(o));
  content.append(evidenceSection(o));
+ const projectAffinity=projectAffinitySection(o);if(projectAffinity)content.append(projectAffinity);
 
  const information=el("section",undefined,"dialog-section detail-information");
  information.append(el("h3","Informazioni sul bando"));
@@ -937,11 +963,11 @@ async function init(){
   $("source-incidents").textContent="Il report dell’ultima scansione non è disponibile.";
  }finally{if(sequence===loadSequence){button.disabled=false;button.textContent="Aggiorna ↻";}}
 }
-for(const id of ["search","issuer","kind","level"])$(id).addEventListener(id==="search"?"input":"change",resetPagination);
+for(const id of ["search","issuer","kind","level","dimension"])$(id).addEventListener(id==="search"?"input":"change",resetPagination);
 for(const node of document.querySelectorAll(".quick-tab"))node.addEventListener("click",()=>{$("status").value=node.dataset.value;syncControls();resetPagination();});
 for(const node of document.querySelectorAll(".sort-button"))node.addEventListener("click",()=>{$("sort").value=node.dataset.sort;syncControls();resetPagination();});
 $("reset").addEventListener("click",()=>{
- $("search").value="";$("issuer").value="";$("kind").value="";$("level").value="0";$("status").value="aperto";$("sort").value="deadline";
+ $("search").value="";$("issuer").value="";$("kind").value="";$("level").value="0";$("dimension").value="";$("status").value="aperto";$("sort").value="deadline";
  syncControls();resetPagination();
 });
 $("more").addEventListener("click",()=>{visibleCount+=PAGE_SIZE;render();});

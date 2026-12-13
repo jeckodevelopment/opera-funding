@@ -345,3 +345,6 @@ La vista iniziale e il reset dei filtri selezionano sempre **Aperte**. La vista 
 ## Riconciliazione completa del catalogo
 
 L'audit giornaliero conta tutte le schede e genera una coda di revisione documentale delle opportunità APERTE che presentano lacune nelle evidenze o verifiche di ammissibilità dell'associazione ancora pendenti. L'audit non inventa informazioni mancanti né elimina opportunità storiche. I controlli di integrità garantiscono che una fonte ritirata non mantenga una precedente apertura come valida. Il file `config/retired_sources.json` documenta le fonti rimosse dalla scansione automatica.
+
+## Modello multidimensionale Opera+ (13 dicembre 2026)
+La specifica [PROJECT_AFFINITY.md](PROJECT_AFFINITY.md) sostituisce le precedenti regole di presentazione del punteggio complessivo: massimo dei cinque ambiti, dettaglio solo nella scheda, nessuna media. Le regole di verifica delle fonti e dell'ammissibilità restano in vigore.

@@ -42,7 +42,7 @@ def make_message(items):
     subject=f"Opera+ Funding — {count} {'nuova opportunità' if count==1 else 'nuove opportunità'}"
     intro=(f"Abbiamo individuato {count} "
            f"{'nuova opportunità' if count==1 else 'nuove opportunità'} "
-           "potenzialmente interessanti per i progetti culturali e formativi di Opera+.")
+           "potenzialmente interessanti per i progetti culturali, editoriali, digitali e associativi di Opera+.")
     entries=[]
     plain=[intro,""]
     for item in shown:
@@ -62,7 +62,10 @@ def make_message(items):
         funding=str(item.get("funding_status") or "DA VERIFICARE").upper()
         if funding not in ("APERTO","IN ARRIVO","DA VERIFICARE"):
             funding="DA VERIFICARE"
-        adequacy_html=escape("Adeguatezza "+adequacy)
+        dimensions=[d for d in item.get("project_affinity",[]) if isinstance(d,dict) and isinstance(d.get("score"),int) and d["score"]>=40]
+        areas=", ".join(str(d.get("label") or "") for d in sorted(dimensions,key=lambda d:-d["score"]))
+        maximum=item.get("project_affinity_max")
+        adequacy_html=escape("Adeguatezza "+adequacy+(f" · {maximum}%" if isinstance(maximum,int) else "")+(" · "+areas if areas else ""))
         funding_html=escape(funding)
         # An unavailable summary is better omitted than fabricated.
         summary=str(item.get("summary") or "").strip()
@@ -100,6 +103,10 @@ def make_message(items):
         plain.append(f"  Scheda: {_detail_link(item)}")
         plain.append(f"  Ente: {item.get('issuer') or item.get('source_name') or 'Da verificare'}")
         plain.append(f"  Stato: {funding} | Adeguatezza: {adequacy}")
+        if areas:
+            plain.append("  Ambiti: "+areas)
+        if isinstance(maximum,int):
+            plain.append(f"  Adeguatezza complessiva: {maximum}%")
         plain.append(f"  Scadenza: {deadline}")
         plain.append(f"  Fonte: {_safe_https(item.get('url'))}")
         plain.append("")

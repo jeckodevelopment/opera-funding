@@ -7,6 +7,9 @@ THEMES = [
     (r"formazion|education|educazion|learning|student|scuol|giovan|youth", 25, "formazione e giovani"),
     (r"digit|innova|video|audiovis|media|podcast", 20, "innovazione e contenuti digitali"),
     (r"accessibil|inclusio|partecip|comunit|pubblic|audience", 20, "accessibilità e partecipazione"),
+    (r"editoria|giornalis|journalis|publishing|magazine|rivist", 25, "editoria e informazione"),
+    (r"catalogazion|database|banche dat|open data|data space|patrimon|heritage", 25, "patrimonio e dati culturali"),
+    (r"capacity building|volontari|terzo settore|non.?profit|associazion|crediti cloud|cloud credits", 20, "sviluppo associativo"),
 ]
 # Category is distinct from relevance: people/job calls can be culturally relevant, yet not fund projects.
 NON_GRANT = re.compile(

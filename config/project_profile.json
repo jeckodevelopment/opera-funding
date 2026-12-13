@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "organization": "Opera+",
+  "dimensions": [
+    {
+      "id": "education",
+      "label": "Corsi e formazione",
+      "description": "Corsi sulla lirica, didattica, e-learning, educazione musicale e permanente",
+      "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+      "strong": [
+        "formazion",
+        "educazion",
+        "didattic",
+        "e.learning",
+        "education",
+        "learning",
+        "laborator",
+        "masterclass",
+        "workshop",
+        "scuol",
+        "school",
+        "lifelong"
+      ],
+      "weak": [
+        "giovan",
+        "youth",
+        "student",
+        "competenze"
+      ]
+    },
+    {
+      "id": "magazine",
+      "label": "Opera+ Magazine",
+      "description": "Editoria e informazione culturale digitale, articoli, interviste, approfondimenti, recensioni e multimedia",
+      "idea": "Produzione e diffusione di contenuti editoriali sulla lirica, nel rispetto dei requisiti editoriali del bando.",
+      "strong": [
+        "editoria",
+        "editorial",
+        "giornalis",
+        "journalis",
+        "publishing",
+        "periodic[io]",
+        "rivist",
+        "magazine",
+        "informazione culturale",
+        "cultural media",
+        "podcast",
+        "contenuti multimediali"
+      ],
+      "weak": [
+        "audiovis",
+        "multimedia",
+        "media literacy",
+        "comunicazione culturale"
+      ]
+    },
+    {
+      "id": "atlas",
+      "label": "Opera+ Atlas",
+      "description": "Catalogazione delle recite operistiche, dati culturali, accesso digitale al patrimonio e scoperta dell'offerta",
+      "idea": "Catalogazione e valorizzazione digitale dell'offerta operistica e accesso ai dati culturali.",
+      "strong": [
+        "digitalizzazion.{0,50}patrimon",
+        "patrimon.{0,50}digital",
+        "digital.{0,50}heritage",
+        "heritage.{0,50}digital",
+        "catalogazion",
+        "catalogu?ing",
+        "banche dat",
+        "database",
+        "open data",
+        "data space",
+        "dati cultural",
+        "archiv[io] digital",
+        "digital archiv",
+        "turismo culturale",
+        "cultural tourism",
+        "interoperabil"
+      ],
+      "weak": [
+        "patrimon",
+        "heritage",
+        "archiv",
+        "bibliotec",
+        "muse",
+        "digital",
+        "geolocalizz"
+      ]
+    },
+    {
+      "id": "outreach",
+      "label": "Promozione culturale",
+      "description": "Divulgazione, audience development, accessibilità, partecipazione, inclusione e collaborazioni culturali",
+      "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+      "strong": [
+        "audience development",
+        "sviluppo de[il ]+pubblic",
+        "accesso alla cultura",
+        "accessibilit.{0,30}cultur",
+        "partecipazion.{0,30}cultur",
+        "divulgazion",
+        "promozion.{0,30}cultur",
+        "valorizzazion.{0,30}cultur",
+        "musica",
+        "music",
+        "opera liric",
+        "liric",
+        "spettacol",
+        "teatr",
+        "festival",
+        "performing arts"
+      ],
+      "weak": [
+        "cultur",
+        "heritage",
+        "patrimon",
+        "artist",
+        "audience",
+        "partecip",
+        "inclus",
+        "comunit"
+      ]
+    },
+    {
+      "id": "organization",
+      "label": "Sviluppo associativo",
+      "description": "Sostenibilità, volontari, capacità organizzativa, infrastrutture, attrezzature, servizi e contributi in natura",
+      "idea": "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
+      "strong": [
+        "capacity building",
+        "rafforzamento organizzativ",
+        "consolidamento organizzativ",
+        "sviluppo organizzativ",
+        "digitalizzazion.{0,50}(?:terzo settore|non profit|associazion|ets)",
+        "digital.{0,50}(?:non.?profit|civil society|charit)",
+        "formazion.{0,30}volontar",
+        "volunteer training",
+        "attività ordinarie",
+        "spese di funzionamento",
+        "operating grant",
+        "core funding",
+        "crediti cloud",
+        "cloud credits",
+        "donazioni software",
+        "software donations",
+        "dotazioni informatiche",
+        "attrezzature informatiche",
+        "contributi in natura",
+        "in.kind support"
+      ],
+      "weak": [
+        "volontari",
+        "non.?profit",
+        "terzo settore",
+        "associazion",
+        "innovazion",
+        "digital",
+        "sostenibilit"
+      ]
+    }
+  ]
+}
