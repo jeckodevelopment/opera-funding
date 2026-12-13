@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
-  "cases": [
+  "reviews": [
     {
       "public_id": 190,
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-i-festival-partecipativi-2027/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-i-festival-partecipativi-2027/",
         "funded_activities_excerpt": "Festival con più attività coordinate in luoghi e periodi definiti, frequentemente in spazi pubblici e non convenzionali.",
         "programme_objectives_excerpt": "Sostegno a festival partecipativi radicati nei territori, attenti a nuovi pubblici e alla costruzione collettiva dell'esperienza culturale.",
         "beneficiaries_excerpt": "Enti in possesso dei requisiti delle Linee applicative del Regolamento della Fondazione; sono finanziabili esclusivamente festival già realizzati almeno una volta negli ultimi due anni, non prime edizioni.",
@@ -15,21 +17,23 @@
         "assessment_reason": "Le Linee guida 2027 ammettono solo festival che siano stati realizzati almeno una volta negli ultimi due anni ed escludono le prime edizioni. Opera+ dichiara nessuna attività pregressa: non risulta quindi candidabile come soggetto proponente con un proprio nuovo festival nell'edizione 2027. L'opportunità rimane censita per eventuali future edizioni o progetti con un festival già esistente, verificando i ruoli consentiti."
       },
       "scores": {
-        "education": 15,
-        "magazine": 20,
+        "education": 25,
+        "magazine": 10,
         "atlas": 10,
-        "outreach": 90,
-        "organization": 10
+        "outreach": 85,
+        "organization": 20
       },
-      "reason": "Festival partecipativi: alta affinità con la promozione lirica, ma prime edizioni escluse; eventuale collaborazione con festival esistente, senza presumere ruoli ammessi."
+      "reason": "Festival partecipativi: forte coerenza con la promozione lirica in collaborazione con un festival esistente; prima edizione esclusa, nessuna ammissibilità diretta."
     },
     {
       "public_id": 113,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-AUDFILMEDU",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-AUDFILMEDU",
         "funded_activities_excerpt": "Iniziative transfrontaliere di alfabetizzazione cinematografica, eventi e strategie di audience development rivolte a film europei; rimborso tipico al 70% dei costi ammissibili.",
         "programme_objectives_excerpt": "Aumentare la conoscenza del cinema e delle opere audiovisive europee, sviluppare il pubblico soprattutto giovanile e rafforzare la cooperazione paneuropea nella film education.",
         "beneficiaries_excerpt": "Entità giuridiche pubbliche o private stabilite nei paesi Creative Europe ammessi; consentiti candidati singoli o consorzi, secondo il bando.",
@@ -39,19 +43,21 @@
       "scores": {
         "education": 20,
         "magazine": 25,
-        "atlas": 5,
+        "atlas": 10,
         "outreach": 20,
         "organization": 0
       },
-      "reason": "Obiettivo specifico cinema europeo, non divulgazione lirica; eventuale progetto cinematografico specialistico non documentato."
+      "reason": "Alfabetizzazione cinematografica e film europei: né la formazione lirica né il Magazine ordinario costituiscono film education."
     },
     {
       "public_id": 18,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/aiuti-allo-spettacolo-dal-vivo",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/aiuti-allo-spettacolo-dal-vivo",
         "funded_activities_excerpt": "Realizzazione o riqualificazione di strutture aperte al pubblico, ammodernamento di impianti e dotazioni tecnologiche per operatori dello spettacolo dal vivo.",
         "programme_objectives_excerpt": "Competitività di micro, piccole e medie imprese operanti nella produzione di spettacolo dal vivo in Piemonte.",
         "beneficiaries_excerpt": "Micro, piccole e medie imprese operanti nello spettacolo dal vivo, con unità locale sita e operativa in Piemonte e requisiti specifici di impresa previsti dal bando.",
@@ -61,19 +67,21 @@
       "scores": {
         "education": 0,
         "magazine": 0,
-        "atlas": 10,
-        "outreach": 25,
-        "organization": 20
+        "atlas": 15,
+        "outreach": 35,
+        "organization": 25
       },
-      "reason": "Investimenti in spazi e impianti di imprese di spettacolo, non divulgazione o infrastruttura informatica associativa."
+      "reason": "Investimenti in spazi e impianti dello spettacolo, non portale o progetti divulgativi; beneficiari imprenditoriali."
     },
     {
       "public_id": 32,
       "source_id": "eucreative",
       "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
         "funded_activities_excerpt": "Diaria, viaggio e integrazioni per artisti e professionisti culturali che realizzano il progetto all'estero.",
         "programme_objectives_excerpt": "Mobilità per realizzare un progetto artistico o culturale in un altro paese di Europa Creativa, con partner internazionale.",
         "beneficiaries_excerpt": "Artisti e professionisti della cultura maggiorenni, candidati come individui o gruppi fino a cinque persone.",
@@ -81,21 +89,23 @@
         "assessment_reason": "La misura sovvenziona la mobilità transfrontaliera di singoli artisti e professionisti culturali, o gruppi fino a cinque persone. Non è un finanziamento diretto all'associazione Opera+; potrebbe interessare eventualmente i suoi singoli collaboratori artistici."
       },
       "scores": {
-        "education": 10,
-        "magazine": 10,
-        "atlas": 0,
-        "outreach": 30,
+        "education": 15,
+        "magazine": 20,
+        "atlas": 10,
+        "outreach": 45,
         "organization": 0
       },
-      "reason": "Mobilità individuale di professionisti, possibile interesse per singoli collaboratori, non progetto finanziato dell'associazione."
+      "reason": "Mobilità individuale per un eventuale collaboratore culturale; non sostegno diretto all’associazione."
     },
     {
       "public_id": 180,
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-la-promozione-della-salute-mentale-delle-giovani-generazioni/",
         "funded_activities_excerpt": "Progetti integrati di durata biennale, con azioni di partecipazione, sensibilizzazione e prevenzione, supporti personalizzati e collaborazione tra servizi.",
         "programme_objectives_excerpt": "Prevenzione del disagio mentale giovanile, contrasto allo stigma, partecipazione dei giovani e rafforzamento dei servizi territoriali.",
         "beneficiaries_excerpt": "Enti ammissibili alla Fondazione con sede operativa in Piemonte o Liguria, in partenariati con almeno due ETS esperti in salute mentale e l'ASL competente.",
@@ -104,20 +114,22 @@
       },
       "scores": {
         "education": 20,
-        "magazine": 10,
+        "magazine": 15,
         "atlas": 0,
-        "outreach": 30,
-        "organization": 0
+        "outreach": 35,
+        "organization": 10
       },
-      "reason": "Salute mentale giovanile, cultura solo accessoria in un intervento specialistico."
+      "reason": "Salute mentale giovanile: attività culturale soltanto come componente di un intervento specialistico."
     },
     {
       "public_id": 331,
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
         "funded_activities_excerpt": "Analisi di scenario, ricerca policy-oriented, mappe di rischio, raccomandazioni e formazione o divulgazione legate ai risultati; spese ordinarie escluse.",
         "programme_objectives_excerpt": "Accrescere capacità di anticipazione, resilienza e innovazione dei territori mediante analisi delle trasformazioni globali.",
         "beneficiaries_excerpt": "Partenariati di 2–4 enti non profit ammissibili, italiani o esteri; capofila in Italia, non ateneo, ente pubblico o ente estero.",
@@ -125,21 +137,23 @@
         "assessment_reason": "La divulgazione è prevista come parte di ricerca e previsione strategica, ma non basta un corso di opera o una piattaforma culturale autonoma; eventuale ruolo da verificare in rete scientifica."
       },
       "scores": {
-        "education": 10,
-        "magazine": 15,
-        "atlas": 20,
-        "outreach": 15,
-        "organization": 10
+        "education": 15,
+        "magazine": 25,
+        "atlas": 30,
+        "outreach": 25,
+        "organization": 20
       },
-      "reason": "Ricerca previsionale e policy territoriale: competenze scientifiche e partenariato specifici; mappe e divulgazione sono strumenti accessori."
+      "reason": "Ricerca strategica geopolitica e tecnologica: eventuale divulgazione o dati solo funzionali alla ricerca, non Atlas autonomo."
     },
     {
       "public_id": 176,
       "source_id": "volto",
       "url": "https://volontariatotorino.it/bandi/educazione-alla-cittadinanza-globale-per-la-sostenibilita-e-la-solidarieta-internazionale-bando-2026/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-educazione-alla-cittadinanza-globale-sostenibilita-solidarieta-internazionale-anno-2026",
         "funded_activities_excerpt": "Percorsi didattici in scuole ed enti formativi, attività di educazione non formale, sensibilizzazione su Agenda 2030, solidarietà e sostenibilità, realizzate insieme all'Autorità Locale co-proponente.",
         "programme_objectives_excerpt": "Educazione alla Cittadinanza Globale e Agenda 2030; rafforzamento delle reti tra autorità locali, OSC e istituti scolastici nella comunità educante piemontese.",
         "beneficiaries_excerpt": "Le domande possono essere presentate esclusivamente come capofila da OSC con sede legale/operativa in Piemonte da almeno 3 anni e specifica esperienza ECG negli ultimi 3 anni, secondo le categorie ammesse (incluse associazioni senza fini di lucro iscritte al RUNTS). Una OSC può partecipare come capofila o partner a una sola proposta.",
@@ -147,21 +161,23 @@
         "assessment_reason": "Il bando 2026 per ECG riguarda reti fra OSC e autorità locali; Opera+ è costituita da aprile 2026, priva di tre anni di presenza ed esperienza ECG e con iscrizione RUNTS in corso. Pertanto non può candidarsi direttamente come capofila. Il testo consente OSC come partner, ma non prova che una nuova associazione non iscritta al RUNTS sia ammessa in quel ruolo: partner/capofila e condizioni da confermare prima di considerare una candidatura."
       },
       "scores": {
-        "education": 35,
-        "magazine": 15,
-        "atlas": 5,
+        "education": 45,
+        "magazine": 20,
+        "atlas": 10,
         "outreach": 35,
-        "organization": 5
+        "organization": 10
       },
-      "reason": "Educazione alla cittadinanza globale su sostenibilità e solidarietà, eventuale progetto specifico con OSC e autorità locale; non corsi ordinari."
+      "reason": "Educazione alla cittadinanza globale: percorso interculturale ipotizzabile con OSC e autorità locale; non semplice corso lirico."
     },
     {
       "public_id": 283,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2021-JOURPART",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://ec14-20.europacriativa.eu/calls/callsandresult/152",
         "funded_activities_excerpt": "Reti di professionisti, sperimentazione di modelli economici e formati giornalistici, sviluppo di competenze e distribuzione delle notizie.",
         "programme_objectives_excerpt": "Rafforzare sostenibilità economica, innovazione e cooperazione del giornalismo professionale.",
         "beneficiaries_excerpt": "Organizzazioni operanti nell'ecosistema dei media informativi, in partenariati transnazionali.",
@@ -170,20 +186,22 @@
       },
       "scores": {
         "education": 15,
-        "magazine": 65,
+        "magazine": 60,
         "atlas": 10,
         "outreach": 15,
-        "organization": 40
+        "organization": 30
       },
-      "reason": "Modelli e cooperazione giornalistica: possibile linea futura per Magazine, requisiti professionali, transnazionali e di partenariato da verificare."
+      "reason": "Partenariati giornalistici: rilevanza concreta per il Magazine se sviluppa giornalismo professionale e reti ammesse; non editoria culturale generica."
     },
     {
       "public_id": 307,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026",
         "funded_activities_excerpt": "Avvio e sviluppo di una nuova conduzione agricola secondo gli investimenti indicati nel piano aziendale.",
         "programme_objectives_excerpt": "Sostegno al primo insediamento di giovani a capo di aziende agricole nel quadro del CSR.",
         "beneficiaries_excerpt": "Giovani agricoltori fino a 40 anni al primo insediamento come capo azienda.",
@@ -197,15 +215,17 @@
         "outreach": 0,
         "organization": 0
       },
-      "reason": "Insediamento agricolo, estraneo alla missione."
+      "reason": "Insediamento agricolo estraneo a tutti gli ambiti."
     },
     {
       "public_id": 256,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/formazione-individuale-continua-permanente-2023-2027-avviso-aggiornato",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://bandi.regione.piemonte.it/system/files/avviso_aggiornato_seconda_modifica%20%281%29.pdf",
         "funded_activities_excerpt": "Corsi professionali di norma da 16 a 300 ore, con certificazione delle competenze; specifici corsi di qualifica o specializzazione fino a 600 ore.",
         "programme_objectives_excerpt": "Aggiornamento e riqualificazione professionale individuale mediante un catalogo regionale e buoni formazione.",
         "beneficiaries_excerpt": "Enti di formazione previsti dalla LR 63/1995, art. 11, lettere a-c, accreditati per la formazione professionale.",
@@ -213,21 +233,23 @@
         "assessment_reason": "La misura finanzia corsi professionali tramite agenzie formative accreditate e titolari di corsi inseriti nel catalogo regionale. Non è un contributo diretto per un corso lirico autonomo; l'accreditamento di Opera+ non è documentato."
       },
       "scores": {
-        "education": 30,
+        "education": 35,
         "magazine": 0,
         "atlas": 0,
-        "outreach": 5,
-        "organization": 10
+        "outreach": 10,
+        "organization": 20
       },
-      "reason": "Formazione professionale certificata tramite enti accreditati, non corsi lirici autonomi."
+      "reason": "Formazione professionale accreditata: possibile percorso specialistico, non corso libero; condizioni da verificare."
     },
     {
       "public_id": 308,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-n-18-25-giugno-2008-interventi-sostegno-stampa-informazione-periodica-locale-bando-2026",
         "funded_activities_excerpt": "Costi di carta per periodici, abbonamenti ad agenzie di stampa locale, hosting annuale e ottimizzazione mobile per testate online (queste ultime due fino al 50% della spesa).",
         "programme_objectives_excerpt": "Sostenere lo sviluppo delle imprese editoriali locali, periodiche e online.",
         "beneficiaries_excerpt": "Imprese, cooperative e associazioni editoriali con sede legale e attività produttiva piemontese.",
@@ -236,20 +258,22 @@
       },
       "scores": {
         "education": 0,
-        "magazine": 90,
+        "magazine": 85,
         "atlas": 0,
-        "outreach": 10,
-        "organization": 30
+        "outreach": 20,
+        "organization": 25
       },
-      "reason": "Sostegno specifico a testate periodiche online, hosting e mobile; alta affinità Magazine, requisiti editoriali e occupazionali distinti e non dimostrati."
+      "reason": "Costi di hosting, ottimizzazione mobile e stampa periodica: forte affinità con Magazine, subordinata ai requisiti di testata locale, editoriali e occupazionali."
     },
     {
       "public_id": 64,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2026-EU-HERITAGE-LABEL",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-18",
+        "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2026/call-fiche_crea-cult-2026-eu-heritage-label_en.pdf",
         "funded_activities_excerpt": "Coordinamento della rete EHL, comunicazione, formazione dei siti, supporto multilingue, collaborazione transfrontaliera e sovvenzioni a terzi destinate ai siti.",
         "programme_objectives_excerpt": "Rafforzare la comunità di pratica, la cooperazione e la visibilità europea dei siti European Heritage Label per il periodo 2026-2029.",
         "beneficiaries_excerpt": "Persone giuridiche stabilite nei paesi Europa Creativa; candidatura singola oppure consorzio di almeno due soggetti indipendenti di paesi ammissibili.",
@@ -257,21 +281,23 @@
         "assessment_reason": "Il finanziamento riguarda la gestione paneuropea della rete di siti riconosciuti European Heritage Label, inclusi coordinamento, promozione, formazione dei siti e cascading grants. Non finanzia genericamente videolezioni musicali di una associazione non appartenente alla rete; possibile interesse soltanto come eventuale fornitore di contenuti a un progetto vincitore."
       },
       "scores": {
-        "education": 15,
-        "magazine": 10,
-        "atlas": 45,
-        "outreach": 45,
+        "education": 20,
+        "magazine": 15,
+        "atlas": 30,
+        "outreach": 25,
         "organization": 10
       },
-      "reason": "Rete di siti European Heritage Label, possibile contributo dati e contenuti con partner riconosciuti, non gestione autonoma della rete."
+      "reason": "Coordinamento dei siti riconosciuti European Heritage Label: Atlas non è la rete EHL, possibile collaborazione accessoria soltanto."
     },
     {
       "public_id": 276,
       "source_id": "volto",
       "url": "https://volontariatotorino.it/bandi/bando-comunale-per-la-concessione-di-contributi-economici-alle-associazioni-per-attivita-e-progetti-di-inclusione-sociale-anno-2026/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://comune.nichelino.to.it/wp-content/uploads/sites/169/2026/10/BANDO-COMUNALE-2026.pdf",
         "funded_activities_excerpt": "Attività sociali ordinarie del 2026 oppure un progetto aggiuntivo specifico per fasce fragili e integrazione, da concludere entro il 31 dicembre 2026.",
         "programme_objectives_excerpt": "Sostenere inclusione, solidarietà e welfare locale a favore delle persone vulnerabili.",
         "beneficiaries_excerpt": "Associazioni ed enti non profit operanti direttamente in ambito sociale con sede a Nichelino oppure attività sul territorio da almeno tre anni; reti ammesse. Escluse ASD, SSD e APS a finalità prevalentemente sportiva.",
@@ -282,18 +308,20 @@
         "education": 20,
         "magazine": 10,
         "atlas": 0,
-        "outreach": 40,
-        "organization": 10
+        "outreach": 35,
+        "organization": 20
       },
-      "reason": "Inclusione sociale locale: possibile progetto culturale specifico con radicamento territoriale."
+      "reason": "Inclusione sociale locale: la cultura potrebbe essere strumento di un progetto sociale concreto, non attività ordinaria in sé."
     },
     {
       "public_id": 143,
       "source_id": "volto",
       "url": "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/?utm_source=rss&utm_medium=rss&utm_campaign=bando-fabbrica-spazi-civici-per-la-gioventu",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://www.sportesalute.eu/fabbrica.html",
         "funded_activities_excerpt": "Laboratori espressivi e artistici, percorsi formativi e creativi integrati in uno spazio civico stabile, con continuità annuale.",
         "programme_objectives_excerpt": "Creazione e rafforzamento di spazi civici per giovani fra 14 e 35 anni, con attività gratuite di inclusione, partecipazione e formazione.",
         "beneficiaries_excerpt": "Capofila ASD/SSD iscritta al RASD o ETS iscritto al RUNTS; i partner associativi devono appartenere alle categorie elencate nell'avviso, inclusi ETS iscritti al RUNTS. Presenza di componente sportiva (RASD) e sociale (RUNTS) richiesta nel partenariato.",
@@ -303,19 +331,21 @@
       "scores": {
         "education": 55,
         "magazine": 15,
-        "atlas": 0,
+        "atlas": 10,
         "outreach": 65,
         "organization": 20
       },
-      "reason": "Laboratori artistici possibili in uno spazio civico fisico e continuativo con componente sportiva e sociale; iscrizione RUNTS resta requisito documentato."
+      "reason": "Laboratori creativi in spazi civici fisici continuativi: possibile contributo culturale, con requisiti sportivi, sociali e RUNTS non risolti."
     },
     {
       "public_id": 255,
       "source_id": "volto",
       "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-ideas-2026-di-fondazione-allianz-umanamente",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/DEF1-Call-for-Ideas-2026_Fondazione-Allianz-UMANA-MENTE.pdf",
         "funded_activities_excerpt": "Percorsi artistici inclusivi, attività teatrali, musicali e audiovisive, formazione artistica e professionale, sensibilizzazione e contenuti contro gli stereotipi; progetti annuali o biennali realizzati in Italia con risultati verificabili.",
         "programme_objectives_excerpt": "Sostegno a idee progettuali che aumentano inclusione, autonomia e partecipazione sociale di persone in condizioni di fragilità e svantaggio.",
         "beneficiaries_excerpt": "Enti Non Profit / ETS regolarmente costituiti con sede legale in Italia; sono ammesse anche proposte in partenariato con capofila e ruoli chiaramente indicati.",
@@ -323,21 +353,23 @@
         "assessment_reason": "Il testo ufficiale Allianz ammette enti non profit legalmente costituiti con sede italiana, anche in partenariato: non prevede un minimo generale esplicito di anni di costituzione. Tuttavia richiede esperienza diretta o adeguatamente documentata nel settore, capacità organizzativa ed economica e un progetto preciso per persone fragili. Opera+ dichiara nessuna attività pregressa: la candidatura come capofila non è dimostrata; si può valutare una collaborazione con ente esperto senza supporre che sia stata già concordata. Nessuna esclusione geografica comunale è prevista."
       },
       "scores": {
-        "education": 65,
-        "magazine": 55,
-        "atlas": 10,
+        "education": 70,
+        "magazine": 45,
+        "atlas": 15,
         "outreach": 85,
-        "organization": 15
+        "organization": 20
       },
-      "reason": "Percorsi artistici e musicali inclusivi e contenuti contro stereotipi esplicitamente finanziabili; esperienza specialistica e capacità da dimostrare."
+      "reason": "Arte, teatro e musica inclusivi: forte coerenza con un progetto rivolto a persone fragili e risultati misurabili; esperienza e capacità da documentare."
     },
     {
       "public_id": 182,
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
         "funded_activities_excerpt": "Formazione, accompagnamento e sperimentazione di soluzioni AI per migliorare processi, servizi e impatto degli enti.",
         "programme_objectives_excerpt": "Sviluppo di strategie di adozione etica e sicura dell'AI negli enti dell'economia sociale e rafforzamento delle competenze interne.",
         "beneficiaries_excerpt": "Enti privati senza scopo di lucro attivi in ambito sociale, culturale o ambientale con sede operativa in Piemonte, Liguria o Valle d'Aosta, costituiti prima del 1/1/2024 (salvo specifiche trasformazioni di enti preesistenti).",
@@ -346,20 +378,22 @@
       },
       "scores": {
         "education": 25,
-        "magazine": 10,
-        "atlas": 30,
-        "outreach": 10,
-        "organization": 90
+        "magazine": 40,
+        "atlas": 60,
+        "outreach": 20,
+        "organization": 85
       },
-      "reason": "Sperimentazione AI e miglioramento processi interni: alta affinità organizzativa, ma requisiti di anzianità e bilancio incompatibili e partenariati non ammessi."
+      "reason": "Adozione responsabile di AI e processi interni: alta affinità associativa, anche Atlas; requisiti economici e anzianità documentati incompatibili con il profilo attuale."
     },
     {
       "public_id": 19,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://bandi.regione.piemonte.it/system/files/bando%20_26.pdf",
         "funded_activities_excerpt": "Contributi per il programma di attività delle Pro Loco nell'anno 2026.",
         "programme_objectives_excerpt": "Sostegno alle attività programmate dalle associazioni turistiche Pro Loco piemontesi.",
         "beneficiaries_excerpt": "Esclusivamente Pro Loco piemontesi iscritte all'albo regionale o al RUNTS alla data prescritta.",
@@ -369,19 +403,21 @@
       "scores": {
         "education": 0,
         "magazine": 0,
-        "atlas": 15,
-        "outreach": 20,
-        "organization": 10
+        "atlas": 25,
+        "outreach": 25,
+        "organization": 15
       },
-      "reason": "Programmi riservati alle Pro Loco, non ordinario sviluppo di Opera+."
+      "reason": "Programmi riservati alle Pro Loco: possibili sinergie turistiche, non sostegno alle attività proprie."
     },
     {
       "public_id": 322,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-03",
+        "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-0",
         "funded_activities_excerpt": "Esperienze lavorative retribuite in attività di interesse collettivo, realizzate da enti pubblici in partenariato con imprese private che assumono i partecipanti a tempo determinato. Il §2.3 include valorizzazione del patrimonio culturale e artistico, anche archivi e beni librari, e digitalizzazione della PA; gli interventi devono essere straordinari e temporanei.",
         "programme_objectives_excerpt": "Favorire l'inserimento lavorativo temporaneo delle persone disoccupate e l'inclusione sociale.",
         "beneficiaries_excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi che rientrano nella definizione di amministrazione pubblica.",
@@ -389,21 +425,23 @@
         "assessment_reason": "Possibile interesse solo nell'ambito di un progetto di inclusione lavorativa con ente pubblico e soggetto attuatore idoneo; un corso culturale autonomo non costituisce il PPU."
       },
       "scores": {
-        "education": 0,
-        "magazine": 0,
+        "education": 15,
+        "magazine": 10,
         "atlas": 55,
         "outreach": 50,
-        "organization": 5
+        "organization": 20
       },
-      "reason": "Patrimonio e archivi esplicitamente previsti in un progetto temporaneo di inserimento lavorativo; candidatura pubblica e impresa partner, ruolo Opera+ non dimostrato."
+      "reason": "Valorizzazione del patrimonio e archivi in interventi temporanei di inserimento lavorativo: Atlas solo come parte di progetto con enti e imprese idonei."
     },
     {
       "public_id": 323,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-03",
+        "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/progetti-pubblica-utilita-persone-disoccupate-disabilita",
         "funded_activities_excerpt": "Esperienze di lavoro temporaneo retribuite in attività collettive, presso imprese partner degli enti pubblici che assumono i partecipanti a tempo determinato. Il §2.3 include valorizzazione del patrimonio culturale e artistico, anche archivi e beni librari, e digitalizzazione della PA; gli interventi devono essere straordinari e temporanei.",
         "programme_objectives_excerpt": "Favorire l'inclusione sociale e lavorativa delle persone disoccupate con disabilità.",
         "beneficiaries_excerpt": "Comuni, comunità montane, loro forme associative e organismi di diritto pubblico piemontesi qualificati come amministrazioni pubbliche.",
@@ -411,21 +449,23 @@
         "assessment_reason": "L'inclusione culturale può essere approfondita solo in un progetto di inserimento lavorativo con soggetti abilitati; non è finanziamento di un corso autonomo."
       },
       "scores": {
-        "education": 0,
-        "magazine": 0,
+        "education": 15,
+        "magazine": 10,
         "atlas": 55,
         "outreach": 50,
-        "organization": 5
+        "organization": 20
       },
-      "reason": "Patrimonio e archivi esplicitamente previsti in un progetto temporaneo di inclusione lavorativa; candidatura pubblica e impresa partner, ruolo Opera+ non dimostrato."
+      "reason": "Patrimonio e archivi come supporto a inserimento lavorativo di persone con disabilità; non contributo ad Atlas ordinario."
     },
     {
       "public_id": 184,
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale/",
         "funded_activities_excerpt": "Percorsi educativi, informativi e partecipativi dedicati alla mobilità sostenibile; intervento da definire in co-progettazione.",
         "programme_objectives_excerpt": "Promozione della mobilità attiva, del benessere, della sicurezza stradale e dell'educazione civica.",
         "beneficiaries_excerpt": "Soggetti ammissibili ai contributi della Fondazione che partecipano in partenariato, con un ente capofila e competenze pertinenti.",
@@ -433,21 +473,23 @@
         "assessment_reason": "La procedura seleziona un partenariato competente in mobilità sostenibile e sicurezza stradale. Le capacità divulgative possono essere utili, ma non sostituiscono l'esperienza tematica e la rete richieste."
       },
       "scores": {
-        "education": 15,
-        "magazine": 10,
-        "atlas": 0,
-        "outreach": 15,
-        "organization": 0
+        "education": 20,
+        "magazine": 15,
+        "atlas": 10,
+        "outreach": 25,
+        "organization": 10
       },
-      "reason": "Mobilità e sicurezza stradale, competenze tematiche estranee alla divulgazione lirica."
+      "reason": "Educazione alla mobilità sostenibile e sicurezza stradale, non missione culturale specifica."
     },
     {
       "public_id": 185,
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-promozione-delliniziativa-scelte-future/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-promozione-delliniziativa-scelte-future/",
         "funded_activities_excerpt": "Promozione territoriale, incontri informativi e supporto operativo alle famiglie per aderire all'iniziativa.",
         "programme_objectives_excerpt": "Accesso delle famiglie piemontesi al programma di risparmio e formazione Scelte Future.",
         "beneficiaries_excerpt": "Organizzazioni private ammesse ai contributi della Fondazione, con una o più sedi operative in Piemonte, esperienza diretta almeno quinquennale con famiglie con bambini 0–6 nell'area proposta e di coordinamento e lavoro di rete. Sono escluse le organizzazioni operative nella Città di Torino e prima cintura.",
@@ -456,20 +498,22 @@
       },
       "scores": {
         "education": 10,
-        "magazine": 0,
+        "magazine": 10,
         "atlas": 0,
-        "outreach": 5,
-        "organization": 0
+        "outreach": 15,
+        "organization": 10
       },
-      "reason": "Educazione finanziaria e accompagnamento famiglie 0–6, non formazione culturale; vincoli territoriali e di esperienza."
+      "reason": "Risparmio incentivato per famiglie 0–6 e orientamento finanziario: non attività Opera+, oltre ai vincoli territoriali e di esperienza."
     },
     {
       "public_id": 293,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-CODEV",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://www.kreativnievropa.cz/detail-vyzvy/european-co-development-2026",
         "funded_activities_excerpt": "Cosviluppo di opere di finzione, animazione e documentario creativo per cinema, televisione o piattaforme digitali.",
         "programme_objectives_excerpt": "Sostenere lo sviluppo congiunto di opere audiovisive europee indipendenti.",
         "beneficiaries_excerpt": "Produttori audiovisivi indipendenti con sede nei Paesi MEDIA e requisiti di proprietà.",
@@ -483,15 +527,17 @@
         "outreach": 10,
         "organization": 0
       },
-      "reason": "Coproduzione professionale di opere audiovisive, non editoria ordinaria né dati culturali."
+      "reason": "Coproduzione cinematografica professionale: interviste, articoli e videolezioni non sono le opere previste."
     },
     {
       "public_id": 294,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-DEVMINISLATE",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_devminislate",
         "funded_activities_excerpt": "Sviluppo di due o tre opere destinate a sfruttamento commerciale: finzione, animazione o documentari creativi.",
         "programme_objectives_excerpt": "Rafforzare le società indipendenti di produzione audiovisiva nei Paesi a bassa capacità produttiva.",
         "beneficiaries_excerpt": "Società indipendenti di produzione audiovisiva dei Paesi LCC A o B partecipanti a MEDIA; Italia non compresa nell'elenco pubblicato.",
@@ -502,18 +548,20 @@
         "education": 0,
         "magazine": 20,
         "atlas": 0,
-        "outreach": 5,
+        "outreach": 10,
         "organization": 0
       },
-      "reason": "Sviluppo commerciale di opere audiovisive con esclusione territoriale dell'Italia."
+      "reason": "Slate commerciale cinematografico, non Magazine ordinario."
     },
     {
       "public_id": 115,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVSLATE",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVSLATE",
         "funded_activities_excerpt": "Sviluppo di uno slate commerciale di 3–5 opere di fiction, animazione o documentario creativo, con possibile cortometraggio aggiuntivo di talento emergente.",
         "programme_objectives_excerpt": "Rafforzare capacità e competitività delle società europee di produzione audiovisiva indipendenti e la circolazione internazionale delle loro opere.",
         "beneficiaries_excerpt": "Società di produzione audiovisiva europee indipendenti che possono dimostrare precedenti opere commercialmente distribuite a livello internazionale.",
@@ -522,20 +570,22 @@
       },
       "scores": {
         "education": 0,
-        "magazine": 25,
+        "magazine": 20,
         "atlas": 0,
-        "outreach": 5,
+        "outreach": 10,
         "organization": 0
       },
-      "reason": "Pacchetto professionale di opere audiovisive commerciali, non contenuti del Magazine."
+      "reason": "Slate di opere audiovisive commercialmente distribuite, non produzione divulgativa ordinaria."
     },
     {
       "public_id": 288,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-FILMOVE",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://www.fundingprogrammesportal.gov.cy/en/call/films-on-the-move-2/",
         "funded_activities_excerpt": "Campagne coordinate di distribuzione cinematografica e online in più Paesi, incluse promozione e accessibilità.",
         "programme_objectives_excerpt": "Aumentare la circolazione internazionale di film europei non nazionali.",
         "beneficiaries_excerpt": "Agenti di vendita cinematografica europei stabiliti nei Paesi MEDIA e conformi ai requisiti di proprietà.",
@@ -549,15 +599,17 @@
         "outreach": 20,
         "organization": 0
       },
-      "reason": "Distribuzione cinematografica professionale, non promozione lirica."
+      "reason": "Distribuzione cinematografica professionale: promozione lirica non equivalente."
     },
     {
       "public_id": 186,
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile/",
         "funded_activities_excerpt": "Formazione, mentoring e incontri con potenziali clienti; eventuale sostegno economico valutato separatamente, non automatico.",
         "programme_objectives_excerpt": "Sviluppo di competenze organizzative e relazioni commerciali tra imprese sociali e clienti business.",
         "beneficiaries_excerpt": "Organizzazioni dell'economia sociale iscritte alla sezione Imprese sociali del RUNTS, con sede operativa in Piemonte, Liguria o Valle d'Aosta.",
@@ -568,18 +620,20 @@
         "education": 10,
         "magazine": 0,
         "atlas": 0,
-        "outreach": 0,
-        "organization": 25
+        "outreach": 10,
+        "organization": 35
       },
-      "reason": "Consolidamento commerciale B2B per imprese sociali, non sostegno ordinario a associazione culturale."
+      "reason": "Consolidamento commerciale B2B per imprese sociali: non sviluppo associativo non commerciale ordinario."
     },
     {
       "public_id": 188,
       "source_id": "sanpaolo",
       "url": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-06-alleanze-ad-alta-intensita-educativa/",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-06-alleanze-ad-alta-intensita-educativa/",
         "funded_activities_excerpt": "Co-progettazione di esperienze e servizi educativi continuativi per la fascia 0-6.",
         "programme_objectives_excerpt": "Accessibilità e qualità dei servizi di cura ed educazione per la prima infanzia 0-6 anni.",
         "beneficiaries_excerpt": "Enti pubblici e organizzazioni private formalmente riconosciute senza scopo di lucro con almeno una sede operativa a Torino; esperienza almeno biennale su servizi e attività per bambini 0–6 e famiglie dimostrata dal proponente individuale o, nei partenariati, da almeno uno degli enti partecipanti.",
@@ -588,20 +642,22 @@
       },
       "scores": {
         "education": 35,
-        "magazine": 0,
+        "magazine": 10,
         "atlas": 0,
         "outreach": 25,
-        "organization": 0
+        "organization": 10
       },
-      "reason": "Servizi socioeducativi continuativi per prima infanzia, non corsi generali; solo un progetto specifico con rete esperta potrebbe essere coerente."
+      "reason": "Servizi educativi continuativi per prima infanzia: eventuale progetto musicale con partner specializzato, non offerta formativa attuale."
     },
     {
       "public_id": 290,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2022-MARKETNET",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://www.europacreativa-media.it/documenti/allegati/2022/linee-guida-markets-e-networking-2022.pdf",
         "funded_activities_excerpt": "Mercati fisici e digitali, eventi professionali e networking audiovisivo orientati a contenuti e tecnologie.",
         "programme_objectives_excerpt": "Favorire scambi professionali e visibilità commerciale delle opere audiovisive europee.",
         "beneficiaries_excerpt": "Soggetti giuridici pubblici o privati nei Paesi ammissibili, con capacità operativa pertinente alle attività audiovisive.",
@@ -609,21 +665,23 @@
         "assessment_reason": "Un festival o corso lirico non equivale a un mercato professionale audiovisivo con effetti sulla circolazione e vendita delle opere."
       },
       "scores": {
-        "education": 10,
-        "magazine": 20,
+        "education": 0,
+        "magazine": 25,
         "atlas": 20,
-        "outreach": 15,
+        "outreach": 20,
         "organization": 15
       },
-      "reason": "Mercati e reti professionali audiovisive, non banche dati o riviste liriche."
+      "reason": "Mercati audiovisivi professionali: non editoria culturale né database di recite."
     },
     {
       "public_id": 324,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2026-CINNET",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://creativeeurope.in.ua/public/en/call/crea_media_2026_cinnet",
         "funded_activities_excerpt": "Networking, formazione, promozione dei film europei, innovazione digitale, accessibilità e sostegno alle sale aderenti.",
         "programme_objectives_excerpt": "Ampliare il pubblico dei film europei non nazionali tramite reti di cinema indipendenti.",
         "beneficiaries_excerpt": "Rete europea di cinema indipendenti coordinata da un soggetto giuridico in un Paese ammissibile.",
@@ -631,21 +689,23 @@
         "assessment_reason": "La rete di sale cinematografiche è una condizione specifica non soddisfatta da un progetto di divulgazione lirica autonoma."
       },
       "scores": {
-        "education": 5,
-        "magazine": 10,
-        "atlas": 15,
-        "outreach": 15,
-        "organization": 10
+        "education": 15,
+        "magazine": 20,
+        "atlas": 20,
+        "outreach": 25,
+        "organization": 15
       },
-      "reason": "Rete di sale cinematografiche, non infrastruttura informativa di Opera+."
+      "reason": "Rete di sale cinematografiche: strumenti digitali e formazione solo per la specifica filiera."
     },
     {
       "public_id": 275,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://bandi.regione.piemonte.it/system/files/BANDO%202026.pdf",
         "funded_activities_excerpt": "Tre assi alternativi: acquisto di attrezzature, mezzi e rimorchi per uso di protezione civile, vestiario e dispositivi di protezione; contributo fino all'80% della spesa, con massimali differenziati.",
         "programme_objectives_excerpt": "Sostenere la capacità operativa delle organizzazioni di volontariato di protezione civile del Piemonte.",
         "beneficiaries_excerpt": "Organizzazioni di volontariato di protezione civile di primo livello e gruppi comunali, intercomunali, provinciali o metropolitani tramite gli enti locali competenti, iscritti all'elenco territoriale regionale alla data prescritta.",
@@ -657,17 +717,19 @@
         "magazine": 0,
         "atlas": 0,
         "outreach": 0,
-        "organization": 5
+        "organization": 0
       },
-      "reason": "Dotazioni operative di protezione civile, estranee alle esigenze associative culturali."
+      "reason": "Attrezzature per protezione civile: estranee alla missione culturale e alle dotazioni associative ammissibili."
     },
     {
       "public_id": 318,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-03",
+        "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD-A20-421-2026-All_1-Avviso_2026_Ecomusei_Allegato_1.pdf",
         "funded_activities_excerpt": "Programmi annuali di gestione e valorizzazione partecipata del patrimonio, con attività culturali, educative e inclusive nel territorio.",
         "programme_objectives_excerpt": "Sostenere la gestione e valorizzazione del patrimonio materiale e immateriale degli ecomusei regionali.",
         "beneficiaries_excerpt": "Gestori pubblici o privati senza scopo di lucro degli ecomusei piemontesi riconosciuti ai sensi della normativa regionale.",
@@ -675,21 +737,23 @@
         "assessment_reason": "Possibile coerenza culturale in collaborazione con un ecomuseo, ma la domanda è riservata al gestore riconosciuto; non presumere tale ruolo per Opera+."
       },
       "scores": {
-        "education": 40,
+        "education": 30,
         "magazine": 20,
-        "atlas": 65,
-        "outreach": 75,
+        "atlas": 60,
+        "outreach": 65,
         "organization": 15
       },
-      "reason": "Valorizzazione partecipata del patrimonio e attività culturali ed educative; collaborazione con gestore ecomuseale riconosciuto da verificare."
+      "reason": "Valorizzazione partecipata del patrimonio: possibile collaborazione fra Atlas e un ecomuseo riconosciuto, non gestione autonoma."
     },
     {
       "public_id": 269,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/mercati-rionali-concessione-contributi-sostegno-progetti-investimento",
         "funded_activities_excerpt": "Investimenti strutturali nei mercati rionali istituiti e operativi, o nei mercati riconosciuti di valore storico.",
         "programme_objectives_excerpt": "Modernizzazione, ampliamento e riqualificazione dei mercati rionali, inclusi sicurezza, accessibilità ed efficienza energetica.",
         "beneficiaries_excerpt": "Comuni piemontesi con mercati rionali che soddisfano i criteri del bando; istanza del comune anche in caso di gestione affidata a terzi.",
@@ -699,19 +763,21 @@
       "scores": {
         "education": 0,
         "magazine": 0,
-        "atlas": 5,
-        "outreach": 10,
+        "atlas": 15,
+        "outreach": 20,
         "organization": 0
       },
-      "reason": "Investimenti strutturali in mercati rionali, non valorizzazione culturale digitale."
+      "reason": "Investimenti strutturali nei mercati rionali: eventuale valore storico non implica progetti culturali finanziabili."
     },
     {
       "public_id": 26,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-servizio-civile-regionale-volontario-quarta-edizione-annualita-2027",
         "funded_activities_excerpt": "Progetti di servizio civile di otto mesi e 765 ore, con impiego di giovani volontari nelle sedi accreditate.",
         "programme_objectives_excerpt": "Contrasto delle dipendenze, disagio giovanile, povertà educativa e degrado urbano; attività sociali, ambientali e di turismo sostenibile.",
         "beneficiaries_excerpt": "Enti iscritti all'Albo del servizio civile universale alla pubblicazione del bando, con almeno una sede operativa piemontese.",
@@ -719,21 +785,23 @@
         "assessment_reason": "La misura finanzia progetti di servizio civile regionale di enti accreditati, non corsi autonomi. Eventuali attività culturali devono inserirsi negli obiettivi sociali previsti e nelle sedi accreditate; l'iscrizione SCU di Opera+ non è documentata."
       },
       "scores": {
-        "education": 25,
-        "magazine": 10,
-        "atlas": 10,
-        "outreach": 30,
+        "education": 30,
+        "magazine": 15,
+        "atlas": 15,
+        "outreach": 35,
         "organization": 60
       },
-      "reason": "Servizio civile: possibile sviluppo organizzativo e impiego volontari in progetto culturale, subordinato ad accreditamento e requisiti specifici."
+      "reason": "Servizio civile: opportunità concreta per capacità associativa e volontari se inseriti in progetto e sede accreditati, non finanziamento diretto dei corsi."
     },
     {
       "public_id": 25,
       "source_id": "piemonte",
       "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/presentazione-progetti-invecchiamento-attivo-parte-ambiti-territoriali-sociali",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-12-02",
+        "assessment_source": "https://bandi.regione.piemonte.it/system/files/1%20-%20%20Avviso%20per%20la%20presentazione%20di%20proposte%20progettuali%20da%20parte%20degli%20A.T.S..pdf",
         "funded_activities_excerpt": "Interventi di autonomia abitativa e welfare culturale per anziani, per favorire partecipazione sociale e contrastare isolamento e fragilità.",
         "programme_objectives_excerpt": "Promozione dell'invecchiamento attivo per persone dai 65 anni in su, coordinando servizi e risorse territoriali.",
         "beneficiaries_excerpt": "Esclusivamente Ambiti Territoriali Sociali (ATS).",
@@ -741,21 +809,23 @@
         "assessment_reason": "L'avviso è riservato agli ATS. Il welfare culturale è espressamente previsto e il coinvolgimento del terzo settore è necessario; Opera+ può approfondire un eventuale ruolo mediante le procedure dell'ATS, non candidarsi direttamente."
       },
       "scores": {
-        "education": 40,
+        "education": 45,
         "magazine": 15,
-        "atlas": 5,
+        "atlas": 10,
         "outreach": 75,
-        "organization": 10
+        "organization": 15
       },
-      "reason": "Welfare culturale esplicitamente previsto per anziani; ruolo tramite ATS e procedure del terzo settore da verificare."
+      "reason": "Welfare culturale per anziani esplicitamente contemplato: promozione e percorsi con ATS, non candidatura diretta."
     },
     {
       "public_id": 65,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2026-PERFORM-EU",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-18",
+        "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2026/call-fiche_crea-cult-2026-perform_en.pdf",
         "funded_activities_excerpt": "Gestione e coordinamento di un programma europeo, almeno 25 sovvenzioni a terzi per tournée e distribuzione digitale, mentoring, piattaforma, networking, analisi e report.",
         "programme_objectives_excerpt": "Sperimentare nuovi modelli di tournée transfrontaliere sostenibili, inclusive e diversificate per le arti performative.",
         "beneficiaries_excerpt": "Persone giuridiche pubbliche o private stabilite nei paesi partecipanti a Europa Creativa; un candidato singolo oppure consorzio di almeno tre beneficiari.",
@@ -763,21 +833,23 @@
         "assessment_reason": "Bando UE rivolto alla gestione di un programma paneuropeo di tournée sostenibili e distribuzione digitale dello spettacolo dal vivo, con selezione di un solo progetto che eroghi almeno 25 sovvenzioni a terzi. Una piattaforma didattica sull'opera lirica non soddisfa questo formato; eventuali piccoli progetti dovrebbero cercare le successive sotto-call di Perform Europe, non questa gara principale."
       },
       "scores": {
-        "education": 15,
-        "magazine": 10,
-        "atlas": 45,
-        "outreach": 65,
+        "education": 20,
+        "magazine": 20,
+        "atlas": 55,
+        "outreach": 70,
         "organization": 20
       },
-      "reason": "Distribuzione digitale e tournée sostenibili: monitorare soprattutto future sotto-call, non presumere capacità di gestire il programma paneuropeo."
+      "reason": "Tournée e distribuzione digitale dello spettacolo: Atlas potrebbe contribuire a dati e visibilità in rete; candidatura per gestore di programma non adatta, monitorare sovvenzioni a cascata."
     },
     {
       "public_id": 119,
       "source_id": "eufunding",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-TVONLINE",
-      "reviewed_at": "2026-12-13",
-      "evidence_basis": "Riesame degli estratti documentali e della motivazione già registrati; non nuova verifica integrale degli allegati.",
+      "reviewed_on": "2026-12-13",
+      "basis": "Riesame tematico delle evidenze documentali già conservate; non nuova lettura integrale delle fonti",
       "evidence": {
+        "assessment_reviewed_at": "2026-11-19",
+        "assessment_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-TVONLINE",
         "funded_activities_excerpt": "Produzione di opere animate e altri contenuti TV/online in specifiche linee MEDIA.",
         "programme_objectives_excerpt": "Finanziamento MEDIA per contenuti audiovisivi professionali europei destinati a TV e online.",
         "beneficiaries_excerpt": "Beneficiari e criteri di produzione dettagliati nell'invito specifico MEDIA; non verificati qui integralmente.",
@@ -785,13 +857,13 @@
         "assessment_reason": "La call MEDIA riguarda opere animate professionali destinate a TV e piattaforme online, non il normale e-learning o i videopodcast d'opera. Solo un progetto di produzione audiovisiva animata professionale potrebbe essere pertinente."
       },
       "scores": {
-        "education": 5,
+        "education": 0,
         "magazine": 25,
         "atlas": 0,
         "outreach": 10,
         "organization": 0
       },
-      "reason": "Produzione audiovisiva professionale per TV e piattaforme, non ordinaria editoria o videolezioni; linea specifica da verificare prima di qualsiasi progetto."
+      "reason": "Produzione audiovisiva professionale per TV e piattaforme, non ordinaria produzione editoriale del Magazine. Sottolineare la necessità di verificare la linea documentario specifica."
     }
   ]
 }

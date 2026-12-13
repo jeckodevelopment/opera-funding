@@ -569,47 +569,11 @@
       "accepts_applications": null
     },
     {
-      "id": "google-nonprofits",
-      "name": "Google for Nonprofits",
-      "type": "azienda",
-      "territory": "Italia / internazionale",
-      "website": "https://www.google.com/nonprofits/eligibility/?hl=it",
-      "verification": "da verificare",
-      "accepts_applications": null
-    },
-    {
-      "id": "microsoft-nonprofits",
-      "name": "Microsoft for Nonprofits",
-      "type": "azienda",
-      "territory": "Italia / internazionale",
-      "website": "https://www.microsoft.com/en-us/nonprofits/eligibility",
-      "verification": "da verificare",
-      "accepts_applications": null
-    },
-    {
       "id": "eit-culture",
       "name": "EIT Culture & Creativity",
       "type": "europeo",
       "territory": "Europa",
       "website": "https://eit-culture-creativity.eu/your-opportunities/calls-funding",
-      "verification": "da verificare",
-      "accepts_applications": null
-    },
-    {
-      "id": "horizon-cluster2",
-      "name": "European Research Executive Agency",
-      "type": "europeo",
-      "territory": "Europa",
-      "website": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-2-culture-creativity-and-inclusive-society_en",
-      "verification": "da verificare",
-      "accepts_applications": null
-    },
-    {
-      "id": "digital-europe",
-      "name": "Commissione europea – Digital Europe",
-      "type": "europeo",
-      "territory": "Europa",
-      "website": "https://social-economy-gateway.ec.europa.eu/eu-funding-programmes/digital-europe-digital_en",
       "verification": "da verificare",
       "accepts_applications": null
     }
@@ -1035,24 +999,6 @@
       "eligibility_note": "Monitorare nuove edizioni; requisiti editoriali e occupazionali specifici, non presumere ammissibilità del Magazine."
     },
     {
-      "id": "google-nonprofit-services",
-      "funder_id": "google-nonprofits",
-      "name": "Servizi Google per il non profit",
-      "url": "https://support.google.com/nonprofits/answer/1614581?hl=it-IT",
-      "submission": "da verificare",
-      "monitoring": "reference-only",
-      "eligibility_note": "Servizi e crediti in natura, non contributo monetario; verifica status non profit italiano e Goodstack; non presumere ammissione."
-    },
-    {
-      "id": "microsoft-nonprofit-services",
-      "funder_id": "microsoft-nonprofits",
-      "name": "Programmi non profit Microsoft e crediti",
-      "url": "https://www.microsoft.com/en-us/nonprofits/faq",
-      "submission": "da verificare",
-      "monitoring": "reference-only",
-      "eligibility_note": "Crediti e sconti in natura; verificare status giuridico, prodotti disponibili in Italia e condizioni."
-    },
-    {
       "id": "eit-culture-calls",
       "funder_id": "eit-culture",
       "name": "Call innovazione culturale e creativa",
@@ -1060,24 +1006,6 @@
       "submission": "da verificare",
       "monitoring": "direct",
       "eligibility_note": "Monitorare singole call e requisiti di consorzio o impresa; non presumere apertura o idoneità."
-    },
-    {
-      "id": "horizon-heritage",
-      "funder_id": "horizon-cluster2",
-      "name": "Horizon Europe – patrimonio culturale e industrie creative",
-      "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-2-culture-creativity-and-inclusive-society_en",
-      "submission": "da verificare",
-      "monitoring": "direct",
-      "eligibility_note": "Ricerca e innovazione in consorzi; verificare singolo topic, competenze e ruolo associativo."
-    },
-    {
-      "id": "digital-europe-opportunities",
-      "funder_id": "digital-europe",
-      "name": "Digital Europe e opportunità digitali",
-      "url": "https://interoperable-europe.ec.europa.eu/eu-digital-funding-opportunities",
-      "submission": "da verificare",
-      "monitoring": "direct",
-      "eligibility_note": "Verificare ciascuna procedura, settore e beneficiari. Non ogni opportunità digitale riguarda la cultura."
     }
   ]
 }

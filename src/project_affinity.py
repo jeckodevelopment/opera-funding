@@ -6,8 +6,6 @@ from pathlib import Path
 
 PROFILE = json.loads((Path(__file__).resolve().parents[1] / "config/project_profile.json").read_text(encoding="utf-8"))
 DIMENSIONS = PROFILE["dimensions"]
-REVIEWS = json.loads((Path(__file__).resolve().parents[1] / "config/project_affinity_reviews.json").read_text(encoding="utf-8"))["cases"]
-REVIEW_INDEX = {(r["source_id"], r["public_id"], r["url"]): r for r in REVIEWS}
 FIELDS = ("funded_activities_excerpt", "programme_objectives_excerpt", "summary", "title")
 REVIEW_FIELDS = ("assessment_reviewed_at", "assessment_source", "funded_activities_excerpt",
                  "programme_objectives_excerpt", "beneficiaries_excerpt", "requirements_excerpt", "assessment_reason")
@@ -84,15 +82,6 @@ def annotate_project_affinity(row):
             d["basis"] = "Riesame individuale delle evidenze conservate — " + review["reason"]
             d["idea"] = next((p["idea"] for p in DIMENSIONS if p["id"] == d["id"]), "") if d["score"] >= 40 else ""
         row["project_affinity_review"] = {"reviewed_on": review["reviewed_on"], "basis": review["basis"], "reason": review["reason"]}
-    review = REVIEW_INDEX.get((row.get("source_id"), row.get("public_id"), row.get("url")))
-    valid_review = bool(review and not informational and all(str(row.get(k) or "") == v for k,v in review["evidence"].items()))
-    row["project_affinity_individual_review"] = None
-    if valid_review:
-        for d in dimensions:
-            d["score"] = review["scores"][d["id"]]
-            d["basis"] = "Riesame individuale — " + review["reason"]
-            d["idea"] = next(p["idea"] for p in DIMENSIONS if p["id"] == d["id"]) if d["score"] >= 40 else ""
-        row["project_affinity_individual_review"] = {"reviewed_at":review["reviewed_at"], "reason":review["reason"], "basis":review["evidence_basis"]}
     maximum = max(d["score"] for d in dimensions)
     previous_label = row.get("adequacy_label")
     previous_reason = row.get("adequacy_reason")
@@ -101,7 +90,7 @@ def annotate_project_affinity(row):
     row["project_affinity_max"] = maximum
     row["project_affinity_best"] = [d["id"] for d in dimensions if maximum and d["score"] == maximum]
     row["project_affinity_review_needed"] = bool(not review and row.get("assessment_reviewed_at") and
-        row.get("assessment_label") == "BASSA AFFINITÀ" and maximum >= 40)))
+        row.get("assessment_label") == "BASSA AFFINITÀ" and maximum >= 40)
     row["operational_adequacy_label"] = previous_label
     row["operational_adequacy_reason"] = previous_reason
     if not informational:
@@ -122,6 +111,5 @@ def summarize_project_affinity(rows):
             "evaluated": sum(r.get("project_affinity_version") == PROFILE["schema_version"] for r in rows),
             "by_dimension_medium_or_high": dict(counts),
             "individual_reassessed_ids": [r.get("public_id") for r in rows if r.get("project_affinity_review")],
-            "individually_reassessed": sum(bool(r.get("project_affinity_individual_review")) for r in rows),
             "individual_reassessment_ids": [r.get("public_id") for r in review],
             "individual_reassessment_open_ids": [r.get("public_id") for r in review if r.get("funding_status") == "APERTO"]}
