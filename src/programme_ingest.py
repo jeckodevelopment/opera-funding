@@ -42,7 +42,7 @@ def ingest_programme_calls(programmes,monitor_state,indexed,session,eligible,now
     stats=[]
     known={row.get("url","").lower().rstrip("/") for row in indexed.values()}
     for p in programmes:
-        if p.get("monitoring")!="direct":
+        if p.get("monitoring")!="direct" or p.get("ingest_calls") is False:
             continue
         state=monitor_state.get(p["id"],{})
         if state.get("status")!="ok":

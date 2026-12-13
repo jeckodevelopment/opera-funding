@@ -7,6 +7,31 @@ from pathlib import Path
 PROFILE = json.loads((Path(__file__).resolve().parents[1] / "config/project_profile.json").read_text(encoding="utf-8"))
 DIMENSIONS = PROFILE["dimensions"]
 FIELDS = ("funded_activities_excerpt", "programme_objectives_excerpt", "summary", "title")
+REVIEW_FIELDS = ("assessment_reviewed_at", "assessment_source", "funded_activities_excerpt",
+                 "programme_objectives_excerpt", "beneficiaries_excerpt", "requirements_excerpt", "assessment_reason")
+REVIEW_PATH = Path(__file__).resolve().parents[1] / "config/project_affinity_reviews.json"
+
+def load_project_reviews(path=REVIEW_PATH):
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    index = {}
+    valid_ids = {d["id"] for d in DIMENSIONS}
+    for review in payload["reviews"]:
+        ident = (review["public_id"], review["source_id"], review["url"])
+        if ident in index or set(review["scores"]) != valid_ids or set(review["evidence"]) != set(REVIEW_FIELDS):
+            raise ValueError("Invalid or duplicate project affinity review")
+        if any(type(n) is not int or not 0 <= n <= 100 for n in review["scores"].values()):
+            raise ValueError("Invalid project affinity score")
+        index[ident] = review
+    return index
+
+PROJECT_REVIEWS = load_project_reviews()
+
+def project_review(row):
+    review = PROJECT_REVIEWS.get((row.get("public_id"), row.get("source_id"), row.get("url")))
+    if review and all(row.get(k) == v for k,v in review["evidence"].items()):
+        return review
+    return None
+
 
 def matches(patterns, value):
     return any(re.search(p, value, re.I) for p in patterns)
@@ -49,6 +74,14 @@ def annotate_project_affinity(row):
                     basis += " — revisione individuale precedente da riesaminare"
         dimensions.append({"id": dim["id"], "label": dim["label"], "score": score,
                            "basis": basis, "idea": dim["idea"] if score >= 40 else ""})
+    review = project_review(row) if not informational else None
+    row.pop("project_affinity_review", None)
+    if review:
+        for d in dimensions:
+            d["score"] = review["scores"][d["id"]]
+            d["basis"] = "Riesame individuale delle evidenze conservate — " + review["reason"]
+            d["idea"] = next((p["idea"] for p in DIMENSIONS if p["id"] == d["id"]), "") if d["score"] >= 40 else ""
+        row["project_affinity_review"] = {"reviewed_on": review["reviewed_on"], "basis": review["basis"], "reason": review["reason"]}
     maximum = max(d["score"] for d in dimensions)
     previous_label = row.get("adequacy_label")
     previous_reason = row.get("adequacy_reason")
@@ -56,7 +89,7 @@ def annotate_project_affinity(row):
     row["project_affinity"] = dimensions
     row["project_affinity_max"] = maximum
     row["project_affinity_best"] = [d["id"] for d in dimensions if maximum and d["score"] == maximum]
-    row["project_affinity_review_needed"] = bool(row.get("assessment_reviewed_at") and
+    row["project_affinity_review_needed"] = bool(not review and row.get("assessment_reviewed_at") and
         row.get("assessment_label") == "BASSA AFFINITÀ" and maximum >= 40)
     row["operational_adequacy_label"] = previous_label
     row["operational_adequacy_reason"] = previous_reason
@@ -77,5 +110,6 @@ def summarize_project_affinity(rows):
     return {"version": PROFILE["schema_version"], "total": len(rows),
             "evaluated": sum(r.get("project_affinity_version") == PROFILE["schema_version"] for r in rows),
             "by_dimension_medium_or_high": dict(counts),
+            "individual_reassessed_ids": [r.get("public_id") for r in rows if r.get("project_affinity_review")],
             "individual_reassessment_ids": [r.get("public_id") for r in review],
             "individual_reassessment_open_ids": [r.get("public_id") for r in review if r.get("funding_status") == "APERTO"]}
