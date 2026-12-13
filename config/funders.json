@@ -495,6 +495,24 @@
       "website": "https://torino2033.com/",
       "verification": "percorso strategico, non finanziatore diretto; monitorare iniziative e manifestazioni di interesse",
       "accepts_applications": null
+    },
+    {
+      "id": "journalismfund",
+      "name": "Journalismfund Europe",
+      "type": "fondazione",
+      "territory": "Europa",
+      "website": "https://www.journalismfund.eu/grants",
+      "verification": "da verificare",
+      "accepts_applications": null
+    },
+    {
+      "id": "digital-library-mic",
+      "name": "Digital Library – Ministero della Cultura",
+      "type": "pubblico",
+      "territory": "Italia",
+      "website": "https://digitallibrary.cultura.gov.it/amministrazione-trasparente/",
+      "verification": "da verificare",
+      "accepts_applications": null
     }
   ],
   "programs": [
@@ -820,6 +838,24 @@
       "submission": "bando",
       "monitoring": "existing-source",
       "eligibility_note": "Verificare requisiti di partenariato e inclusione della musica/opera nella specifica call"
+    },
+    {
+      "id": "journalismfund-grants",
+      "funder_id": "journalismfund",
+      "name": "Programmi di sostegno al giornalismo",
+      "url": "https://www.journalismfund.eu/grants",
+      "submission": "edizione da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Verificare natura della testata, giornalismo specialistico e requisiti di ciascuna call; Magazine non automaticamente ammissibile."
+    },
+    {
+      "id": "digital-library-reference",
+      "funder_id": "digital-library-mic",
+      "name": "Patrimonio culturale digitale – avvisi",
+      "url": "https://digitallibrary.cultura.gov.it/amministrazione-trasparente/",
+      "submission": "da verificare",
+      "monitoring": "reference-only",
+      "eligibility_note": "Distinguere appalti e concorsi da finanziamenti a progetti associativi."
     }
   ]
 }

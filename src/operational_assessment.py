@@ -16,7 +16,9 @@ INACTIVE="non_attiva"
 
 def operational_assessment(row):
     status=row.get("funding_status")
-    adequacy=row.get("adequacy_label")
+    adequacy=row.get("operational_adequacy_label") or row.get("adequacy_label")
+    if row.get("project_affinity_max", 0) >= 40 and adequacy == "BASSA":
+        adequacy = "MEDIA"  # reconsider project interest, not formal eligibility
     if status!="APERTO":
         return {
             "path":INACTIVE,

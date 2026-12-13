@@ -27,6 +27,7 @@ from reviewed_official import apply_reviewed_facts
 from assessment_reviews import apply_assessment_reviews
 from assessment_coverage import annotate_assessment_coverage, assessment_coverage
 from adequacy import apply_adequacy
+from project_affinity import annotate_project_affinity, summarize_project_affinity
 from eligibility_conditions import annotate_conditions
 from eligibility_specific import annotate_specific_requirements
 from applicant_comparison import load_applicant_profile, annotate_applicant_comparison
@@ -44,7 +45,7 @@ from programme_ingest import ingest_programme_calls
 
 ROOT = Path(__file__).resolve().parents[1]
 AGENT = "OperaFundingBot/0.1 (+https://github.com/jeckodevelopment/opera-funding)"
-INCLUDE = re.compile(r"bando|bandi|call|contribut|finanziament|avvis|grant|funding|progett|candidatur|partnership|opportunit", re.I)
+INCLUDE = re.compile(r"bando|bandi|call|contribut|finanziament|avvis|grant|funding|progett|candidatur|partnership|opportunit|voucher|donazion|cloud credits|in.kind support", re.I)
 IGNORE = re.compile(r"privacy|cookie|login|accesso|newsletter|contatt|instagram|facebook|linkedin|youtube|lavora con|whatsapp", re.I)
 TOPICS = [
     (re.compile(r"cultur|patrimon|heritage|\\barts?\\b|artistic|creative|muse|bibliotec",re.I),
@@ -368,6 +369,7 @@ def run():
         apply_adequacy(row)
     assessment_fallback_count=reconcile_catalog_assessments(rows)
     for row in rows:
+        annotate_project_affinity(row)
         annotate_requirement_coverage(row)
         annotate_operational_assessment(row)
     rows=link_opportunities(rows, registry_funders)
@@ -381,6 +383,7 @@ def run():
     pending_path.write_text(json.dumps(pending_rows,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     output.write_text(json.dumps(sorted(rows, key=lambda o:(-o.get("relevance",0),o["title"])), ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     Path(args.report).write_text(json.dumps({"checked_at":now,"sources":statuses,"coverage":coverage(rows,statuses),"assessment_coverage":assessment_coverage(rows),
+                                        "project_affinity":summarize_project_affinity(rows),
                                         "open_eligibility_review":build_open_review_queue(rows,now[:10]),
                                         "catalog_reconciliation":summarize_catalog_reconciliation(rows),
                                         "requirement_reconciliation":summarize_requirement_coverage(rows),

@@ -62,5 +62,6 @@
       "verification": "dichiarato",
       "source": "Dichiarazione dell'associazione del 18/11/2026"
     }
-  }
+  },
+  "project_profile": "config/project_profile.json"
 }
