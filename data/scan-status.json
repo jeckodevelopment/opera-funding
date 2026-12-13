@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T00:42:01+00:00",
+  "checked_at": "2026-12-13T00:52:09+00:00",
   "sources": [
     {
       "source_id": "sanpaolo",
@@ -7,7 +7,7 @@
       "source_url": "https://www.compagniadisanpaolo.it/it/cosa-facciamo/contributi/",
       "ok": true,
       "discovered": 9,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "crt",
@@ -15,7 +15,7 @@
       "source_url": "https://www.fondazionecrt.it/progetti-e-bandi/",
       "ok": true,
       "discovered": 3,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "piemonte",
@@ -23,7 +23,7 @@
       "source_url": "https://bandi.regione.piemonte.it/",
       "ok": true,
       "discovered": 13,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "torino",
@@ -31,7 +31,7 @@
       "source_url": "https://bandi.comune.torino.it/avvisi/contributi",
       "ok": true,
       "discovered": 13,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "culturatorino",
@@ -39,7 +39,7 @@
       "source_url": "https://fpct.it/bandi-avvisi/",
       "ok": true,
       "discovered": 21,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "volto",
@@ -47,7 +47,7 @@
       "source_url": "https://volontariatotorino.it/bandi/",
       "ok": true,
       "discovered": 12,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "mic",
@@ -55,7 +55,7 @@
       "source_url": "https://spettacolo.cultura.gov.it/",
       "ok": true,
       "discovered": 20,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "erasmus",
@@ -63,7 +63,7 @@
       "source_url": "https://erasmus-plus.ec.europa.eu/funding",
       "ok": true,
       "discovered": 1,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "eufunding",
@@ -71,7 +71,7 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
       "ok": true,
       "discovered": 53,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "eucreative",
@@ -79,7 +79,7 @@
       "source_url": "https://culture.ec.europa.eu/funding/calls",
       "ok": true,
       "discovered": 1,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     },
     {
       "source_id": "creativeitalia",
@@ -87,7 +87,7 @@
       "source_url": "https://europacreativa.cultura.gov.it/",
       "ok": true,
       "discovered": 53,
-      "checked_at": "2026-12-13T00:42:01+00:00",
+      "checked_at": "2026-12-13T00:52:09+00:00",
       "coverage_mode": "official_alternative",
       "alternative_source_id": "eufunding",
       "alternative_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
@@ -99,7 +99,7 @@
       "source_url": "https://www.erasmusplus.it/programma/documenti-ufficiali/",
       "ok": true,
       "discovered": 21,
-      "checked_at": "2026-12-13T00:42:01+00:00"
+      "checked_at": "2026-12-13T00:52:09+00:00"
     }
   ],
   "coverage": {
@@ -141,6 +141,18 @@
         "candidate_unverified": 0,
         "informational_unverified": 0,
         "informational": 2,
+        "candidate_missing_deadline": 0
+      },
+      "eucreative": {
+        "total": 3,
+        "open": 2,
+        "unverified": 0,
+        "dated": 2,
+        "dated_with_source": 2,
+        "detail_checked": 3,
+        "candidate_unverified": 0,
+        "informational_unverified": 0,
+        "informational": 1,
         "candidate_missing_deadline": 0
       },
       "mic": {
@@ -215,18 +227,6 @@
         "informational": 17,
         "candidate_missing_deadline": 0
       },
-      "eucreative": {
-        "total": 3,
-        "open": 2,
-        "unverified": 0,
-        "dated": 2,
-        "dated_with_source": 2,
-        "detail_checked": 3,
-        "candidate_unverified": 0,
-        "informational_unverified": 0,
-        "informational": 1,
-        "candidate_missing_deadline": 0
-      },
       "volto": {
         "total": 13,
         "open": 2,
@@ -298,8 +298,8 @@
     "by_review_status": {
       "PARZIALE": 90,
       "REVISIONE DOCUMENTALE": 94,
-      "EVIDENZE RACCOLTE": 23,
-      "FONTE NON SUFFICIENTE": 106
+      "FONTE NON SUFFICIENTE": 106,
+      "EVIDENZE RACCOLTE": 23
     },
     "completely_verified_applicability": 0,
     "open_without_individual_review": 0,
@@ -310,13 +310,13 @@
     "total": 313,
     "evaluated": 313,
     "by_dimension_medium_or_high": {
-      "outreach": 44,
-      "atlas": 11,
-      "education": 32,
-      "magazine": 11,
-      "organization": 17
+      "outreach": 34,
+      "atlas": 8,
+      "magazine": 6,
+      "education": 18,
+      "organization": 7
     },
-    "individual_reassessment_ids": [
+    "individual_reassessed_ids": [
       190,
       113,
       18,
@@ -324,9 +324,11 @@
       180,
       331,
       176,
+      283,
       307,
       256,
       308,
+      64,
       276,
       182,
       19,
@@ -341,7 +343,6 @@
       186,
       188,
       290,
-      283,
       324,
       275,
       318,
@@ -349,26 +350,12 @@
       26,
       25,
       65,
-      64,
       119,
       143,
       255
     ],
-    "individual_reassessment_open_ids": [
-      190,
-      113,
-      18,
-      32,
-      331,
-      182,
-      322,
-      323,
-      185,
-      188,
-      275,
-      119,
-      143
-    ]
+    "individual_reassessment_ids": [],
+    "individual_reassessment_open_ids": []
   },
   "open_eligibility_review": {
     "as_of": "2026-12-13",
@@ -386,8 +373,8 @@
       "territorio": 8
     },
     "application_path_counts": {
-      "bassa_priorita_progettuale": 2,
-      "integrare_verifica_documentale": 22
+      "bassa_priorita_progettuale": 7,
+      "integrare_verifica_documentale": 17
     },
     "items": [
       {
@@ -422,7 +409,7 @@
         "title": "Innovazione e intelligenza artificiale nell'economia sociale",
         "deadline": "2026-12-18",
         "days_remaining": 5,
-        "adequacy": "MEDIA",
+        "adequacy": "ALTA",
         "application_path": "integrare_verifica_documentale",
         "application_path_reason": "Candidatura diretta non ammissibile alle condizioni documentate: Opera+ costituita il 23/04/2026, dunque non prima del 01/01/2024, e senza bilancio 2025 da 200.000 euro; inoltre il bando non ammette partenariati.",
         "application_next_actions": [
@@ -502,7 +489,7 @@
         "title": "Per saperne di più su Bando contributi alle OO.VV. di Protezione Civile - Anno 2026",
         "deadline": "2026-12-20",
         "days_remaining": 7,
-        "adequacy": "MEDIA",
+        "adequacy": "BASSA",
         "application_path": "integrare_verifica_documentale",
         "application_path_reason": "Candidatura diretta non ammissibile alle condizioni documentate: La procedura è riservata alle organizzazioni di protezione civile iscritte all'elenco territoriale regionale e ai gruppi degli enti locali; Opera+ è un'associazione culturale e non rientra tra i soggetti individuati.",
         "application_next_actions": [
@@ -527,11 +514,11 @@
         "title": "Aiuti allo spettacolo dal vivo — Regione Piemonte",
         "deadline": "2026-12-31",
         "days_remaining": 18,
-        "adequacy": "MEDIA",
-        "application_path": "integrare_verifica_documentale",
-        "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
+        "adequacy": "BASSA",
+        "application_path": "bassa_priorita_progettuale",
+        "application_path_reason": "Adeguatezza progettuale BASSA; mantenere l'opportunità consultabile e verificare soltanto eventuali motivi concreti per rivalutarla",
         "application_next_actions": [
-          "Recuperare bando integrale e requisiti ufficiali di candidatura",
+          "Valutare se esiste un progetto coerente prima di investire nella candidatura",
           "Verificare natura giuridica e iscrizioni richieste",
           "Verificare sede e ambito territoriale",
           "Confrontare le fonti ufficiali che riportano requisiti differenti",
@@ -779,11 +766,11 @@
         "title": "TV and online content Documentary projects",
         "deadline": "2027-02-10",
         "days_remaining": 59,
-        "adequacy": "MEDIA",
-        "application_path": "integrare_verifica_documentale",
-        "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
+        "adequacy": "BASSA",
+        "application_path": "bassa_priorita_progettuale",
+        "application_path_reason": "Adeguatezza progettuale BASSA; mantenere l'opportunità consultabile e verificare soltanto eventuali motivi concreti per rivalutarla",
         "application_next_actions": [
-          "Recuperare bando integrale e requisiti ufficiali di candidatura",
+          "Valutare se esiste un progetto coerente prima di investire nella candidatura",
           "Verificare natura giuridica e iscrizioni richieste",
           "Confrontare tutti i requisiti della versione vigente del bando con la situazione effettiva dell'associazione."
         ],
@@ -879,11 +866,11 @@
         "title": "Bando per l’anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche",
         "deadline": "2027-03-01",
         "days_remaining": 78,
-        "adequacy": "MEDIA",
-        "application_path": "integrare_verifica_documentale",
-        "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
+        "adequacy": "BASSA",
+        "application_path": "bassa_priorita_progettuale",
+        "application_path_reason": "Adeguatezza progettuale BASSA; mantenere l'opportunità consultabile e verificare soltanto eventuali motivi concreti per rivalutarla",
         "application_next_actions": [
-          "Recuperare bando integrale e requisiti ufficiali di candidatura",
+          "Valutare se esiste un progetto coerente prima di investire nella candidatura",
           "Verificare requisiti e accordi di partenariato",
           "Verificare sede e ambito territoriale",
           "Verificare requisiti generali del Regolamento e disponibilità di una rete scientifica, budget e progetto pertinente. I PDF non sono stati integralmente riconciliati."
@@ -905,11 +892,11 @@
         "title": "Audience Development and Film Education",
         "deadline": "2027-03-02",
         "days_remaining": 79,
-        "adequacy": "MEDIA",
-        "application_path": "integrare_verifica_documentale",
-        "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
+        "adequacy": "BASSA",
+        "application_path": "bassa_priorita_progettuale",
+        "application_path_reason": "Adeguatezza progettuale BASSA; mantenere l'opportunità consultabile e verificare soltanto eventuali motivi concreti per rivalutarla",
         "application_next_actions": [
-          "Recuperare bando integrale e requisiti ufficiali di candidatura",
+          "Valutare se esiste un progetto coerente prima di investire nella candidatura",
           "Verificare requisiti e accordi di partenariato",
           "Non proporre i corsi di Opera+ come film education senza un effettivo progetto cinematografico.",
           "Verificare l'ultima versione del documento ufficiale CREA-MEDIA-2027-AUDFILMEDU, non solo la pagina Creative Europe Desk."
@@ -931,7 +918,7 @@
         "title": "Call for Partnership. Promozione dell’iniziativa “Scelte Future”",
         "deadline": "2027-03-30",
         "days_remaining": 107,
-        "adequacy": "MEDIA",
+        "adequacy": "BASSA",
         "application_path": "integrare_verifica_documentale",
         "application_path_reason": "Candidatura diretta non ammissibile alle condizioni documentate: La Call Scelte Future esclude le organizzazioni operative nella Città di Torino e nei comuni della prima cintura e richiede al soggetto capofila almeno cinque anni di attività con famiglie con bambini 0–6 nell'area candidata. Opera+ è stata costituit",
         "application_next_actions": [
@@ -955,7 +942,7 @@
         "title": "Linee guida per i Festival partecipativi 2027",
         "deadline": "2027-04-05",
         "days_remaining": 113,
-        "adequacy": "MEDIA",
+        "adequacy": "ALTA",
         "application_path": "integrare_verifica_documentale",
         "application_path_reason": "Candidatura diretta non ammissibile alle condizioni documentate: Per l'edizione 2027 il festival deve avere già avuto almeno un'edizione negli ultimi due anni; Opera+ dichiara nessuna attività pregressa e non risulta organizzatrice di un festival esistente.",
         "application_next_actions": [
@@ -1007,11 +994,11 @@
         "title": "Linee guida 0–6: alleanze ad alta intensità educativa",
         "deadline": "2029-06-30",
         "days_remaining": 930,
-        "adequacy": "MEDIA",
-        "application_path": "integrare_verifica_documentale",
-        "application_path_reason": "Prove insufficienti o condizioni non risolte: non è possibile stabilire in sicurezza la modalità di candidatura",
+        "adequacy": "BASSA",
+        "application_path": "bassa_priorita_progettuale",
+        "application_path_reason": "Adeguatezza progettuale BASSA; mantenere l'opportunità consultabile e verificare soltanto eventuali motivi concreti per rivalutarla",
         "application_next_actions": [
-          "Recuperare bando integrale e requisiti ufficiali di candidatura",
+          "Valutare se esiste un progetto coerente prima di investire nella candidatura",
           "Verificare esperienza e attività pregresse",
           "Verificare sede e ambito territoriale",
           "Confrontare le fonti ufficiali che riportano requisiti differenti",
@@ -1042,10 +1029,10 @@
       "catalogo": {
         "total": 313,
         "adequacy_counts": {
-          "ALTA": 15,
-          "BASSA": 117,
+          "ALTA": 20,
+          "BASSA": 139,
           "INFORMATIVA": 130,
-          "MEDIA": 51
+          "MEDIA": 24
         },
         "missing_documentation": {
           "finalita": 138,
@@ -1055,14 +1042,14 @@
         },
         "with_document_issues": 47,
         "with_unresolved_applicant_checks": 60,
-        "source_not_attributed": 44
+        "source_not_attributed": 45
       },
       "aperte": {
         "total": 24,
         "adequacy_counts": {
-          "ALTA": 4,
-          "BASSA": 6,
-          "MEDIA": 14
+          "ALTA": 6,
+          "BASSA": 13,
+          "MEDIA": 5
         },
         "missing_documentation": {
           "finalita": 0,
@@ -1091,10 +1078,10 @@
         "source_not_attributed": 0
       },
       "aperte_alta_media": {
-        "total": 18,
+        "total": 11,
         "adequacy_counts": {
-          "ALTA": 4,
-          "MEDIA": 14
+          "ALTA": 6,
+          "MEDIA": 5
         },
         "missing_documentation": {
           "finalita": 0,
@@ -1102,8 +1089,8 @@
           "beneficiari": 0,
           "requisiti": 0
         },
-        "with_document_issues": 3,
-        "with_unresolved_applicant_checks": 15,
+        "with_document_issues": 1,
+        "with_unresolved_applicant_checks": 9,
         "source_not_attributed": 0
       }
     },
@@ -1113,21 +1100,14 @@
     ],
     "priority_open_ids": [
       190,
-      113,
-      18,
       33,
       32,
-      331,
       278,
       311,
       182,
       298,
       322,
       323,
-      185,
-      188,
-      275,
-      119,
       143,
       146
     ],
@@ -1168,20 +1148,20 @@
         "with_explicit_direct_blocker": 12
       },
       "aperte_alta_media": {
-        "total": 18,
+        "total": 11,
         "coverage_status_counts": {
-          "confronti_documentati": 15,
-          "ostacolo_documentato": 3,
+          "confronti_documentati": 9,
+          "ostacolo_documentato": 2,
           "senza_requisiti_confrontabili": 0,
           "avviso_informativo": 0
         },
-        "requirements_compared": 26,
+        "requirements_compared": 14,
         "comparison_status_counts": {
           "compatibile": 0,
           "potenzialmente_incompatibile": 0,
-          "da_verificare": 26
+          "da_verificare": 14
         },
-        "with_explicit_direct_blocker": 8
+        "with_explicit_direct_blocker": 6
       }
     },
     "open_without_comparable_requirements": [],
@@ -1196,10 +1176,10 @@
       "INFORMATIVO": 93
     },
     "adequacy_counts": {
-      "ALTA": 15,
-      "BASSA": 117,
+      "ALTA": 20,
+      "BASSA": 139,
       "INFORMATIVA": 130,
-      "MEDIA": 51
+      "MEDIA": 24
     },
     "unassessed_ids": [],
     "duplicate_public_ids": [],
@@ -1217,46 +1197,11 @@
         "document_issues": false
       },
       {
-        "public_id": 331,
-        "adequacy": "MEDIA",
-        "missing_evidence": [],
-        "unresolved_checks": 3,
-        "document_issues": false
-      },
-      {
-        "public_id": 18,
-        "adequacy": "MEDIA",
-        "missing_evidence": [],
-        "unresolved_checks": 2,
-        "document_issues": true
-      },
-      {
         "public_id": 33,
         "adequacy": "MEDIA",
         "missing_evidence": [],
         "unresolved_checks": 2,
         "document_issues": false
-      },
-      {
-        "public_id": 113,
-        "adequacy": "MEDIA",
-        "missing_evidence": [],
-        "unresolved_checks": 2,
-        "document_issues": false
-      },
-      {
-        "public_id": 119,
-        "adequacy": "MEDIA",
-        "missing_evidence": [],
-        "unresolved_checks": 2,
-        "document_issues": false
-      },
-      {
-        "public_id": 188,
-        "adequacy": "MEDIA",
-        "missing_evidence": [],
-        "unresolved_checks": 2,
-        "document_issues": true
       },
       {
         "public_id": 298,
@@ -1288,17 +1233,10 @@
       },
       {
         "public_id": 182,
-        "adequacy": "MEDIA",
+        "adequacy": "ALTA",
         "missing_evidence": [],
         "unresolved_checks": 1,
         "document_issues": true
-      },
-      {
-        "public_id": 275,
-        "adequacy": "MEDIA",
-        "missing_evidence": [],
-        "unresolved_checks": 1,
-        "document_issues": false
       },
       {
         "public_id": 322,
@@ -1312,6 +1250,27 @@
         "adequacy": "MEDIA",
         "missing_evidence": [],
         "unresolved_checks": 1,
+        "document_issues": false
+      },
+      {
+        "public_id": 331,
+        "adequacy": "BASSA",
+        "missing_evidence": [],
+        "unresolved_checks": 3,
+        "document_issues": false
+      },
+      {
+        "public_id": 18,
+        "adequacy": "BASSA",
+        "missing_evidence": [],
+        "unresolved_checks": 2,
+        "document_issues": true
+      },
+      {
+        "public_id": 113,
+        "adequacy": "BASSA",
+        "missing_evidence": [],
+        "unresolved_checks": 2,
         "document_issues": false
       },
       {
@@ -1329,6 +1288,20 @@
         "document_issues": false
       },
       {
+        "public_id": 119,
+        "adequacy": "BASSA",
+        "missing_evidence": [],
+        "unresolved_checks": 2,
+        "document_issues": false
+      },
+      {
+        "public_id": 188,
+        "adequacy": "BASSA",
+        "missing_evidence": [],
+        "unresolved_checks": 2,
+        "document_issues": true
+      },
+      {
         "public_id": 189,
         "adequacy": "BASSA",
         "missing_evidence": [],
@@ -1340,6 +1313,13 @@
         "adequacy": "BASSA",
         "missing_evidence": [],
         "unresolved_checks": 2,
+        "document_issues": false
+      },
+      {
+        "public_id": 275,
+        "adequacy": "BASSA",
+        "missing_evidence": [],
+        "unresolved_checks": 1,
         "document_issues": false
       }
     ],
@@ -2638,7 +2618,7 @@
     "note": "Anomalie reali e lacune documentali: il report non inventa scadenze o requisiti e non certifica ammissibilità."
   },
   "funder_monitoring": {
-    "checked_at": "2026-12-13T00:42:01+00:00",
+    "checked_at": "2026-12-13T00:52:09+00:00",
     "funders": [
       {
         "id": "sanpaolo",
@@ -3152,6 +3132,60 @@
         "website": "https://digitallibrary.cultura.gov.it/amministrazione-trasparente/",
         "verification": "da verificare",
         "accepts_applications": null
+      },
+      {
+        "id": "repubblica-digitale",
+        "name": "Fondo per la Repubblica Digitale",
+        "type": "fondo",
+        "territory": "Italia",
+        "website": "https://www.fondorepubblicadigitale.it/pagina-bandi/",
+        "verification": "da verificare",
+        "accepts_applications": null
+      },
+      {
+        "id": "eu-digital",
+        "name": "Digital Europe – Commissione europea",
+        "type": "europeo",
+        "territory": "Europa",
+        "website": "https://digital-strategy.ec.europa.eu/en/activities/digital-programme",
+        "verification": "da verificare",
+        "accepts_applications": null
+      },
+      {
+        "id": "eu-horizon-cluster2",
+        "name": "Horizon Europe – Cluster 2",
+        "type": "europeo",
+        "territory": "Europa",
+        "website": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-2-culture-creativity-and-inclusive-society_en",
+        "verification": "da verificare",
+        "accepts_applications": null
+      },
+      {
+        "id": "google-nonprofit",
+        "name": "Google per il non profit",
+        "type": "azienda",
+        "territory": "Italia",
+        "website": "https://www.google.com/intl/it/nonprofits/",
+        "verification": "da verificare",
+        "accepts_applications": null
+      },
+      {
+        "id": "microsoft-nonprofit",
+        "name": "Microsoft for Nonprofits",
+        "type": "azienda",
+        "territory": "Italia",
+        "website": "https://www.microsoft.com/en-us/nonprofits",
+        "verification": "da verificare",
+        "accepts_applications": null
+      },
+      {
+        "id": "techsoup-global",
+        "name": "TechSoup Global",
+        "type": "non profit",
+        "territory": "Italia",
+        "website": "https://support.techsoup.org/hc/en-001/articles/37928263254555-What-offers-are-my-organization-eligible-for",
+        "verification": "da verificare",
+        "accepts_applications": null
       }
     ],
     "programs": [
@@ -3163,7 +3197,7 @@
         "submission": "da verificare",
         "monitoring": "direct",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3175,7 +3209,7 @@
         "submission": "da verificare",
         "monitoring": "direct",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3188,7 +3222,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3201,7 +3235,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3214,7 +3248,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3227,7 +3261,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3240,7 +3274,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3253,7 +3287,7 @@
         "monitoring": "direct",
         "eligibility_note": "Bandi comunali, eleggibilità legata a sede o attività ad Alba",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 5
       },
@@ -3266,7 +3300,7 @@
         "monitoring": "direct",
         "eligibility_note": "Contributi territoriali: verificare operatività a Bra e finestra annuale",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3279,7 +3313,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare l'edizione e la ricaduta sul territorio",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 11
       },
@@ -3292,7 +3326,7 @@
         "monitoring": "direct",
         "eligibility_note": "Avviso 2026; non presumerne la riapertura negli anni successivi",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 5
       },
@@ -3305,7 +3339,7 @@
         "monitoring": "direct",
         "eligibility_note": "Richiesta spesso condizionata a albo e attività comunali",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3331,7 +3365,7 @@
         "monitoring": "direct",
         "eligibility_note": "Alcuni bandi sono riservati ai Comuni: non presumere ammissibilità associazioni",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 10
       },
@@ -3357,7 +3391,7 @@
         "monitoring": "direct",
         "eligibility_note": "Finestre e bandi da verificare per edizione",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 17
       },
@@ -3370,7 +3404,7 @@
         "monitoring": "direct",
         "eligibility_note": "Alcuni programmi rivolti a ricercatori o scuole: eleggibilità da verificare",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 2
       },
@@ -3513,7 +3547,7 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare nuove edizioni; bando eventi secondo semestre 2026 risulta scaduto",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3539,7 +3573,7 @@
         "monitoring": "direct",
         "eligibility_note": "La candidatura non è automaticamente un bando; verificare singoli avvisi e possibilità per associazioni culturali",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3552,7 +3586,7 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare avvisi e partecipazione, senza presumere contributi economici",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3565,7 +3599,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare appartenenza alla rete, natura del progetto e regole dell'edizione; non equiparare la pagina premi a call aperta",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3578,7 +3612,7 @@
         "monitoring": "direct",
         "eligibility_note": "Rete e programmi di collaborazione, non contributo automatico a una associazione",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3591,7 +3625,7 @@
         "monitoring": "direct",
         "eligibility_note": "Richiede partenariati fra festival di diversi Paesi; verificare ruolo del capofila e ammissibilità dell'opera",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3604,7 +3638,7 @@
         "monitoring": "direct",
         "eligibility_note": "Ogni bando ha criteri e tematiche propri; non presumere apertura o accessibilità",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 9
       },
@@ -3618,7 +3652,7 @@
         "monitoring": "existing-source",
         "eligibility_note": "Verificare requisiti di partenariato e inclusione della musica/opera nella specifica call",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3631,7 +3665,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare natura della testata, giornalismo specialistico e requisiti di ciascuna call; Magazine non automaticamente ammissibile.",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-13T00:42:01+00:00",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3647,6 +3681,116 @@
         "last_checked_at": null,
         "changed": false,
         "candidate_count": null
+      },
+      {
+        "id": "repubblica-digitale-bandi",
+        "funder_id": "repubblica-digitale",
+        "name": "Bandi per competenze e inclusione digitale",
+        "url": "https://www.fondorepubblicadigitale.it/pagina-bandi/",
+        "submission": "da verificare",
+        "monitoring": "direct",
+        "eligibility_note": "Verificare destinatari, progetto e partenariati; la digitalizzazione ordinaria non basta.",
+        "monitoring_status": "ok",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
+        "changed": false,
+        "candidate_count": 7
+      },
+      {
+        "id": "digital-europe-funding",
+        "funder_id": "eu-digital",
+        "name": "Digital Europe – opportunità e programmi",
+        "url": "https://digital-strategy.ec.europa.eu/en/activities/digital-programme",
+        "submission": "da verificare",
+        "monitoring": "direct",
+        "eligibility_note": "Programma trasversale, consultare singole call ufficiali e requisiti; non equiparare pagina a bando aperto.",
+        "monitoring_status": "ok",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
+        "changed": false,
+        "candidate_count": 4
+      },
+      {
+        "id": "digital-cultural-heritage",
+        "funder_id": "eu-digital",
+        "name": "Patrimonio culturale digitale e data space",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cultural-heritage",
+        "submission": "da verificare",
+        "monitoring": "direct",
+        "eligibility_note": "Monitorare opportunità per dati culturali, interoperabilità e patrimonio; verifica partenariati e accesso.",
+        "monitoring_status": "ok",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
+        "changed": false,
+        "candidate_count": 0
+      },
+      {
+        "id": "horizon-cluster2",
+        "funder_id": "eu-horizon-cluster2",
+        "name": "Cultura, creatività e società inclusiva",
+        "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-2-culture-creativity-and-inclusive-society_en",
+        "submission": "da verificare",
+        "monitoring": "direct",
+        "eligibility_note": "Progetti di ricerca e innovazione: possibile ruolo di partner, non finanziamento ordinario.",
+        "monitoring_status": "ok",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
+        "changed": false,
+        "candidate_count": 0
+      },
+      {
+        "id": "google-nonprofit-services",
+        "funder_id": "google-nonprofit",
+        "name": "Servizi Google per il non profit",
+        "url": "https://www.google.com/intl/it/nonprofits/",
+        "submission": "da verificare",
+        "monitoring": "direct",
+        "eligibility_note": "Benefici in natura e servizi: non somma erogata, validazione dell’ente necessaria.",
+        "benefit_type": "in-kind",
+        "ingest_calls": false,
+        "monitoring_status": "error",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
+        "changed": false,
+        "candidate_count": 0
+      },
+      {
+        "id": "microsoft-nonprofit-services",
+        "funder_id": "microsoft-nonprofit",
+        "name": "Crediti e licenze Microsoft per il non profit",
+        "url": "https://www.microsoft.com/en-us/nonprofits",
+        "submission": "da verificare",
+        "monitoring": "direct",
+        "eligibility_note": "Crediti Azure e licenze: non contributo monetario; verificare idoneità, condizioni e costi.",
+        "benefit_type": "in-kind",
+        "ingest_calls": false,
+        "monitoring_status": "ok",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
+        "changed": false,
+        "candidate_count": 0
+      },
+      {
+        "id": "techsoup-offers",
+        "funder_id": "techsoup-global",
+        "name": "Donazioni e offerte tecnologiche TechSoup",
+        "url": "https://support.techsoup.org/hc/en-001/articles/37928263254555-What-offers-are-my-organization-eligible-for",
+        "submission": "da verificare",
+        "monitoring": "direct",
+        "eligibility_note": "Servizi, licenze e hardware in natura o a prezzo ridotto; verificare disponibilità per Italia e qualifica dell’ente.",
+        "benefit_type": "in-kind",
+        "ingest_calls": false,
+        "monitoring_status": "error",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
+        "changed": false,
+        "candidate_count": 0
+      },
+      {
+        "id": "piemonte-editoria",
+        "funder_id": "piemonte",
+        "name": "Sostegno stampa periodica locale",
+        "url": "https://www.regione.piemonte.it/web/temi/sviluppo/interventi-sostegno-della-stampa-informazione-periodica-locale",
+        "submission": "da verificare",
+        "monitoring": "direct",
+        "eligibility_note": "Monitorare nuove edizioni; requisiti editoriali e occupazionali specifici, non presumere ammissibilità del Magazine.",
+        "monitoring_status": "error",
+        "last_checked_at": "2026-12-13T00:52:09+00:00",
+        "changed": false,
+        "candidate_count": 0
       }
     ]
   },
@@ -3667,7 +3811,7 @@
       "program_id": "alba-cultura",
       "new": 0,
       "existing": 0,
-      "rejected": 8
+      "rejected": 7
     },
     {
       "program_id": "bra-associazioni",
@@ -3684,8 +3828,8 @@
     {
       "program_id": "rivoli-associazioni",
       "new": 0,
-      "existing": 1,
-      "rejected": 7
+      "existing": 2,
+      "rejected": 5
     },
     {
       "program_id": "moncalieri-eventi",
@@ -3755,6 +3899,36 @@
     },
     {
       "program_id": "journalismfund-grants",
+      "new": 0,
+      "existing": 0,
+      "rejected": 0
+    },
+    {
+      "program_id": "repubblica-digitale-bandi",
+      "new": 0,
+      "existing": 0,
+      "rejected": 8
+    },
+    {
+      "program_id": "digital-europe-funding",
+      "new": 0,
+      "existing": 0,
+      "rejected": 8
+    },
+    {
+      "program_id": "digital-cultural-heritage",
+      "new": 0,
+      "existing": 0,
+      "rejected": 0
+    },
+    {
+      "program_id": "horizon-cluster2",
+      "new": 0,
+      "existing": 0,
+      "rejected": 0
+    },
+    {
+      "program_id": "piemonte-editoria",
       "new": 0,
       "existing": 0,
       "rejected": 0
