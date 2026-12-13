@@ -567,6 +567,15 @@
       "website": "https://support.techsoup.org/hc/en-001/articles/37928263254555-What-offers-are-my-organization-eligible-for",
       "verification": "da verificare",
       "accepts_applications": null
+    },
+    {
+      "id": "eit-culture",
+      "name": "EIT Culture & Creativity",
+      "type": "europeo",
+      "territory": "Europa",
+      "website": "https://eit-culture-creativity.eu/your-opportunities/calls-funding",
+      "verification": "da verificare",
+      "accepts_applications": null
     }
   ],
   "programs": [
@@ -988,6 +997,15 @@
       "submission": "da verificare",
       "monitoring": "direct",
       "eligibility_note": "Monitorare nuove edizioni; requisiti editoriali e occupazionali specifici, non presumere ammissibilità del Magazine."
+    },
+    {
+      "id": "eit-culture-calls",
+      "funder_id": "eit-culture",
+      "name": "Call innovazione culturale e creativa",
+      "url": "https://eit-culture-creativity.eu/your-opportunities/calls-funding",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Monitorare singole call e requisiti di consorzio o impresa; non presumere apertura o idoneità."
     }
   ]
 }
