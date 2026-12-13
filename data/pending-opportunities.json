@@ -3,7 +3,7 @@
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
-    "adequacy_reason": "Finanzia progetti editoriali transnazionali, non semplicemente un corso lirico: occorre un progetto editoriale distinto e capacità dimostrata nella filiera del libro.",
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. Finanzia progetti editoriali transnazionali, non semplicemente un corso lirico: occorre un progetto editoriale distinto e capacità dimostrata nella filiera del libro.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -60,10 +60,10 @@
     "deadline": "2027-01-27",
     "deadline_source": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "Pagina ufficiale e allegati disponibili consultati",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:46:21+00:00",
+    "detail_checked_at": "2026-12-13T00:42:01+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -101,13 +101,56 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5",
     "issuer": "Creative Europe",
-    "last_seen": "2026-12-12T06:46:21+00:00",
-    "link_checked_at": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
+    "link_checked_at": "2026-12-13T00:42:01+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Finanzia progetti editoriali transnazionali, non semplicemente un corso lirico: occorre un progetto editoriale distinto e capacità dimostrata nella filiera del libro.",
     "opportunity_type": "non classificato",
     "program_id": "creative-europe-culture",
     "programme_objectives_excerpt": "Circolazione della letteratura europea e diversità linguistica, promozione della lettura e condizioni eque per traduttori.",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
       "Progetti culturali con scuole, teatri, enti locali o altri partner"
     ],
@@ -147,9 +190,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "La produzione di contenuti divulgativi lirici non prova il possesso dei requisiti di produttore audiovisivo indipendente.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 40% — Opera+ Magazine. La produzione di contenuti divulgativi lirici non prova il possesso dei requisiti di produttore audiovisivo indipendente.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -210,7 +253,7 @@
     "deadline": "2027-03-02",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "detail_checked_at": "2026-11-18T11:46:53+00:00",
@@ -252,9 +295,55 @@
     "link_status": "raggiungibile",
     "opening_date": "2026-09-30",
     "opening_evidence": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "La produzione di contenuti divulgativi lirici non prova il possesso dei requisiti di produttore audiovisivo indipendente.",
     "opportunity_type": "non classificato",
     "programme_objectives_excerpt": "Rafforzamento della collaborazione europea fra società audiovisive indipendenti nello sviluppo di opere con potenziale internazionale.",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Finalità — revisione individuale precedente da riesaminare",
+        "id": "magazine",
+        "idea": "Produzione e diffusione di contenuti editoriali sulla lirica, nel rispetto dei requisiti editoriali del bando.",
+        "label": "Opera+ Magazine",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "magazine"
+    ],
+    "project_affinity_max": 40,
+    "project_affinity_review_needed": true,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Produzione e diffusione di contenuti editoriali sulla lirica, nel rispetto dei requisiti editoriali del bando.",
       "Progetti culturali con scuole, teatri, enti locali o altri partner"
     ],
     "project_potential": "da valutare",
@@ -297,7 +386,7 @@
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "MEDIA",
     "adequacy_level": 2,
-    "adequacy_reason": "Il Fondo di Beneficenza ammette enti senza fini di lucro legalmente costituiti, con sede in Italia e iscritti ad almeno un registro pubblico: il RUNTS non è obbligatorio in sé, secondo le FAQ ufficiali. Il codice fiscale di Opera+ non dimostra un'iscrizione a un registro pubblico; occorre verificare l'esistenza di un registro idoneo, statuto, atto costitutivo e procedure contabili. Sono pertinenti progetti con impatto sociale documentabile, non un corso di divulgazione privo di destinatari e risultati sociali definiti.",
+    "adequacy_reason": "Massimo tematico: 40% — Sviluppo associativo. Il Fondo di Beneficenza ammette enti senza fini di lucro legalmente costituiti, con sede in Italia e iscritti ad almeno un registro pubblico: il RUNTS non è obbligatorio in sé, secondo le FAQ ufficiali. Il codice fiscale di Opera+ non dimostra un'iscrizione a un registro pubblico; occorre verificare l'esistenza di un registro idoneo, statuto, atto costitutivo e procedure contabili. Sono pertinenti progetti con impatto sociale documentabile, non un corso di divulgazione privo di destinatari e risultati sociali definiti.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -355,10 +444,10 @@
     "deadline": "2026-12-31",
     "deadline_source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:48:47+00:00",
+    "detail_checked_at": "2026-12-13T00:44:09+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -395,13 +484,59 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-11-16T19:13:14+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Il Fondo di Beneficenza ammette enti senza fini di lucro legalmente costituiti, con sede in Italia e iscritti ad almeno un registro pubblico: il RUNTS non è obbligatorio in sé, secondo le FAQ ufficiali. Il codice fiscale di Opera+ non dimostra un'iscrizione a un registro pubblico; occorre verificare l'esistenza di un registro idoneo, statuto, atto costitutivo e procedure contabili. Sono pertinenti progetti con impatto sociale documentabile, non un corso di divulgazione privo di destinatari e risultati sociali definiti.",
     "opportunity_type": "finanziamento potenziale",
     "programme_objectives_excerpt": "Erogazioni liberali per iniziative non profit, valutate in base al potenziale impatto sociale.",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "organization",
+        "idea": "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
+        "label": "Sviluppo associativo",
+        "score": 40
+      }
+    ],
+    "project_affinity_best": [
+      "organization"
+    ],
+    "project_affinity_max": 40,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
     ],
     "project_potential": "valutazione al censimento",
@@ -438,7 +573,7 @@
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "MEDIA",
     "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_reason": "Massimo tematico: 60% — Corsi e formazione. Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "evidenza_mancante:funded_activities_excerpt",
@@ -461,7 +596,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -521,11 +656,11 @@
     "closure_confirmed": false,
     "deadline": "2026-04-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
-    "deadline_verified_at": "2026-12-12T06:47:33+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:07+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:33+00:00",
+    "detail_checked_at": "2026-12-13T00:43:07+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -586,10 +721,56 @@
     "link_status": "raggiungibile",
     "opening_date": "2026-01-08",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "opportunity_type": "non classificato",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "PRIORITA' A PARITA' DI PUNTEGGIO DOMANDE DI SOSTEGNO IDONEE E FINANZIABILI 1 20231154483 385.018,00 154.007,20 23,33 2,92 13",
+    "project_affinity": [
+      {
+        "basis": "Scheda consultata",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 60
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 60,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner"
     ],
     "project_potential": "valutazione al censimento",
@@ -624,7 +805,7 @@
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_reason": "Massimo tematico: 35% — Promozione culturale. Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato",
@@ -649,7 +830,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [],
     "assessment_document_discrepancies": [],
@@ -676,10 +857,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:49:34+00:00",
+    "detail_checked_at": "2026-12-13T00:44:33+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -732,12 +913,57 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://spettacolo.cultura.gov.it/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo",
     "issuer": "Ministero della Cultura",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-12-04T06:18:53+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "opportunity_type": "finanziamento potenziale",
     "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 35
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 35,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
       "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
     ],
@@ -770,7 +996,7 @@
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "MEDIA",
     "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_reason": "Massimo tematico: 74% — Opera+ Atlas. Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "evidenza_mancante:funded_activities_excerpt",
@@ -794,7 +1020,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -839,11 +1065,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
-    "deadline_verified_at": "2026-12-12T06:47:36+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:11+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:36+00:00",
+    "detail_checked_at": "2026-12-13T00:43:11+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -904,12 +1130,61 @@
     "link_status": "raggiungibile",
     "opening_date": "2026-09-10",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "Obiettivo prioritario dell'avviso è contribuire al sostegno degli enti pubblici e privati piemontesi che intendano realizzare interventi di conservazione, catalogazione e digitalizzazione del patrimonio bibliografico di interesse culturale.",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "atlas",
+        "idea": "Catalogazione e valorizzazione digitale dell'offerta operistica e accesso ai dati culturali.",
+        "label": "Opera+ Atlas",
+        "score": 74
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Finalità",
+        "id": "organization",
+        "idea": "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
+        "label": "Sviluppo associativo",
+        "score": 40
+      }
+    ],
+    "project_affinity_best": [
+      "atlas"
+    ],
+    "project_affinity_max": 74,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Catalogazione e valorizzazione digitale dell'offerta operistica e accesso ai dati culturali.",
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+      "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
       "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
-      "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura"
+      "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura",
+      "Opera+ Atlas: dati culturali e accesso digitale al patrimonio operistico"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 343,
@@ -923,7 +1198,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con accesso e promozione della cultura (titolo); Coerenza con contenuti culturali digitali (titolo).",
+    "score_explanation": "Coerenza con accesso e promozione della cultura (titolo); Coerenza con contenuti culturali digitali (titolo); Coerenza con catalogazione e patrimonio culturale digitale (titolo).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "piemonte",
     "source_open_confirmed": false,
@@ -943,9 +1218,9 @@
   },
   {
     "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "fonti_requisiti_da_confrontare"
     ],
@@ -970,7 +1245,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1048,11 +1323,11 @@
     "closure_confirmed": false,
     "deadline": "2026-11-22",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
-    "deadline_verified_at": "2026-12-12T06:47:04+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:42:32+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:04+00:00",
+    "detail_checked_at": "2026-12-13T00:42:32+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1099,15 +1374,58 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-12-07T17:29:48+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "opening_date": "2026-11-06",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "di procedere con il presente provvedimento, per le finalità e motivazioni indicate in premessa, all’approvazione della graduatoria delle Unioni di Comuni idonee all’assegnazione del contributo a sostegno della gestione associata delle funzioni fondamentali comunali, in conto anno 2026, di cui all’Allegato A) del presente provvedimento, che di questo costituisce parte integrante e sostanziale, in osservanza ai criteri",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [],
     "project_potential": "valutazione al censimento",
     "public_id": 342,
@@ -1139,7 +1457,7 @@
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "evidenza_mancante:funded_activities_excerpt",
@@ -1162,7 +1480,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1208,11 +1526,11 @@
     "closure_confirmed": false,
     "deadline": "2026-03-30",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
-    "deadline_verified_at": "2026-12-12T06:47:38+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:13+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:38+00:00",
+    "detail_checked_at": "2026-12-13T00:43:13+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1273,9 +1591,52 @@
     "link_status": "raggiungibile",
     "opening_date": "2025-12-19",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "opportunity_type": "non classificato",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "merito delle domande ordinate per punteggio e, in caso di parità, secondo i criteri di priorità accessoria, distinguendo tra domande con copertura finanziaria e domande senza copertura finanziaria; vista la determinazione dirigenziale n. 600 del 12 giugno 2026, con la quale è stata rettificata la graduatoria delle domande ammissibili approvata con la Determinazione dirigenziale n. 533 del 21 maggio 2026;",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [],
     "project_potential": "valutazione al censimento",
     "public_id": 344,
@@ -1307,7 +1668,7 @@
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "MEDIA",
     "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_reason": "Massimo tematico: 74% — Corsi e formazione. Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato",
@@ -1330,7 +1691,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1377,10 +1738,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:48:08+00:00",
+    "detail_checked_at": "2026-12-13T00:43:39+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1422,14 +1783,60 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-3",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-12-10T04:37:36+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "torino-contributi",
     "programme_objectives_excerpt": "soggetti territoriali con l’obiettivo di mettere alimenti freschi a disposizione di chi ne ha bisogno, promuovendo la prossimità nella catena produttiva e di consumo.  Accessibilità locali commerciali e formazione",
+    "project_affinity": [
+      {
+        "basis": "Finalità",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 74
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 74,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
     ],
     "project_potential": "valutazione al censimento",
@@ -1459,9 +1866,9 @@
   },
   {
     "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_label": "ALTA",
+    "adequacy_level": 3,
+    "adequacy_reason": "Massimo tematico: 75% — Promozione culturale. I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "fonti_requisiti_da_confrontare"
     ],
@@ -1485,7 +1892,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "alta",
     "assessment_document_diagnostics": [
       {
@@ -1541,11 +1948,11 @@
     "closure_confirmed": false,
     "deadline": "2025-09-25",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/residenze-artistiche-avviso-pubblico-finanziamento-lindividuazione-cinque-residenze-artisti-nei",
-    "deadline_verified_at": "2026-12-12T06:47:40+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:14+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:40+00:00",
+    "detail_checked_at": "2026-12-13T00:43:14+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1606,10 +2013,56 @@
     "link_status": "raggiungibile",
     "opening_date": "2025-08-07",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/residenze-artistiche-avviso-pubblico-finanziamento-lindividuazione-cinque-residenze-artisti-nei",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "finalità e gli obiettivi contenuti nell’articolo 1 dell’Intesa e sotto riportati. Le Regioni si prefiggono, grazie al cofinanziamento del Ministero della Cultura/Direzione Generale Spettacolo (MiC/DGS), la realizzazione nel corso del triennio di attività aggiuntive rispetto a quelle prioritariamente sostenute con il finanziamento regionale, affinché si insedino, sviluppino e",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 75
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 75,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
       "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
       "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
@@ -1645,9 +2098,9 @@
   },
   {
     "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_label": "ALTA",
+    "adequacy_level": 3,
+    "adequacy_reason": "Massimo tematico: 75% — Promozione culturale. I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "fonti_requisiti_da_confrontare"
     ],
@@ -1671,7 +2124,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "alta",
     "assessment_document_diagnostics": [
       {
@@ -1727,11 +2180,11 @@
     "closure_confirmed": false,
     "deadline": "2025-09-25",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/residenze-artistiche-avviso-pubblico-finanziamento-lindividuazione-un-centro-residenza-nel-settore",
-    "deadline_verified_at": "2026-12-12T06:47:42+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:16+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:42+00:00",
+    "detail_checked_at": "2026-12-13T00:43:16+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1792,11 +2245,58 @@
     "link_status": "raggiungibile",
     "opening_date": "2025-08-07",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/residenze-artistiche-avviso-pubblico-finanziamento-lindividuazione-un-centro-residenza-nel-settore",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "finalità e gli obiettivi contenuti nell’articolo 1 dell’Intesa e sotto riportati. Le Regioni si prefiggono, grazie al cofinanziamento del Ministero della Cultura/Direzione Generale Spettacolo (MiC/DGS), la realizzazione nel corso del triennio di attività aggiuntive rispetto a quelle prioritariamente sostenute con il finanziamento regionale, affinché si insedino, sviluppino e",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 75
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 75,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
-      "Incontri e percorsi di divulgazione culturale per ampliare i pubblici"
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+      "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 350,
@@ -1810,7 +2310,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con accesso e promozione della cultura (titolo).",
+    "score_explanation": "Coerenza con accesso e promozione della cultura (titolo); Coerenza con sviluppo associativo (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "piemonte",
     "source_open_confirmed": false,
@@ -1829,9 +2329,9 @@
   },
   {
     "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Massimo tematico: 30% — Promozione culturale. Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "evidenza_mancante:programme_objectives_excerpt",
@@ -1856,7 +2356,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1901,11 +2401,11 @@
     "closure_confirmed": false,
     "deadline": "2025-09-25",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/cinema-audiovisivo-multimedialita-avviso-pubblico-finanziamento-invito-alla-presentazione-progetti-0",
-    "deadline_verified_at": "2026-12-12T06:47:44+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:18+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:44+00:00",
+    "detail_checked_at": "2026-12-13T00:43:18+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1965,12 +2465,58 @@
     "link_status": "raggiungibile",
     "opening_date": "2025-08-07",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/cinema-audiovisivo-multimedialita-avviso-pubblico-finanziamento-invito-alla-presentazione-progetti-0",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 15
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Scheda consultata",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 30
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 30,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
       "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
-      "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura"
+      "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura",
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 347,
@@ -1984,7 +2530,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con accesso e promozione della cultura (contenuto della scheda); Coerenza con contenuti culturali digitali (titolo).",
+    "score_explanation": "Coerenza con accesso e promozione della cultura (contenuto della scheda); Coerenza con contenuti culturali digitali (titolo); Coerenza con sviluppo associativo (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "piemonte",
     "source_open_confirmed": false,
@@ -2003,9 +2549,9 @@
   },
   {
     "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Massimo tematico: 30% — Promozione culturale. Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "fonti_requisiti_da_confrontare"
     ],
@@ -2032,7 +2578,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2088,11 +2634,11 @@
     "closure_confirmed": false,
     "deadline": "2025-09-25",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/rievocazioni-carnevali-storici-avviso-pubblico-finanziamento-invito-alla-presentazione-progetti",
-    "deadline_verified_at": "2026-12-12T06:47:45+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:19+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:45+00:00",
+    "detail_checked_at": "2026-12-13T00:43:19+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2152,11 +2698,57 @@
     "link_status": "raggiungibile",
     "opening_date": "2025-08-07",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/rievocazioni-carnevali-storici-avviso-pubblico-finanziamento-invito-alla-presentazione-progetti",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Scheda consultata",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 30
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 30,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
-      "Incontri e percorsi di divulgazione culturale per ampliare i pubblici"
+      "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 351,
@@ -2170,7 +2762,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con accesso e promozione della cultura (contenuto della scheda).",
+    "score_explanation": "Coerenza con accesso e promozione della cultura (contenuto della scheda); Coerenza con sviluppo associativo (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "piemonte",
     "source_open_confirmed": false,
@@ -2190,7 +2782,7 @@
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "MEDIA",
     "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_reason": "Massimo tematico: 40% — Promozione culturale. Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "evidenza_mancante:funded_activities_excerpt",
@@ -2213,7 +2805,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2259,11 +2851,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-libro-lettura-dei-premi-dei-concorsi-letterari",
-    "deadline_verified_at": "2026-12-12T06:47:49+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:22+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:49+00:00",
+    "detail_checked_at": "2026-12-13T00:43:22+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2325,10 +2917,58 @@
     "link_status": "raggiungibile",
     "opening_date": "2026-09-10",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-libro-lettura-dei-premi-dei-concorsi-letterari",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "Obiettivo prioritario del seguente avviso è contribuire alla diffusione dell’abitudine alla lettura e al rafforzamento del suo valore sociale come strumento per la crescita individuale e per lo sviluppo civile, sociale ed economico e quale fondamento per il benessere della cittadinanza, per l’inclusione e per la coesione sociale, favorendo la crescita e il radicamento delle iniziative e delle organizzazioni culturali.",
-    "project_ideas": [],
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 40,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
+    ],
     "project_potential": "valutazione al censimento",
     "public_id": 348,
     "public_id_aliases": [],
@@ -2341,7 +2981,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation": "Coerenza con sviluppo associativo (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "piemonte",
     "source_open_confirmed": false,
@@ -2357,9 +2997,9 @@
   },
   {
     "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "ALTA",
-    "adequacy_level": 3,
-    "adequacy_reason": "Dalla documentazione consultata emergono: educazione, scuole e giovani, comunità, inclusione e partecipazione.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 60% — Corsi e formazione. Dalla documentazione consultata emergono: educazione, scuole e giovani, comunità, inclusione e partecipazione.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "evidenza_mancante:programme_objectives_excerpt",
@@ -2382,7 +3022,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "media",
     "assessment_document_diagnostics": [
       {
@@ -2423,11 +3063,11 @@
     "closure_confirmed": false,
     "deadline": "2026-03-24",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-ai-comuni-piemontesi-promozione-interventi-lattivita-sportiva-base-sui",
-    "deadline_verified_at": "2026-12-12T06:47:51+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:43:25+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:51+00:00",
+    "detail_checked_at": "2026-12-13T00:43:25+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2488,10 +3128,56 @@
     "link_status": "raggiungibile",
     "opening_date": "2025-12-24",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-ai-comuni-piemontesi-promozione-interventi-lattivita-sportiva-base-sui",
+    "operational_adequacy_label": "ALTA",
+    "operational_adequacy_reason": "Dalla documentazione consultata emergono: educazione, scuole e giovani, comunità, inclusione e partecipazione.",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Scheda consultata",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 60
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 60,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
     ],
@@ -2527,7 +3213,7 @@
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "MEDIA",
     "adequacy_level": 2,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_reason": "Massimo tematico: 60% — Opera+ Magazine. Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "adequacy_verification_flags": [
       "fonti_requisiti_da_confrontare"
     ],
@@ -2552,7 +3238,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2610,11 +3296,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-valorizzazione-imprese-editoriali-librerie-indipendenti-piemonte",
-    "deadline_verified_at": "2026-12-12T06:47:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:42:29+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:00+00:00",
+    "detail_checked_at": "2026-12-13T00:42:29+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2669,20 +3355,69 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-valorizzazione-imprese-editoriali-librerie-indipendenti-piemonte",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-12-12T06:46:21+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "opening_date": "2026-09-10",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-valorizzazione-imprese-editoriali-librerie-indipendenti-piemonte",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
     "opportunity_type": "finanziamento potenziale",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "culturali, che individua gli obiettivi, le priorità strategiche e le linee guida di intervento per l’organizzazione delle attività e la realizzazione delle iniziative previste dalla legge; il comma 4 lettera c) dello stesso articolo 6 precisa che il Programma triennale contiene tra l’altro le linee di indirizzo e le priorità per l’impiego delle risorse finanziarie da destinare ai diversi settori d’intervento;",
-    "project_ideas": [],
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Scheda consultata",
+        "id": "magazine",
+        "idea": "Produzione e diffusione di contenuti editoriali sulla lirica, nel rispetto dei requisiti editoriali del bando.",
+        "label": "Opera+ Magazine",
+        "score": 60
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "magazine"
+    ],
+    "project_affinity_max": 60,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Produzione e diffusione di contenuti editoriali sulla lirica, nel rispetto dei requisiti editoriali del bando.",
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+      "Opera+ Magazine: produzione e diffusione di contenuti editoriali culturali"
+    ],
     "project_potential": "valutazione al censimento",
     "public_id": 353,
     "public_id_aliases": [],
-    "relevance": 20,
+    "relevance": 45,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
     "requirement_coverage_status": "senza_requisiti_confrontabili",
     "requirement_evidence_count": 0,
@@ -2691,7 +3426,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation": "Coerenza con editoria e informazione culturale (titolo).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "piemonte",
     "source_open_confirmed": false,
@@ -2699,7 +3434,9 @@
     "status": "chiuso",
     "status_basis": "scadenza trascorsa",
     "summary": "L’obiettivo prioritario dell’avviso è quello di sostenere, promuovere e valorizzare lo sviluppo della piccola imprenditoria editoriale indipendente e delle librerie indipendenti del Piemonte, quali elementi del sistema di produzione e diffusione del libro e de",
-    "themes": [],
+    "themes": [
+      "editoria e informazione"
+    ],
     "title": "Per saperne di più su Contributo 2026 per promozione e valorizzazione delle imprese editoriali e delle librerie indipendenti del Piemonte",
     "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
     "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-valorizzazione-imprese-editoriali-librerie-indipendenti-piemonte",
@@ -2707,9 +3444,9 @@
   },
   {
     "adequacy_basis": "Evidenze di fonte",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione. La tipologia della procedura non è ancora accertata.",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. Dalla documentazione consultata emergono: comunità, inclusione e partecipazione. La tipologia della procedura non è ancora accertata.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "evidenza_mancante:requirements_excerpt",
@@ -2732,7 +3469,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, contenuto della scheda",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "media",
     "assessment_document_diagnostics": [
       {
@@ -2747,7 +3484,7 @@
         "url": "https://bandi.regione.piemonte.it/system/files/Invito%20Bando%20IS.pdf"
       }
     ],
-    "assessment_document_discrepancies": null,
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [
       {
         "reason": "nessuna_evidenza_estratta",
@@ -2776,11 +3513,11 @@
     "closure_confirmed": true,
     "deadline": "2026-12-11",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-efficienza-energetica-fonti-rinnovabili-negli-edifici-strutture-impianti-pubblici-destinati-ad",
-    "deadline_verified_at": "2026-12-12T06:47:06+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "deadline_verified_at": "2026-12-13T00:42:34+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:47:06+00:00",
+    "detail_checked_at": "2026-12-13T00:42:34+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2835,15 +3572,58 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-efficienza-energetica-fonti-rinnovabili-negli-edifici-strutture-impianti-pubblici-destinati-ad",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-12-12T06:46:21+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "opening_date": "2026-04-10",
     "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-efficienza-energetica-fonti-rinnovabili-negli-edifici-strutture-impianti-pubblici-destinati-ad",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione. La tipologia della procedura non è ancora accertata.",
     "opportunity_type": "non classificato",
     "program_id": "regione-bandi",
     "programme_objectives_excerpt": "resilienza''. Obiettivo specifico 2.1 ''Promuovere l'efficienza energetica'' e Obiettivo specifico 2.2 ''Promuovere le energie rinnovabili'' - Proroga del termine di apertura del bando a sportello''Efficienza energetica ed energie rinnova bili negli edifici, strutture e impianti pubblici destinati ad attività sportive...",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
       "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura"
     ],
@@ -2881,7 +3661,7 @@
     "adequacy_basis": "Evidenze di fonte",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
-    "adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_reason": "Massimo tematico: 35% — Promozione culturale. Attività finanziabili o beneficiari non documentati in modo completo",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato",
@@ -2906,10 +3686,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-12T06:46:21+00:00",
+    "assessment_checked_at": "2026-12-13T00:42:01+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 1,
     "assessment_evidence_source": null,
@@ -2933,10 +3713,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:49:31+00:00",
+    "detail_checked_at": "2026-12-13T00:44:32+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2989,12 +3769,57 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://spettacolo.cultura.gov.it/bando-per-la-promozione-della-musica-jazz-2026-decreto-direttoriale-di-decadenza-del-contributo-assegnato-a-empoli-jazz",
     "issuer": "Ministero della Cultura",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-12-12T06:46:21+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
     "opportunity_type": "finanziamento potenziale",
     "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 35
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 35,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
       "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
     ],
@@ -3027,9 +3852,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "Laboratori lirici interculturali possono essere parte di uno scambio non formale; verificare partner, ruolo attivo dei giovani e obiettivi educativi. La scheda è una sintesi dell'azione KA1 gioventù, non un unico formulario.",
+    "adequacy_label": "ALTA",
+    "adequacy_level": 3,
+    "adequacy_reason": "Massimo tematico: 90% — Corsi e formazione. Laboratori lirici interculturali possono essere parte di uno scambio non formale; verificare partner, ruolo attivo dei giovani e obiettivi educativi. La scheda è una sintesi dell'azione KA1 gioventù, non un unico formulario.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -3089,10 +3914,10 @@
     "deadline": "2027-02-11",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:48:49+00:00",
+    "detail_checked_at": "2026-12-13T00:44:11+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3129,13 +3954,60 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Laboratori lirici interculturali possono essere parte di uno scambio non formale; verificare partner, ruolo attivo dei giovani e obiettivi educativi. La scheda è una sintesi dell'azione KA1 gioventù, non un unico formulario.",
     "opportunity_type": "non classificato",
     "programme_objectives_excerpt": "Apprendimento interculturale non formale e partecipazione civica dei giovani.",
+    "project_affinity": [
+      {
+        "basis": "Attività finanziabili",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 90
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 90,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
       "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
@@ -3180,9 +4052,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Progetti giudiziari specializzati, non divulgazione musicale. Un eventuale ruolo tecnologico richiederebbe un progetto giudiziario e una rete effettiva.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 65% — Corsi e formazione. Progetti giudiziari specializzati, non divulgazione musicale. Un eventuale ruolo tecnologico richiederebbe un progetto giudiziario e una rete effettiva.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -3252,10 +4124,10 @@
     "deadline": "2027-03-04",
     "deadline_source": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:49:26+00:00",
+    "detail_checked_at": "2026-12-13T00:44:27+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3306,9 +4178,57 @@
     "link_status": "raggiungibile",
     "opening_date": "2026-10-28",
     "opening_evidence": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Progetti giudiziari specializzati, non divulgazione musicale. Un eventuale ruolo tecnologico richiederebbe un progetto giudiziario e una rete effettiva.",
     "opportunity_type": "finanziamento potenziale",
     "programme_objectives_excerpt": "Migliorare le competenze dei professionisti della giustizia nel diritto UE e nei diritti fondamentali.",
+    "project_affinity": [
+      {
+        "basis": "Attività finanziabili — revisione individuale precedente da riesaminare",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 65
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Attività finanziabili — revisione individuale precedente da riesaminare",
+        "id": "atlas",
+        "idea": "Catalogazione e valorizzazione digitale dell'offerta operistica e accesso ai dati culturali.",
+        "label": "Opera+ Atlas",
+        "score": 50
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Attività finanziabili — revisione individuale precedente da riesaminare",
+        "id": "organization",
+        "idea": "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
+        "label": "Sviluppo associativo",
+        "score": 50
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 65,
+    "project_affinity_review_needed": true,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+      "Catalogazione e valorizzazione digitale dell'offerta operistica e accesso ai dati culturali.",
+      "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
       "Progetti culturali con scuole, teatri, enti locali o altri partner"
@@ -3362,9 +4282,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "La call richiede un intervento concreto su uno spazio verde con coinvolgimento di gruppi lontani dai temi climatici. Una semplice iniziativa lirica non soddisfa questa finalità. È richiesto almeno un anno di registrazione dell'ente.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 40% — Promozione culturale. La call richiede un intervento concreto su uno spazio verde con coinvolgimento di gruppi lontani dai temi climatici. Una semplice iniziativa lirica non soddisfa questa finalità. È richiesto almeno un anno di registrazione dell'ente.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -3434,10 +4354,10 @@
     "deadline": "2026-12-23",
     "deadline_source": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:49:26+00:00",
+    "detail_checked_at": "2026-12-13T00:44:28+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3486,10 +4406,57 @@
     "link_checked_at": "2026-11-23T16:29:17+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "La call richiede un intervento concreto su uno spazio verde con coinvolgimento di gruppi lontani dai temi climatici. Una semplice iniziativa lirica non soddisfa questa finalità. È richiesto almeno un anno di registrazione dell'ente.",
     "opportunity_type": "non classificato",
     "programme_objectives_excerpt": "Coinvolgere persone distanti dalle questioni ecologiche attraverso il recupero partecipato di spazi verdi di prossimità.",
+    "project_affinity": [
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 15
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità — revisione individuale precedente da riesaminare",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 40,
+    "project_affinity_review_needed": true,
+    "project_affinity_version": 1,
     "project_ideas": [
-      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner"
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 296,
@@ -3517,7 +4484,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo).",
+    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con sviluppo associativo (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
@@ -3535,9 +4502,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "L'educazione artistica può sostenere la partecipazione giovanile, ma serve una rete europea e un progetto di cittadinanza, non un corso lirico autonomo.",
+    "adequacy_label": "ALTA",
+    "adequacy_level": 3,
+    "adequacy_reason": "Massimo tematico: 90% — Corsi e formazione. L'educazione artistica può sostenere la partecipazione giovanile, ma serve una rete europea e un progetto di cittadinanza, non un corso lirico autonomo.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -3597,10 +4564,10 @@
     "deadline": "2027-03-02",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:48:49+00:00",
+    "detail_checked_at": "2026-12-13T00:44:11+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3639,16 +4606,63 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka-3-european-youth-together-6/?utm_source=rss&utm_medium=rss&utm_campaign=ka-3-european-youth-together-6",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "L'educazione artistica può sostenere la partecipazione giovanile, ma serve una rete europea e un progetto di cittadinanza, non un corso lirico autonomo.",
     "opportunity_type": "call progettuale da verificare",
     "programme_objectives_excerpt": "Rafforzare le reti giovanili europee e la partecipazione civica.",
+    "project_affinity": [
+      {
+        "basis": "Attività finanziabili",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 90
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 90,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Workshop, masterclass e preparazione all'opera in collaborazione con teatri",
-      "Progetti culturali con scuole, teatri, enti locali o altri partner"
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 325,
@@ -3671,7 +4685,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con attività culturali e spettacolo dal vivo (contenuto della scheda); Possibilità progettuale in partenariato (titolo).",
+    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con attività culturali e spettacolo dal vivo (contenuto della scheda); Coerenza con sviluppo associativo (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
@@ -3689,9 +4703,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
-    "adequacy_reason": "La divulgazione lirica per adulti è coerente con l'educazione non formale; serve però un progetto di mobilità con obiettivi di apprendimento e soggetti ospitanti. Verificare attività svolte, capacità operativa e condizioni nazionali.",
+    "adequacy_label": "ALTA",
+    "adequacy_level": 3,
+    "adequacy_reason": "Massimo tematico: 90% — Corsi e formazione. La divulgazione lirica per adulti è coerente con l'educazione non formale; serve però un progetto di mobilità con obiettivi di apprendimento e soggetti ospitanti. Verificare attività svolte, capacità operativa e condizioni nazionali.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -3751,10 +4765,10 @@
     "deadline": "2027-02-18",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:48:50+00:00",
+    "detail_checked_at": "2026-12-13T00:44:12+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3791,13 +4805,60 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-delleducazione-degli-adulti-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-delleducazione-degli-adulti-5",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "La divulgazione lirica per adulti è coerente con l'educazione non formale; serve però un progetto di mobilità con obiettivi di apprendimento e soggetti ospitanti. Verificare attività svolte, capacità operativa e condizioni nazionali.",
     "opportunity_type": "non classificato",
     "programme_objectives_excerpt": "Sviluppo dell'apprendimento non professionale degli adulti, inclusione e competenze degli educatori.",
+    "project_affinity": [
+      {
+        "basis": "Attività finanziabili",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 90
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 90,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Percorsi culturali per adulti, educazione permanente e incontri introduttivi",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
@@ -3841,9 +4902,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "L'insegnamento culturale non professionale non equivale a formazione VET; occorrono un progetto di competenze professionali e un soggetto ammissibile.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 65% — Corsi e formazione. L'insegnamento culturale non professionale non equivale a formazione VET; occorrono un progetto di competenze professionali e un soggetto ammissibile.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -3906,10 +4967,10 @@
     "deadline": "2027-02-18",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:49:27+00:00",
+    "detail_checked_at": "2026-12-13T00:44:28+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3950,9 +5011,55 @@
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "L'insegnamento culturale non professionale non equivale a formazione VET; occorrono un progetto di competenze professionali e un soggetto ammissibile.",
     "opportunity_type": "non classificato",
     "programme_objectives_excerpt": "Miglioramento della qualità dell'istruzione e formazione professionale e delle competenze per il lavoro.",
+    "project_affinity": [
+      {
+        "basis": "Finalità — revisione individuale precedente da riesaminare",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 65
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 65,
+    "project_affinity_review_needed": true,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
       "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
     ],
@@ -3995,9 +5102,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Il premio riguarda autonomia economica ed educazione finanziaria delle donne, non formazione musicale generica. Le associazioni formalmente costituite possono essere ammesse anche senza RUNTS, ma devono presentare un progetto con impatto pertinente.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 65% — Corsi e formazione. Il premio riguarda autonomia economica ed educazione finanziaria delle donne, non formazione musicale generica. Le associazioni formalmente costituite possono essere ammesse anche senza RUNTS, ma devono presentare un progetto con impatto pertinente.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -4067,10 +5174,10 @@
     "deadline": "2026-12-20",
     "deadline_source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:49:27+00:00",
+    "detail_checked_at": "2026-12-13T00:44:29+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4120,10 +5227,57 @@
     "link_status": "raggiungibile",
     "opening_date": "2026-10-05",
     "opening_evidence": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Il premio riguarda autonomia economica ed educazione finanziaria delle donne, non formazione musicale generica. Le associazioni formalmente costituite possono essere ammesse anche senza RUNTS, ma devono presentare un progetto con impatto pertinente.",
     "opportunity_type": "call progettuale da verificare",
     "programme_objectives_excerpt": "Migliorare l'autonomia economica delle donne e sostenere l'alfabetizzazione finanziaria.",
+    "project_affinity": [
+      {
+        "basis": "Attività finanziabili — revisione individuale precedente da riesaminare",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 65
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 15
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 65,
+    "project_affinity_review_needed": true,
+    "project_affinity_version": 1,
     "project_ideas": [
-      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner"
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 305,
@@ -4146,7 +5300,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo).",
+    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con sviluppo associativo (titolo).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
@@ -4164,9 +5318,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Il bando CERV-2026-CITIZENS-VALUES NON finanzia direttamente un progetto didattico culturale di un piccolo ente: seleziona intermediari per assegnare e gestire sovvenzioni a terzi, con budget progettuale di 2,5–6 milioni di euro ed esperienza documentata di almeno tre anni nella formazione/capacity building delle OSC e gestione di contributi. Opera+ è stata costituita il 23/04/2026 e dichiara nessuna attività precedente: non ha i requisiti dichiarati per candidarsi come intermediario singolo. Possibile futura partecipazione a bandi a cascata indetti dagli intermediari selezionati, non equivalenti alla presente call.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 65% — Sviluppo associativo. Il bando CERV-2026-CITIZENS-VALUES NON finanzia direttamente un progetto didattico culturale di un piccolo ente: seleziona intermediari per assegnare e gestire sovvenzioni a terzi, con budget progettuale di 2,5–6 milioni di euro ed esperienza documentata di almeno tre anni nella formazione/capacity building delle OSC e gestione di contributi. Opera+ è stata costituita il 23/04/2026 e dichiara nessuna attività precedente: non ha i requisiti dichiarati per candidarsi come intermediario singolo. Possibile futura partecipazione a bandi a cascata indetti dagli intermediari selezionati, non equivalenti alla presente call.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -4232,10 +5386,10 @@
     "deadline": "2027-02-24",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:49:28+00:00",
+    "detail_checked_at": "2026-12-13T00:44:29+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4285,9 +5439,55 @@
     "link_status": "raggiungibile",
     "opening_date": "2026-10-27",
     "opening_evidence": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Il bando CERV-2026-CITIZENS-VALUES NON finanzia direttamente un progetto didattico culturale di un piccolo ente: seleziona intermediari per assegnare e gestire sovvenzioni a terzi, con budget progettuale di 2,5–6 milioni di euro ed esperienza documentata di almeno tre anni nella formazione/capacity building delle OSC e gestione di contributi. Opera+ è stata costituita il 23/04/2026 e dichiara nessuna attività precedente: non ha i requisiti dichiarati per candidarsi come intermediario singolo. Possibile futura partecipazione a bandi a cascata indetti dagli intermediari selezionati, non equivalenti alla presente call.",
     "opportunity_type": "non classificato",
     "programme_objectives_excerpt": "Rafforzare organizzazioni della società civile a tutela dei valori UE attraverso intermediari che finanziano e accompagnano terzi.",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Attività finanziabili — revisione individuale precedente da riesaminare",
+        "id": "organization",
+        "idea": "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
+        "label": "Sviluppo associativo",
+        "score": 65
+      }
+    ],
+    "project_affinity_best": [
+      "organization"
+    ],
+    "project_affinity_max": 65,
+    "project_affinity_review_needed": true,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Rafforzamento organizzativo e tecnologico di Opera+, inclusi servizi e dotazioni ammissibili.",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
       "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura"
     ],
@@ -4337,7 +5537,7 @@
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
-    "adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali ",
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. Requisito documentato attualmente non soddisfatto per la candidatura diretta: Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali ",
     "adequacy_verification_flags": [
       "candidatura_diretta_non_dimostrata"
     ],
@@ -4430,11 +5630,52 @@
     "link_status": "raggiungibile",
     "opening_date": "2026-11-03",
     "opening_evidence": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Requisito documentato attualmente non soddisfatto per la candidatura diretta: Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali ",
     "opportunity_type": "non classificato",
     "programme_objectives_excerpt": "Sostegno al Fondo Nazionale per la Rievocazione Storica, disciplina del D.M. 20 marzo 2025 n. 75.",
-    "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
     ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [],
     "project_potential": "valutazione al censimento",
     "public_id": 254,
     "public_id_aliases": [],
@@ -4449,7 +5690,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda).",
+    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
@@ -4467,7 +5708,7 @@
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "BASSA",
     "adequacy_level": 1,
-    "adequacy_reason": "La seconda fase CoPower richiede interventi concreti di prevenzione e contrasto della violenza di genere e servizi coerenti con le due linee di intervento. La divulgazione lirica generica non è sufficiente; eventuale attività educativa deve inserirsi in una proposta specialistica.",
+    "adequacy_reason": "Massimo tematico: 15% — Sviluppo associativo. La seconda fase CoPower richiede interventi concreti di prevenzione e contrasto della violenza di genere e servizi coerenti con le due linee di intervento. La divulgazione lirica generica non è sufficiente; eventuale attività educativa deve inserirsi in una proposta specialistica.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -4534,10 +5775,10 @@
     "deadline": "2027-03-01",
     "deadline_source": "https://www.oxfamitalia.org/copower/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:48:50+00:00",
+    "detail_checked_at": "2026-12-13T00:44:12+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4582,19 +5823,66 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-12-02T00:22:56+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "opening_date": "2026-12-01",
     "opening_evidence": "https://www.oxfamitalia.org/copower/",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "La seconda fase CoPower richiede interventi concreti di prevenzione e contrasto della violenza di genere e servizi coerenti con le due linee di intervento. La divulgazione lirica generica non è sufficiente; eventuale attività educativa deve inserirsi in una proposta specialistica.",
     "opportunity_type": "finanziamento potenziale",
     "programme_objectives_excerpt": "Rafforzare i sistemi di protezione e ridurre pratiche dannose con approccio intersezionale, centrato sulle persone sopravvissute alla violenza.",
-    "project_ideas": [],
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 15
+      }
+    ],
+    "project_affinity_best": [
+      "organization"
+    ],
+    "project_affinity_max": 15,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
+    ],
     "project_potential": "valutazione al censimento",
     "public_id": 334,
     "public_id_aliases": [],
-    "relevance": 20,
+    "relevance": 40,
     "relevance_basis": "corrispondenza tematica preliminare sul titolo",
     "requirement_coverage_status": "confronti_documentati",
     "requirement_evidence_count": 2,
@@ -4612,7 +5900,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation": "Coerenza con sviluppo associativo (titolo).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
@@ -4620,7 +5908,9 @@
     "status": "non verificato",
     "status_basis": "Apertura dichiarata da ente o portale istituzionale; verifica valida per periodo limitato",
     "status_evidence": "https://www.oxfamitalia.org/copower/",
-    "themes": [],
+    "themes": [
+      "sviluppo associativo"
+    ],
     "title": "Bando CoPower per contrastare la violenza di genere – seconda fase Sostegno a progetti realizzati in Italia da organizzazioni non profit per prevenire e contrastare la violenza di genere attraverso servizi di tutela e pr",
     "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
     "url": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
@@ -4628,9 +5918,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "La finalità specifica è lo sport: la formazione musicale non dimostra l'esercizio di attività sportive di base.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 65% — Corsi e formazione. La finalità specifica è lo sport: la formazione musicale non dimostra l'esercizio di attività sportive di base.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -4690,10 +5980,10 @@
     "deadline": "2027-02-11",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:48:51+00:00",
+    "detail_checked_at": "2026-12-13T00:44:13+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4730,14 +6020,61 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka1-mobilita-del-personale-nel-settore-dello-sport-3/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-del-personale-nel-settore-dello-sport-3",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "La finalità specifica è lo sport: la formazione musicale non dimostra l'esercizio di attività sportive di base.",
     "opportunity_type": "non classificato",
     "programme_objectives_excerpt": "Migliorare le competenze degli operatori dello sport di base.",
+    "project_affinity": [
+      {
+        "basis": "Attività finanziabili — revisione individuale precedente da riesaminare",
+        "id": "education",
+        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+        "label": "Corsi e formazione",
+        "score": 65
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "education"
+    ],
+    "project_affinity_max": 65,
+    "project_affinity_review_needed": true,
+    "project_affinity_version": 1,
     "project_ideas": [
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
+      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
+      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 326,
@@ -4760,7 +6097,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda).",
+    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda); Coerenza con sviluppo associativo (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
@@ -4776,9 +6113,9 @@
   },
   {
     "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "BASSA",
-    "adequacy_level": 1,
-    "adequacy_reason": "Il premio riguarda progetti sociali già avviati con benefici per la comunità. La sola progettazione di un futuro corso non basta: occorrono attività effettivamente in corso, impatto e sostenibilità documentabili.",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 40% — Promozione culturale. Il premio riguarda progetti sociali già avviati con benefici per la comunità. La sola progettazione di un futuro corso non basta: occorrono attività effettivamente in corso, impatto e sostenibilità documentabili.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
       "stato_candidatura_non_verificato"
@@ -4838,10 +6175,10 @@
     "deadline": "2027-01-14",
     "deadline_source": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-13T00:42:01+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:48:48+00:00",
+    "detail_checked_at": "2026-12-13T00:44:10+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4878,15 +6215,61 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-12T06:46:21+00:00",
+    "last_seen": "2026-12-13T00:42:01+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "opening_date": "2026-12-01",
     "opening_evidence": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Il premio riguarda progetti sociali già avviati con benefici per la comunità. La sola progettazione di un futuro corso non basta: occorrono attività effettivamente in corso, impatto e sostenibilità documentabili.",
     "opportunity_type": "finanziamento potenziale",
     "programme_objectives_excerpt": "Riconoscere iniziative che migliorano coesione sociale, inclusione e condizioni di vita nei Paesi membri CEB.",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità — revisione individuale precedente da riesaminare",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 40,
+    "project_affinity_review_needed": true,
+    "project_affinity_version": 1,
     "project_ideas": [
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
       "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
       "Progetti culturali con scuole, teatri, enti locali o altri partner"
     ],
