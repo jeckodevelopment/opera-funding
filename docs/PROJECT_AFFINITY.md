@@ -20,3 +20,7 @@ Il vecchio indicatore è conservato come giudizio operativo distinto, non visual
 ## Fonti e verifiche successive
 
 Riesaminare le fonti già censite e qualificare nuove pagine istituzionali. Esempi: Journalismfund Europe (giornalismo specialistico: verificare condizioni, non assumere che il Magazine sia una testata ammissibile); Digital Library MiC (distinguere appalti da bandi); programmi non profit di servizi tecnologici, Digital Europe e programmi europei trasversali. Non sono bandi aperti per definizione. 
+
+## Riesame del 13 dicembre 2026
+
+Tutte le 36 revisioni segnalate dal primo ricalcolo (13 aperte, 23 storiche) sono state riesaminate per cinque ambiti sulle evidenze già conservate; non è una nuova verifica integrale degli allegati. Il registro config/project_affinity_reviews.json associa la decisione a identità, fonte e snapshot esatto degli estratti e della revisione: se variano, il giudizio automatico torna applicabile. Ammissibilità e impedimenti restano invariati. Sono aggiunti otto programmi di monitoraggio: Fondo per la Repubblica Digitale, Digital Europe (due pagine), Horizon Cluster 2, Google, Microsoft, TechSoup, editoria Regione Piemonte. I programmi in natura sono monitorati ma non acquisiti come bandi monetari. Nessuna apertura, candidatura o valore economico presunto.

@@ -513,6 +513,60 @@
       "website": "https://digitallibrary.cultura.gov.it/amministrazione-trasparente/",
       "verification": "da verificare",
       "accepts_applications": null
+    },
+    {
+      "id": "repubblica-digitale",
+      "name": "Fondo per la Repubblica Digitale",
+      "type": "fondo",
+      "territory": "Italia",
+      "website": "https://www.fondorepubblicadigitale.it/pagina-bandi/",
+      "verification": "da verificare",
+      "accepts_applications": null
+    },
+    {
+      "id": "eu-digital",
+      "name": "Digital Europe – Commissione europea",
+      "type": "europeo",
+      "territory": "Europa",
+      "website": "https://digital-strategy.ec.europa.eu/en/activities/digital-programme",
+      "verification": "da verificare",
+      "accepts_applications": null
+    },
+    {
+      "id": "eu-horizon-cluster2",
+      "name": "Horizon Europe – Cluster 2",
+      "type": "europeo",
+      "territory": "Europa",
+      "website": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-2-culture-creativity-and-inclusive-society_en",
+      "verification": "da verificare",
+      "accepts_applications": null
+    },
+    {
+      "id": "google-nonprofit",
+      "name": "Google per il non profit",
+      "type": "azienda",
+      "territory": "Italia",
+      "website": "https://www.google.com/intl/it/nonprofits/",
+      "verification": "da verificare",
+      "accepts_applications": null
+    },
+    {
+      "id": "microsoft-nonprofit",
+      "name": "Microsoft for Nonprofits",
+      "type": "azienda",
+      "territory": "Italia",
+      "website": "https://www.microsoft.com/en-us/nonprofits",
+      "verification": "da verificare",
+      "accepts_applications": null
+    },
+    {
+      "id": "techsoup-global",
+      "name": "TechSoup Global",
+      "type": "non profit",
+      "territory": "Italia",
+      "website": "https://support.techsoup.org/hc/en-001/articles/37928263254555-What-offers-are-my-organization-eligible-for",
+      "verification": "da verificare",
+      "accepts_applications": null
     }
   ],
   "programs": [
@@ -856,6 +910,84 @@
       "submission": "da verificare",
       "monitoring": "reference-only",
       "eligibility_note": "Distinguere appalti e concorsi da finanziamenti a progetti associativi."
+    },
+    {
+      "id": "repubblica-digitale-bandi",
+      "funder_id": "repubblica-digitale",
+      "name": "Bandi per competenze e inclusione digitale",
+      "url": "https://www.fondorepubblicadigitale.it/pagina-bandi/",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Verificare destinatari, progetto e partenariati; la digitalizzazione ordinaria non basta."
+    },
+    {
+      "id": "digital-europe-funding",
+      "funder_id": "eu-digital",
+      "name": "Digital Europe – opportunità e programmi",
+      "url": "https://digital-strategy.ec.europa.eu/en/activities/digital-programme",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Programma trasversale, consultare singole call ufficiali e requisiti; non equiparare pagina a bando aperto."
+    },
+    {
+      "id": "digital-cultural-heritage",
+      "funder_id": "eu-digital",
+      "name": "Patrimonio culturale digitale e data space",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/cultural-heritage",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Monitorare opportunità per dati culturali, interoperabilità e patrimonio; verifica partenariati e accesso."
+    },
+    {
+      "id": "horizon-cluster2",
+      "funder_id": "eu-horizon-cluster2",
+      "name": "Cultura, creatività e società inclusiva",
+      "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-2-culture-creativity-and-inclusive-society_en",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Progetti di ricerca e innovazione: possibile ruolo di partner, non finanziamento ordinario."
+    },
+    {
+      "id": "google-nonprofit-services",
+      "funder_id": "google-nonprofit",
+      "name": "Servizi Google per il non profit",
+      "url": "https://www.google.com/intl/it/nonprofits/",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Benefici in natura e servizi: non somma erogata, validazione dell’ente necessaria.",
+      "benefit_type": "in-kind",
+      "ingest_calls": false
+    },
+    {
+      "id": "microsoft-nonprofit-services",
+      "funder_id": "microsoft-nonprofit",
+      "name": "Crediti e licenze Microsoft per il non profit",
+      "url": "https://www.microsoft.com/en-us/nonprofits",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Crediti Azure e licenze: non contributo monetario; verificare idoneità, condizioni e costi.",
+      "benefit_type": "in-kind",
+      "ingest_calls": false
+    },
+    {
+      "id": "techsoup-offers",
+      "funder_id": "techsoup-global",
+      "name": "Donazioni e offerte tecnologiche TechSoup",
+      "url": "https://support.techsoup.org/hc/en-001/articles/37928263254555-What-offers-are-my-organization-eligible-for",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Servizi, licenze e hardware in natura o a prezzo ridotto; verificare disponibilità per Italia e qualifica dell’ente.",
+      "benefit_type": "in-kind",
+      "ingest_calls": false
+    },
+    {
+      "id": "piemonte-editoria",
+      "funder_id": "piemonte",
+      "name": "Sostegno stampa periodica locale",
+      "url": "https://www.regione.piemonte.it/web/temi/sviluppo/interventi-sostegno-della-stampa-informazione-periodica-locale",
+      "submission": "da verificare",
+      "monitoring": "direct",
+      "eligibility_note": "Monitorare nuove edizioni; requisiti editoriali e occupazionali specifici, non presumere ammissibilità del Magazine."
     }
   ]
 }

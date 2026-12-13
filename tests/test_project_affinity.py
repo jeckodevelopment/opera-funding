@@ -47,3 +47,16 @@ class ProjectAffinityTests(unittest.TestCase):
         annotate_project_affinity(row)
         self.assertEqual(row["project_affinity_max"],0)
         self.assertEqual(summarize_project_affinity([row])["evaluated"],1)
+
+    def test_curated_review_is_evidence_bound(self):
+        from project_affinity import PROJECT_REVIEWS
+        review=next(r for r in PROJECT_REVIEWS.values() if r["public_id"]==113)
+        row=dict(review["evidence"],public_id=review["public_id"],source_id=review["source_id"],url=review["url"],opportunity_type="finanziamento potenziale",assessment_label="BASSA AFFINITÀ")
+        annotate_project_affinity(row)
+        self.assertEqual(row["project_affinity_max"],25)
+        self.assertFalse(row["project_affinity_review_needed"])
+        self.assertIn("project_affinity_review",row)
+        row["funded_activities_excerpt"]="Produzione editoriale e giornalismo"
+        annotate_project_affinity(row)
+        self.assertNotIn("project_affinity_review",row)
+        self.assertTrue(row["project_affinity_review_needed"])
