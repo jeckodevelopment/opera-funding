@@ -6,7 +6,7 @@ const context={
  document:{getElementById:()=>({addEventListener(){}}),querySelectorAll:()=>[]},
  URL,Date,console,window:{addEventListener(){}}
 };
-vm.runInNewContext(src+"\nglobalThis.exposed={adequacyPercent,projectDimensions,state,dateLabel,sortRows,sourceHealth,opportunitySummary,safeUrl,PAGE_SIZE,statusLabel,updateStateCounts,reviewSignals,changeBadge,evaluationData,opportunityRequirementFacts,opportunityUrl,requestedOpportunity,findOpportunity,readWatchlist,isFollowed,cleanWorkflow,assessmentLabel,adequacyLevel,adequacyLabel,makeAdequacy,requirementChecklist,isRolling,matchesCatalogStatus};",context);
+vm.runInNewContext(src+"\nglobalThis.exposed={projectAffinitySection,adequacyPercent,projectDimensions,state,dateLabel,sortRows,sourceHealth,opportunitySummary,safeUrl,PAGE_SIZE,statusLabel,updateStateCounts,reviewSignals,changeBadge,evaluationData,opportunityRequirementFacts,opportunityUrl,requestedOpportunity,findOpportunity,readWatchlist,isFollowed,cleanWorkflow,assessmentLabel,adequacyLevel,adequacyLabel,makeAdequacy,requirementChecklist,isRolling,matchesCatalogStatus};",context);
 const {state,dateLabel,sortRows,sourceHealth,opportunitySummary,safeUrl,PAGE_SIZE,statusLabel,updateStateCounts,reviewSignals,changeBadge,evaluationData,opportunityRequirementFacts,opportunityUrl,requestedOpportunity,findOpportunity,readWatchlist,isFollowed,cleanWorkflow,assessmentLabel,adequacyLevel,adequacyLabel,makeAdequacy,requirementChecklist,isRolling,matchesCatalogStatus}=context.exposed;
 assert.equal(PAGE_SIZE,12);
 const sportello={opportunity_type:"finanziamento potenziale",rolling_confirmed:true,
@@ -205,8 +205,8 @@ assert.match(css,/overflow-wrap:anywhere/);
 assert.match(src,/registry\.funders/);
 assert.match(src,/not_configured/);
 assert.match(css,/\.registry-list/);
-assert.match(html,/app\.js\?v=20261120-rolling/);
-assert.match(html,/styles\.css\?v=20261118-11/);
+assert.match(html,/app\.js\?v=20261213-affinity/);
+assert.match(html,/styles\.css\?v=20261213-affinity/);
 assert.match(src,/function fetchWithDeadline/);
 assert.match(src,/loadSequence/);
 assert.match(html,/>Aperte<\/button>/);
@@ -329,3 +329,7 @@ assert.match(printableSource,/print-disclaimer/);
 
 assert.equal(context.exposed.adequacyPercent({project_affinity:[{id:'atlas',label:'Atlas',score:95},{id:'education',label:'Corsi',score:20}]}),95);
 assert.match(html,/id="dimension"/);
+
+assert.match(src,/return detailDisclosure\("Adeguatezza per ambito progettuale",section,"project-affinity-disclosure"\)/);
+assert.match(src,/content\.append\(projectAffinitySection\(o\)\)/);
+assert.match(html,/app\.js\?v=20261213-affinity/);
