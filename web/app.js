@@ -193,9 +193,11 @@ function projectDimensions(o){
 }
 function projectAffinitySection(o){
  const dimensions=projectDimensions(o);
- if(!dimensions.length)return null;
- const section=el("section",undefined,"dialog-section");
- section.append(el("h3","Adeguatezza per ambito progettuale"));
+ const section=el("div",undefined,"project-affinity-content");
+ if(!dimensions.length){
+  section.append(el("p","Valutazione multidimensionale non ancora disponibile nella copia del catalogo caricata. Aggiorna i dati."));
+  return detailDisclosure("Adeguatezza per ambito progettuale",section,"project-affinity-disclosure");
+ }
  for(const d of dimensions){
   const item=el("div",undefined,"adequacy");
   const heading=el("div",undefined,"adequacy-heading");
@@ -208,7 +210,7 @@ function projectAffinitySection(o){
  }
  section.append(el("p","Il valore complessivo è il massimo dei cinque punteggi. Affinità tematica, non probabilità di finanziamento o ammissibilità."));
  if(o.project_affinity_review_needed)section.append(el("p","La precedente revisione individuale richiede un riesame alla luce del nuovo perimetro."));
- return section;
+ return detailDisclosure("Adeguatezza per ambito progettuale",section,"project-affinity-disclosure");
 }
 function affinityRank(o){return adequacyPercent(o);}
 function makeAdequacy(o){
@@ -673,7 +675,7 @@ function renderOpportunity(o){
  addLink(actions,"Apri il bando ufficiale ↗",o.link_status==="non disponibile"?o.source_url:(o.resolved_url||o.url),"detail-official-link");
  actions.append(followButton(o));
  content.append(evidenceSection(o));
- const projectAffinity=projectAffinitySection(o);if(projectAffinity)content.append(projectAffinity);
+ content.append(projectAffinitySection(o));
 
  const information=el("section",undefined,"dialog-section detail-information");
  information.append(el("h3","Informazioni sul bando"));

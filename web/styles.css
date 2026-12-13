@@ -323,3 +323,9 @@ body.detail-view .primary-nav{display:none}
 .requirement-empty{padding:12px 0}
 .detail-primary-actions{margin-top:12px}
 @media(max-width:520px){.requirement-accordion>summary{align-items:flex-start;flex-wrap:wrap;padding:13px}.requirement-counts{text-align:left}.requirement-body{padding:2px 13px 13px}}
+
+/* Multidimensional scoring: detail accordion only, never list cards. */
+.project-affinity-content{padding:10px 16px 16px}
+.project-affinity-content .adequacy{margin:0 0 12px;padding:8px 0 12px}
+.project-affinity-content .adequacy-value{font-size:15px}
+.project-affinity-content p{font-size:12px;line-height:1.55;color:#566065;margin:8px 0 0}
