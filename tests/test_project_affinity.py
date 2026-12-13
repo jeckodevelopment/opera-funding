@@ -60,3 +60,17 @@ class ProjectAffinityTests(unittest.TestCase):
         annotate_project_affinity(row)
         self.assertNotIn("project_affinity_review",row)
         self.assertTrue(row["project_affinity_review_needed"])
+
+    def test_curated_reviews_bound_to_evidence(self):
+        from project_affinity import REVIEWS
+        for review in REVIEWS:
+            with self.subTest(id=review["public_id"]):
+                row=dict(review["evidence"], public_id=review["public_id"], source_id=review["source_id"], url=review["url"], opportunity_type="finanziamento potenziale", assessment_reviewed_at="2026-11-18", assessment_label="BASSA AFFINITÀ")
+                annotate_project_affinity(row)
+                self.assertEqual(row["project_affinity_max"],max(review["scores"].values()))
+                self.assertFalse(row["project_affinity_review_needed"])
+                self.assertTrue(row["project_affinity_individual_review"])
+                row["funded_activities_excerpt"]+=" Nuova evidenza."
+                annotate_project_affinity(row)
+                self.assertTrue(row["project_affinity_review_needed"])
+                self.assertIsNone(row["project_affinity_individual_review"])

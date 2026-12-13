@@ -35,6 +35,7 @@ on:
       - 'src/project_affinity.py'
       - 'config/project_profile.json'
       - 'config/project_affinity_reviews.json'
+      - 'config/project_affinity_reviews.json'
       - 'src/email_template.py'
       - 'src/assessment_reviews.py'
       - 'src/assessment_coverage.py'
