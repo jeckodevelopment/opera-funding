@@ -51,6 +51,7 @@ def annotate_project_affinity(row):
                            "basis": basis, "idea": dim["idea"] if score >= 40 else ""})
     maximum = max(d["score"] for d in dimensions)
     previous_label = row.get("adequacy_label")
+    previous_reason = row.get("adequacy_reason")
     row["project_affinity_version"] = PROFILE["schema_version"]
     row["project_affinity"] = dimensions
     row["project_affinity_max"] = maximum
@@ -58,10 +59,13 @@ def annotate_project_affinity(row):
     row["project_affinity_review_needed"] = bool(row.get("assessment_reviewed_at") and
         row.get("assessment_label") == "BASSA AFFINITÀ" and maximum >= 40)
     row["operational_adequacy_label"] = previous_label
+    row["operational_adequacy_reason"] = previous_reason
     if not informational:
         level = 3 if maximum >= 75 else 2 if maximum >= 40 else 1
         row["adequacy_level"] = level
         row["adequacy_label"] = ("BASSA", "MEDIA", "ALTA")[level-1]
+        best = [d["label"] for d in dimensions if maximum and d["score"] == maximum]
+        row["adequacy_reason"] = ("Massimo tematico: "+str(maximum)+"% — "+", ".join(best)+". " if best else "Nessuna corrispondenza tematica nelle evidenze disponibili. ")+(str(previous_reason) if previous_reason else "Ammissibilità e fattibilità da verificare separatamente.")
         # Keep previous documentary cautions; the overall score is thematic.
         ideas = [d["idea"] for d in sorted(dimensions, key=lambda x: -x["score"]) if d["idea"]]
         row["project_ideas"] = list(dict.fromkeys(ideas + list(row.get("project_ideas") or [])))

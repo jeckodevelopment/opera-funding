@@ -462,6 +462,7 @@ function evaluationData(o,issued=new Date()){
   amount:String(o.amount||"Non indicato"),
   amountKind:String(o.amount_kind||"Da verificare"),
   type:String(o.application_type||o.opportunity_type||"Non indicata"),
+  projectAffinity:projectDimensions(o).map(d=>d.label+": "+d.score+"% — "+String(d.basis||"Evidenze da verificare")),
   fit:adequacyPercent(o)+"%",
   editorialAssessment:adequacyPercent(o)+"%",
   editorialReason:String(o.assessment_reason||"Classificazione tematica preliminare; apertura e ammissibilità richiedono evidenze."),
@@ -523,6 +524,7 @@ function prepareEvaluationSheet(o){
  const assessment=el("section",undefined,"print-section");
  assessment.append(el("h2","Motivazione dell'adeguatezza"),el("p",d.adequacyReason));
  sheet.append(assessment);
+ appendReportList(sheet,"Adeguatezza per ambito progettuale",d.projectAffinity);
  const details=el("section",undefined,"print-section print-conditions");
  details.append(el("h2","Requisiti, condizioni e informazioni aggiuntive"));
  const detailFacts=el("dl",undefined,"print-detail-facts");
