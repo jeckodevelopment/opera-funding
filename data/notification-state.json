@@ -40,6 +40,7 @@
     "https://www.cittametropolitana.torino.it/sites/default/files/pagina/ra6/documenti/politiche%20giovanili/festival%20giovani/avviso%20di%20manifestazione%20di%20interesse%20festival%20giovani.pdf",
     "https://www.cittametropolitana.torino.it/sites/default/files/pagina/ra6/documenti/politiche%20giovanili/guida%20sicura%2026/dd_363_2026%20-%20determina%20approvazione%20avviso.pdf",
     "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche",
+    "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura",
     "https://www.compagniadisanpaolo.it/it/contributi/linee-guida-per-i-festival-partecipativi-2027",
     "https://www.comune.rivoli.to.it/ocmultibinary/download/5839/124709/5/c8fede5d77292d746efa498315c98a33.pdf/file/avviso%2bcontributi.pdf"
   ],
@@ -49,11 +50,12 @@
     "2026-11-20": 8,
     "2026-11-24": 2,
     "2026-12-02": 10,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-14": 2
   },
   "sent_months": {
     "2026-11": 20,
-    "2026-12": 12
+    "2026-12": 14
   },
   "statuses": {
     "https://bandi.comune.torino.it": "ALTRO",
@@ -72,6 +74,11 @@
     "https://bandi.comune.torino.it/avviso/terzo-avviso-pubblico-concessione-lerogazione-contributi-ordinari-altri-benefici-economici": "ALTRO",
     "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4352/all.2_scheda_progetto_0.docx": "ALTRO",
     "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4353/avviso_torino_ycaf.pdf": "ALTRO",
+    "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4885/all.3%20bis_verifica%20fattibilit%c3%a0%20progettuale_coinvolgimento%20del%20territorio.docx": "ALTRO",
+    "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4885/all.3_scheda_progetto.docx": "ALTRO",
+    "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4885/avviso_circoscrizioni%2c_che_spettacolo_dal_vivo_2027_timbrato.pdf": "ALTRO",
+    "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4885/evento%20di%20presentazione%20avviso%20pubblico%20circoscrizioni%20che%20spettacolo%20dal%20vivo...2027%21.pdf": "ALTRO",
+    "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4885/slide%20di%20presentazione%20avviso%20mic_2027.pdf": "ALTRO",
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali": "ALTRO",
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-individuazione-soggetti-idonei-alle-direzioni-ssr": "ALTRO",
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari": "ALTRO",
@@ -299,7 +306,7 @@
     "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche": "APERTO",
     "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lattrattivita-e-la-professionalizzazione-di-artisti-e-creativi": "ALTRO",
     "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale": "ALTRO",
-    "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura": "ALTRO",
+    "https://www.compagniadisanpaolo.it/it/contributi/buoni-formazione-per-la-cultura": "APERTO",
     "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-_-mobilita-attiva-benessere-fisico-e-sicurezza-stradale": "ALTRO",
     "https://www.compagniadisanpaolo.it/it/contributi/call-for-partnership-promozione-delliniziativa-scelte-future": "APERTO",
     "https://www.compagniadisanpaolo.it/it/contributi/impulso-trasformare-le-imprese-con-una-filiera-sostenibile": "ALTRO",
