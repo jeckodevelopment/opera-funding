@@ -60,10 +60,10 @@
     "deadline": "2027-01-27",
     "deadline_source": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "Pagina ufficiale e allegati disponibili consultati",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:19:54+00:00",
+    "detail_checked_at": "2026-12-16T01:30:07+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -101,8 +101,8 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5",
     "issuer": "Creative Europe",
-    "last_seen": "2026-12-14T23:19:54+00:00",
-    "link_checked_at": "2026-12-14T23:19:54+00:00",
+    "last_seen": "2026-12-16T01:30:07+00:00",
+    "link_checked_at": "2026-12-16T01:30:07+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "operational_adequacy_label": "BASSA",
@@ -253,7 +253,7 @@
     "deadline": "2027-03-02",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "detail_checked_at": "2026-11-18T11:46:53+00:00",
@@ -444,10 +444,10 @@
     "deadline": "2026-12-31",
     "deadline_source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:32+00:00",
+    "detail_checked_at": "2026-12-16T01:33:22+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -596,7 +596,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -656,11 +656,11 @@
     "closure_confirmed": false,
     "deadline": "2026-04-16",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025",
-    "deadline_verified_at": "2026-12-14T23:21:34+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:31:50+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:34+00:00",
+    "detail_checked_at": "2026-12-16T01:31:50+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -830,7 +830,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [],
     "assessment_document_discrepancies": [],
@@ -857,10 +857,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:59+00:00",
+    "detail_checked_at": "2026-12-16T01:33:40+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1020,7 +1020,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1065,11 +1065,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-interventi-conservazione-catalogazione-digitalizzazione-patrimonio-bibliografico",
-    "deadline_verified_at": "2026-12-14T23:21:38+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:31:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:38+00:00",
+    "detail_checked_at": "2026-12-16T01:31:54+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1245,7 +1245,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1268,9 +1268,29 @@
         ],
         "status": "evidenze_estratte",
         "url": "https://bandi.regione.piemonte.it/system/files/DD-A10-598-2026_DEF.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10-598-2026-DEF.pdf"
       }
     ],
     "assessment_document_discrepancies": [
+      {
+        "field": "beneficiaries_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A10-598-2026-DEF.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A10-598-2026-DEF.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
       {
         "field": "beneficiaries_excerpt",
         "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_590_2026-con%20allegato.pdf",
@@ -1288,6 +1308,16 @@
       {
         "reason": "nessuna_evidenza_estratta",
         "source": "https://bandi.regione.piemonte.it/system/files/DD-A10-545-2026.pdf"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A10-598-2026-DEF.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A10-598-2026-DEF.pdf"
       },
       {
         "field": "beneficiaries_excerpt",
@@ -1323,11 +1353,11 @@
     "closure_confirmed": false,
     "deadline": "2026-11-22",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
-    "deadline_verified_at": "2026-12-14T23:21:41+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:30:48+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:41+00:00",
+    "detail_checked_at": "2026-12-16T01:30:48+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1340,7 +1370,7 @@
       },
       {
         "label": "Assegnazione contributi alle Unioni beneficiarie",
-        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10-598-2026_DEF.pdf"
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10-598-2026-DEF.pdf"
       },
       {
         "label": "Determina di approvazione Bando",
@@ -1374,7 +1404,7 @@
     "funding_status": "CHIUSO",
     "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026",
     "issuer": "Regione Piemonte",
-    "last_seen": "2026-12-13T00:57:06+00:00",
+    "last_seen": "2026-12-16T01:30:07+00:00",
     "link_checked_at": "2026-12-07T17:29:48+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1480,7 +1510,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1526,11 +1556,11 @@
     "closure_confirmed": false,
     "deadline": "2026-03-30",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/ristrutturazione-ammodernamento-dei-siti-impianti-produzione-macchinari-strumenti-birrifici",
-    "deadline_verified_at": "2026-12-14T23:21:43+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:31:56+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:43+00:00",
+    "detail_checked_at": "2026-12-16T01:31:56+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1691,7 +1721,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -1738,10 +1768,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:22:20+00:00",
+    "detail_checked_at": "2026-12-16T01:32:46+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -1783,7 +1813,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-3",
     "issuer": "Città di Torino",
-    "last_seen": "2026-12-14T23:19:54+00:00",
+    "last_seen": "2026-12-16T01:30:07+00:00",
     "link_checked_at": "2026-12-10T04:37:36+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -1892,7 +1922,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "alta",
     "assessment_document_diagnostics": [
       {
@@ -1948,11 +1978,11 @@
     "closure_confirmed": false,
     "deadline": "2025-09-25",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/residenze-artistiche-avviso-pubblico-finanziamento-lindividuazione-cinque-residenze-artisti-nei",
-    "deadline_verified_at": "2026-12-14T23:21:45+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:31:58+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:45+00:00",
+    "detail_checked_at": "2026-12-16T01:31:58+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2124,7 +2154,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "alta",
     "assessment_document_diagnostics": [
       {
@@ -2180,11 +2210,11 @@
     "closure_confirmed": false,
     "deadline": "2025-09-25",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/residenze-artistiche-avviso-pubblico-finanziamento-lindividuazione-un-centro-residenza-nel-settore",
-    "deadline_verified_at": "2026-12-14T23:21:46+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:32:00+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:46+00:00",
+    "detail_checked_at": "2026-12-16T01:32:00+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2356,7 +2386,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2401,11 +2431,11 @@
     "closure_confirmed": false,
     "deadline": "2025-09-25",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/cinema-audiovisivo-multimedialita-avviso-pubblico-finanziamento-invito-alla-presentazione-progetti-0",
-    "deadline_verified_at": "2026-12-14T23:21:49+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:32:03+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:49+00:00",
+    "detail_checked_at": "2026-12-16T01:32:03+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2578,7 +2608,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2634,11 +2664,11 @@
     "closure_confirmed": false,
     "deadline": "2025-09-25",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/rievocazioni-carnevali-storici-avviso-pubblico-finanziamento-invito-alla-presentazione-progetti",
-    "deadline_verified_at": "2026-12-14T23:21:51+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:32:05+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:51+00:00",
+    "detail_checked_at": "2026-12-16T01:32:05+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -2805,7 +2835,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -2851,11 +2881,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-libro-lettura-dei-premi-dei-concorsi-letterari",
-    "deadline_verified_at": "2026-12-14T23:21:54+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:32:09+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:54+00:00",
+    "detail_checked_at": "2026-12-16T01:32:09+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3022,7 +3052,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "media",
     "assessment_document_diagnostics": [
       {
@@ -3063,11 +3093,11 @@
     "closure_confirmed": false,
     "deadline": "2026-03-24",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-ai-comuni-piemontesi-promozione-interventi-lattivita-sportiva-base-sui",
-    "deadline_verified_at": "2026-12-14T23:21:56+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:32:12+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:56+00:00",
+    "detail_checked_at": "2026-12-16T01:32:12+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3238,7 +3268,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [
       {
@@ -3296,11 +3326,11 @@
     "closure_confirmed": false,
     "deadline": "2026-10-05",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-valorizzazione-imprese-editoriali-librerie-indipendenti-piemonte",
-    "deadline_verified_at": "2026-12-14T23:21:05+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:32:16+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:05+00:00",
+    "detail_checked_at": "2026-12-16T01:32:16+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3469,7 +3499,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando, contenuto della scheda",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "media",
     "assessment_document_diagnostics": [
       {
@@ -3513,11 +3543,11 @@
     "closure_confirmed": true,
     "deadline": "2026-12-11",
     "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-efficienza-energetica-fonti-rinnovabili-negli-edifici-strutture-impianti-pubblici-destinati-ad",
-    "deadline_verified_at": "2026-12-14T23:21:58+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "deadline_verified_at": "2026-12-16T01:32:18+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:21:58+00:00",
+    "detail_checked_at": "2026-12-16T01:32:18+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3686,7 +3716,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-14T23:19:54+00:00",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [],
     "assessment_document_discrepancies": [],
@@ -3713,10 +3743,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:58+00:00",
+    "detail_checked_at": "2026-12-16T01:33:37+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3769,7 +3799,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://spettacolo.cultura.gov.it/bando-per-la-promozione-della-musica-jazz-2026-decreto-direttoriale-di-decadenza-del-contributo-assegnato-a-empoli-jazz",
     "issuer": "Ministero della Cultura",
-    "last_seen": "2026-12-14T23:19:54+00:00",
+    "last_seen": "2026-12-16T01:30:07+00:00",
     "link_checked_at": "2026-12-12T06:46:21+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -4062,6 +4092,1087 @@
     "verified": false
   },
   {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_verification_flags": [
+      "fonti_requisiti_da_confrontare"
+    ],
+    "admission_reasons": [
+      "evidenza_mancante:funded_activities_excerpt",
+      "documenti_con_anomalie"
+    ],
+    "amount": "€ 1.000.000,00 (da verificare)",
+    "amount_kind": "dotazione finanziaria",
+    "amount_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-polizia-municipale-polizia-provinciale-polizia-citta-metropolitana-torino-gli",
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": [
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10_595_2026%20-ESITI-1.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10_605_2026%20e%20allegato.pdf"
+      }
+    ],
+    "assessment_document_discrepancies": [
+      {
+        "field": "beneficiaries_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_595_2026%20-ESITI-1.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_605_2026%20e%20allegato.pdf",
+        "status": "testi_diversi_da_verificare"
+      }
+    ],
+    "assessment_document_issues": [
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A10_605_2026%20e%20allegato.pdf"
+      }
+    ],
+    "assessment_evidence_count": 3,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_595_2026%20-ESITI-1.pdf",
+    "assessment_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A10_595_2026%20-ESITI-1.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/DD-A10_595_2026%20-ESITI-1.pdf"
+    },
+    "assessment_gaps": [
+      "Attività finanziabili non documentate."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Attività finanziabili"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://bandi.regione.piemonte.it/system/files/DD-A10_595_2026%20-ESITI-1.pdf",
+    "beneficiaries_excerpt": "Rivolto a Enti pubblici Risorse Risorse regionali Esito Graduatoria contributi a sostegno funzione P.L. - anno 2026 Documento PDF - 196.13 KB Con la D.D. n. 595 del 10/12/2026 è stata approvata la graduatoria degli Enti idonei all’assegnazione dei contributi a supporto",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": "2026-11-22",
+    "deadline_source": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-polizia-municipale-polizia-provinciale-polizia-citta-metropolitana-torino-gli",
+    "deadline_verified_at": "2026-12-16T01:30:52+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-16T01:30:52+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-polizia-municipale-polizia-provinciale-polizia-citta-metropolitana-torino-gli"
+      },
+      {
+        "label": "Graduatoria contributi a sostegno funzione P.L. - anno 2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10_595_2026%20-ESITI-1.pdf"
+      },
+      {
+        "label": "Assegnazione contributi alla P.L. - anno 2026",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10_605_2026%20e%20allegato.pdf"
+      },
+      {
+        "label": "Determina di approvazione Bando",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A10-521-2026.pdf"
+      },
+      {
+        "label": "Testo del Bando",
+        "url": "https://bandi.regione.piemonte.it/system/files/Bando%20per%20pubblicazione_0.pdf"
+      },
+      {
+        "label": "Moduli per partecipare al Bando",
+        "url": "https://bandi.regione.piemonte.it/system/files/MODULI%20BANDO%20PL%202026-2027.zip"
+      },
+      {
+        "label": "Istruzioni per la presentazione della domanda",
+        "url": "https://bandi.regione.piemonte.it/system/files/Istruzioni%20per%20la%20presentazione%20della%20domanda.pdf"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "La cifra indicata può essere la dotazione complessiva, non il contributo ottenibile dal singolo progetto",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://bandi.regione.piemonte.it/system/files/DD-A10_595_2026%20-ESITI-1.pdf"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-16T01:30:07+00:00",
+    "funded_activities_excerpt": null,
+    "funder_id": "piemonte",
+    "funding_status": "CHIUSO",
+    "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-polizia-municipale-polizia-provinciale-polizia-citta-metropolitana-torino-gli",
+    "issuer": "Regione Piemonte",
+    "last_seen": "2026-12-16T01:30:07+00:00",
+    "link_checked_at": "2026-12-16T01:30:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "opening_date": "2026-11-09",
+    "opening_evidence": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-polizia-municipale-polizia-provinciale-polizia-citta-metropolitana-torino-gli",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "opportunity_type": "finanziamento potenziale",
+    "program_id": "regione-bandi",
+    "programme_objectives_excerpt": "alla popolazione e al territorio, e che è stato considerato elemento prioritario l’esercizio associato della funzione di polizia locale; dato altresì atto che, come da documentazione custodita agli atti del Settore, sono pervenute n. 237 domande attraverso la piattaforma MOOn e n. 1 domanda attraverso la Pec del Settore",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [],
+    "project_potential": "valutazione al censimento",
+    "public_id": 366,
+    "public_id_aliases": [],
+    "relevance": 20,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": "• n. 7 domande sono state rigettate, poiché carenti dei requisiti e ssenziali previsti dal bando e precisamente quelle del: ◦ Comune di San Bernardino Verbano, poiché ha partecipato come Ente singolo, pur avendo dichiarato di aver conferito ad una Convenzione la funzione di Polizia locale;",
+    "resolved_url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-polizia-municipale-polizia-provinciale-polizia-citta-metropolitana-torino-gli",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "piemonte",
+    "source_open_confirmed": false,
+    "source_url": "https://bandi.regione.piemonte.it/",
+    "status": "chiuso",
+    "status_basis": "scadenza trascorsa",
+    "summary": "La Regione Piemonte ha stanziato 1.000.000,00 euro per l'anno 2026 e 1.000.000,00 euro per l'anno 2027.Le spese ammesse a contributo sono spese correnti per la gestione dell'attività ordinaria di Polizia locale.A titolo esemplificativo e non esaustivo le spese",
+    "themes": [],
+    "title": "Per saperne di più su Contributi a sostegno della Polizia municipale, della Polizia provinciale e della Polizia della Città metropolitana di Torino per gli anni 2026-2027",
+    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-polizia-municipale-polizia-provinciale-polizia-citta-metropolitana-torino-gli",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_verification_flags": [
+      "fonti_requisiti_da_confrontare"
+    ],
+    "admission_reasons": [
+      "evidenza_mancante:funded_activities_excerpt",
+      "documenti_con_anomalie"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari, finalità del bando, vincoli e condizioni, contenuto della scheda",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": [
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt",
+          "requirements_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A18-2002-2026_timbrato.pdf"
+      }
+    ],
+    "assessment_document_discrepancies": [
+      {
+        "field": "requirements_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A18-2002-2026_timbrato.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A18-2002-2026_timbrato.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "first_source": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf",
+        "other_source": "https://bandi.regione.piemonte.it/system/files/DD-A18-2002-2026_timbrato.pdf",
+        "status": "testi_diversi_da_verificare"
+      }
+    ],
+    "assessment_document_issues": [
+      {
+        "field": "requirements_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A18-2002-2026_timbrato.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A18-2002-2026_timbrato.pdf"
+      },
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.regione.piemonte.it/system/files/DD-A18-2002-2026_timbrato.pdf"
+      }
+    ],
+    "assessment_evidence_count": 3,
+    "assessment_evidence_source": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf",
+    "assessment_field_sources": {
+      "programme_objectives_excerpt": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf",
+      "requirements_excerpt": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf"
+    },
+    "assessment_gaps": [
+      "Attività finanziabili non documentate."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Attività finanziabili"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf",
+    "beneficiaries_excerpt": "Rivolto a Enti pubblici Esito D.D. 20 novembre 2026, n. 2415/A1806B Documento PDF - 267.31 KB Procedura Avviso di manifestazione di interesse La manifestazione di interesse è finalizzata all'acquisizione delle candidature da parte degli Enti Locali, in forma singola o a",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": "2026-11-02",
+    "deadline_source": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/contributi-prevenzione-rischio-sismico-manifestazione-interesse-azioni-prevenzione-non-strutturale",
+    "deadline_verified_at": "2026-12-16T01:30:59+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-16T01:30:59+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/contributi-prevenzione-rischio-sismico-manifestazione-interesse-azioni-prevenzione-non-strutturale"
+      },
+      {
+        "label": "D.D. 20 novembre 2026, n. 2415/A1806B",
+        "url": "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf"
+      },
+      {
+        "label": "D.D. 2002 del 14/10/2026 - sostituzione dell'allegato 1 bis per rettifica di errore materi",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A18-2002-2026_timbrato.pdf"
+      },
+      {
+        "label": "Avviso pubblico per la presentazione di manifestazioni di interesse",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD-A18_2002_2026%20-%20Allegato%20N%C2%B0%201%20-%20DD-A18-2002-2026-All_1-ALLEGATO_1_ter.pdf"
+      },
+      {
+        "label": "Modulo di manifestazione di interesse",
+        "url": "https://bandi.regione.piemonte.it/system/files/DD1930_all-2%20bis_Modulo.pdf"
+      },
+      {
+        "label": "DGR n. 5 ottobre 2026 n. 9-3131",
+        "url": "https://bandi.regione.piemonte.it/system/files/Rep__DGR_05_10_2026_0003131_I%20-%20File%20primario%20-%20DGR-3131-2026_timbrato.pdf"
+      },
+      {
+        "label": "Allegato 1 alla DGR n. 5 ottobre 2026 n. 9-3131",
+        "url": "https://bandi.regione.piemonte.it/system/files/Rep__DGR_05_10_2026_0003131_I%20-%20Allegato%20N%C2%B0%201%20-%20DGR-3131-2026-All_1-Allegato_E_bis_timbrato.pdf"
+      },
+      {
+        "label": "DGR 7 agosto 2026, n. 8-2970",
+        "url": "https://bandi.regione.piemonte.it/system/files/DGR_2970_2026%20-%20File%20primario%20-%20DGR-2970-2026_timbrato_1.pdf"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://bandi.regione.piemonte.it/system/files/dda1800002415_10500_0.pdf"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-16T01:30:07+00:00",
+    "funded_activities_excerpt": null,
+    "funder_id": "piemonte",
+    "funding_status": "CHIUSO",
+    "id": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/contributi-prevenzione-rischio-sismico-manifestazione-interesse-azioni-prevenzione-non-strutturale",
+    "issuer": "Regione Piemonte",
+    "last_seen": "2026-12-16T01:30:07+00:00",
+    "link_checked_at": "2026-12-16T01:30:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo; I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "opportunity_type": "finanziamento potenziale",
+    "program_id": "regione-bandi",
+    "programme_objectives_excerpt": "programma individua le priorità di intervento, il q uadro finanziario, le modalità di monitoraggio sullo stato di attuazione e le modalità di revoca d ei finanziamenti, ferme rimanendo le regole gestionali vigenti in relazione alla quota di risor se destinate all'integrazione dei piani di interven to già in essere e che alla sua attuazione possono con correre risorse già disponibili a legislazione",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
+      "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 365,
+    "public_id_aliases": [],
+    "relevance": 20,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": "per il finanziamento di studi di microzonazione sis mica (MS) e analisi della Condizione Limite per l'Emergenza (CLE), di interventi di rafforzamento l ocale o miglioramento sismico di edifici pubblici strategici, nonché di contributi per analoghi interventi strutturali su edifici privati; ",
+    "resolved_url": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/contributi-prevenzione-rischio-sismico-manifestazione-interesse-azioni-prevenzione-non-strutturale",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda); Coerenza con attività culturali e spettacolo dal vivo (contenuto della scheda).",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "piemonte",
+    "source_open_confirmed": false,
+    "source_url": "https://bandi.regione.piemonte.it/",
+    "status": "chiuso",
+    "status_basis": "scadenza trascorsa",
+    "summary": "La manifestazione di interesse è finalizzata all'acquisizione delle candidature da parte degli Enti Locali, in forma singola o associata, operanti sul territorio regionale, per l’accesso ai contributi previsti dall'articolo 2, comma 1, lettera a) del Decreto d",
+    "themes": [],
+    "title": "Per saperne di più su Contributi per la prevenzione del rischio sismico: manifestazione di interesse per azioni di prevenzione non strutturale (Linea C - DCDPC n. 1149/2026 - Annualità 2024, 2025 e 2026)",
+    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
+    "url": "https://bandi.regione.piemonte.it/avvisi-beni-regionali/contributi-prevenzione-rischio-sismico-manifestazione-interesse-azioni-prevenzione-non-strutturale",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "MEDIA",
+    "adequacy_level": 2,
+    "adequacy_reason": "Massimo tematico: 40% — Promozione culturale. I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "adequacy_verification_flags": [
+      "fonti_requisiti_da_confrontare"
+    ],
+    "admission_reasons": [
+      "stato_candidatura_non_verificato",
+      "evidenza_mancante:requirements_excerpt",
+      "documenti_con_anomalie"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: attività finanziabili, destinatari, finalità del bando",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
+    "assessment_confidence": "media",
+    "assessment_document_diagnostics": [
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "programme_objectives_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DEL-737-2026.pdf"
+      },
+      {
+        "fields": [
+          "beneficiaries_excerpt",
+          "funded_activities_excerpt",
+          "programme_objectives_excerpt"
+        ],
+        "status": "evidenze_estratte",
+        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DD-8412-2026.pdf"
+      }
+    ],
+    "assessment_document_discrepancies": [
+      {
+        "field": "beneficiaries_excerpt",
+        "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DEL-737-2026.pdf",
+        "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DD-8412-2026.pdf",
+        "status": "testi_diversi_da_verificare"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "first_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DEL-737-2026.pdf",
+        "other_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DD-8412-2026.pdf",
+        "status": "testi_diversi_da_verificare"
+      }
+    ],
+    "assessment_document_issues": [
+      {
+        "field": "beneficiaries_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DD-8412-2026.pdf"
+      },
+      {
+        "field": "programme_objectives_excerpt",
+        "reason": "testi_diversi_da_verificare",
+        "source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DD-8412-2026.pdf"
+      }
+    ],
+    "assessment_evidence_count": 3,
+    "assessment_evidence_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DEL-737-2026.pdf",
+    "assessment_field_sources": {
+      "funded_activities_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DD-8412-2026.pdf",
+      "programme_objectives_excerpt": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DEL-737-2026.pdf"
+    },
+    "assessment_gaps": [
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Dalla documentazione consultata emergono: comunità, inclusione e partecipazione.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DEL-737-2026.pdf",
+    "beneficiaries_excerpt": "beneficiari di contributi e di altri benefici economici per attività afferenti il carnevale torinese per il periodo compreso tra il 15 gennaio 2027 e il 15 marzo 2027. Tipo di procedura Contributi Descrizione Avviso per l'individuazione di beneficiari di contributi e di",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": null,
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-16T01:32:38+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://bandi.comune.torino.it/avviso/avviso-lindividuazione-beneficiari-contributi-altri-benefici-economici-attivita-afferenti"
+      },
+      {
+        "label": "DEL 737/2026 - Linee guida 2027",
+        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DEL-737-2026.pdf"
+      },
+      {
+        "label": "DD   8412/2026 - Approvazione Avviso",
+        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DD-8412-2026.pdf"
+      },
+      {
+        "label": "Avviso",
+        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/All._1_Avviso.pdf"
+      },
+      {
+        "label": "All. e - Nota informativa",
+        "url": "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/Allegato_e_Nota_Informativa.pdf"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4886/DEL-737-2026.pdf"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-16T01:30:07+00:00",
+    "funded_activities_excerpt": "L’ammontare di ciascun contributo non potrà superare l’80% delle spese ammissibili a preventivo, al netto delle entrate previste, e comunque non potrà superare l’importo massimo di Euro 20.000,00 salvo casi eccezionali adeguatamente motivati. I contributi saranno finanziati attraverso lo stanziamento di cui ai capitoli di bilancio n.",
+    "funder_id": "torino",
+    "funding_status": "DA VERIFICARE",
+    "id": "https://bandi.comune.torino.it/avviso/avviso-lindividuazione-beneficiari-contributi-altri-benefici-economici-attivita-afferenti",
+    "issuer": "Città di Torino",
+    "last_seen": "2026-12-16T01:30:07+00:00",
+    "link_checked_at": "2026-12-16T01:30:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "I documenti riportano formulazioni differenti su beneficiari o requisiti: confronto delle fonti necessario",
+    "opportunity_type": "finanziamento potenziale",
+    "program_id": "torino-contributi",
+    "programme_objectives_excerpt": "A. Attività fisica, motoria, del tempo libero con finalità aggregativa e/o sociale. Attività e/o progetti rivolti a cittadini di tutte le fasce d’età, e in particolare agli anziani e alle fasce deboli, volti a promuovere e incentivare l’attività fisica e sani stili di vita e a combattere la sedentarietà, conferendo un rafforzato rilievo all’aspetto aggregativo, di inclusione e di socializzazione oltre",
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Finalità",
+        "id": "outreach",
+        "idea": "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
+        "label": "Promozione culturale",
+        "score": 40
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 40,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali."
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 362,
+    "public_id_aliases": [],
+    "relevance": 20,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://bandi.comune.torino.it/avviso/avviso-lindividuazione-beneficiari-contributi-altri-benefici-economici-attivita-afferenti",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "torino",
+    "source_open_confirmed": false,
+    "source_url": "https://bandi.comune.torino.it/avvisi/contributi",
+    "status": "non verificato",
+    "status_basis": "stato non confermato",
+    "themes": [],
+    "title": "Avviso per l'individuazione di beneficiari di contributi e di altri benefici economici per attività afferenti il carnevale torinese per il periodo compreso tra il 15 gennaio 2027 e il 15 marzo 2027.",
+    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
+    "url": "https://bandi.comune.torino.it/avviso/avviso-lindividuazione-beneficiari-contributi-altri-benefici-economici-attivita-afferenti",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Massimo tematico: 35% — Promozione culturale. Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "stato_candidatura_non_verificato",
+      "evidenza_mancante:programme_objectives_excerpt",
+      "evidenza_mancante:funded_activities_excerpt",
+      "evidenza_mancante:requirements_excerpt"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": null,
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [],
+    "assessment_evidence_count": 1,
+    "assessment_evidence_source": null,
+    "assessment_field_sources": null,
+    "assessment_gaps": [
+      "Attività finanziabili non documentate.",
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Finalità del programma",
+      "Attività finanziabili",
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Nelle evidenze disponibili non emergono attività finanziabili compatibili con i possibili progetti culturali ed educativi di Opera+. Temi presenti solo nel titolo: comunità, inclusione e partecipazione.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://spettacolo.cultura.gov.it/bando-jazz-2027-d-d-g-15-dicembre-2026-rep-n-2681-modifica-dellarticolo-5-comma-2-del-d-d-g-14-luglio-2026-rep-n-1285-recante-avviso-pubblico-per-la-promozione-della/",
+    "beneficiaries_excerpt": "beneficiari FUS  (2) Domande on line. Accedi  (1) News e avvisi sui contributi FNSV  (491) Archivio Notizie Contributi FUS  (41) Vademecum e F.A.Q.  (12) Direzione  (75) Bandi di Gara e Concorsi  (14) Compiti istituzionali  (1) Info e URP  (10) Faq  (6) Organizzazione e",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": null,
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-16T01:33:32+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://spettacolo.cultura.gov.it/bando-jazz-2027-d-d-g-15-dicembre-2026-rep-n-2681-modifica-dellarticolo-5-comma-2-del-d-d-g-14-luglio-2026-rep-n-1285-recante-avviso-pubblico-per-la-promozione-della/"
+      },
+      {
+        "label": "Bando per la promozione della musica jazz",
+        "url": "https://spettacolo.cultura.gov.it/category/altri-ambiti-e-settori/bando-per-la-promozione-della-musica-jazz/"
+      },
+      {
+        "label": "Bando Accessibilità",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-accessibilita/"
+      },
+      {
+        "label": "Bando DM 107/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-107-2021/"
+      },
+      {
+        "label": "Bando DM 236/2022",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-236-2022/"
+      },
+      {
+        "label": "Bando DM 354/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-354-2021/"
+      },
+      {
+        "label": "Bando DM 363/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-363-2021/"
+      },
+      {
+        "label": "Bando DM 369/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-369-2021/"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://spettacolo.cultura.gov.it/bando-jazz-2027-d-d-g-15-dicembre-2026-rep-n-2681-modifica-dellarticolo-5-comma-2-del-d-d-g-14-luglio-2026-rep-n-1285-recante-avviso-pubblico-per-la-promozione-della/"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-16T01:30:07+00:00",
+    "funded_activities_excerpt": null,
+    "funding_status": "DA VERIFICARE",
+    "id": "https://spettacolo.cultura.gov.it/bando-jazz-2027-d-d-g-15-dicembre-2026-rep-n-2681-modifica-dellarticolo-5-comma-2-del-d-d-g-14-luglio-2026-rep-n-1285-recante-avviso-pubblico-per-la-promozione-della",
+    "issuer": "Ministero della Cultura",
+    "last_seen": "2026-12-16T01:30:07+00:00",
+    "link_checked_at": "2026-12-16T01:30:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "opportunity_type": "call progettuale da verificare",
+    "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 35
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 35,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 368,
+    "public_id_aliases": [],
+    "relevance": 75,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://spettacolo.cultura.gov.it/bando-jazz-2027-d-d-g-15-dicembre-2026-rep-n-2681-modifica-dellarticolo-5-comma-2-del-d-d-g-14-luglio-2026-rep-n-1285-recante-avviso-pubblico-per-la-promozione-della/",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Coerenza con attività culturali e spettacolo dal vivo (titolo).",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "mic",
+    "source_open_confirmed": false,
+    "source_url": "https://spettacolo.cultura.gov.it/",
+    "status": "non verificato",
+    "status_basis": "stato non confermato",
+    "themes": [
+      "cultura e spettacolo",
+      "accessibilità e partecipazione"
+    ],
+    "title": "Bando JAZZ 2027 – D.D.G. 15 dicembre 2026, rep. n. 2681 – Modifica dell’articolo 5, comma 2, del D.D.G. 14 luglio 2026, rep. n. 1285, recante “Avviso pubblico per la PROMOZIONE della MUSICA JAZZ – Annualità 2027”. Antici",
+    "type_reason": "Possibile iniziativa progettuale; condizioni economiche da verificare",
+    "url": "https://spettacolo.cultura.gov.it/bando-jazz-2027-d-d-g-15-dicembre-2026-rep-n-2681-modifica-dellarticolo-5-comma-2-del-d-d-g-14-luglio-2026-rep-n-1285-recante-avviso-pubblico-per-la-promozione-della/",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Massimo tematico: 35% — Promozione culturale. Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "stato_candidatura_non_verificato",
+      "evidenza_mancante:programme_objectives_excerpt",
+      "evidenza_mancante:funded_activities_excerpt",
+      "evidenza_mancante:requirements_excerpt"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari",
+    "assessment_checked_at": "2026-12-16T01:30:07+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
+    "assessment_document_issues": [],
+    "assessment_evidence_count": 1,
+    "assessment_evidence_source": null,
+    "assessment_field_sources": null,
+    "assessment_gaps": [
+      "Attività finanziabili non documentate.",
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "BASSA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Finalità del programma",
+      "Attività finanziabili",
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Nelle evidenze disponibili non emergono attività finanziabili compatibili con i possibili progetti culturali ed educativi di Opera+. La tipologia della procedura non è ancora accertata.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://spettacolo.cultura.gov.it/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026/",
+    "beneficiaries_excerpt": "beneficiari FUS  (2) Domande on line. Accedi  (1) News e avvisi sui contributi FNSV  (491) Archivio Notizie Contributi FUS  (41) Vademecum e F.A.Q.  (12) Direzione  (75) Bandi di Gara e Concorsi  (14) Compiti istituzionali  (1) Info e URP  (10) Faq  (6) Organizzazione e",
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": null,
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-16T01:33:37+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://spettacolo.cultura.gov.it/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026/"
+      },
+      {
+        "label": "Bando Accessibilità",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-accessibilita/"
+      },
+      {
+        "label": "Bando DM 107/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-107-2021/"
+      },
+      {
+        "label": "Bando DM 236/2022",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-236-2022/"
+      },
+      {
+        "label": "Bando DM 354/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-354-2021/"
+      },
+      {
+        "label": "Bando DM 363/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-363-2021/"
+      },
+      {
+        "label": "Bando DM 369/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-369-2021/"
+      },
+      {
+        "label": "Bando DM 381/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-381-2021/"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://spettacolo.cultura.gov.it/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026/"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-16T01:30:07+00:00",
+    "funded_activities_excerpt": null,
+    "funding_status": "DA VERIFICARE",
+    "id": "https://spettacolo.cultura.gov.it/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026",
+    "issuer": "Ministero della Cultura",
+    "last_seen": "2026-12-16T01:30:07+00:00",
+    "link_checked_at": "2026-12-16T01:30:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "operational_adequacy_label": "BASSA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "opportunity_type": "non classificato",
+    "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 35
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 35,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 367,
+    "public_id_aliases": [],
+    "relevance": 55,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://spettacolo.cultura.gov.it/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026/",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Coerenza con attività culturali e spettacolo dal vivo (titolo).",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "mic",
+    "source_open_confirmed": false,
+    "source_url": "https://spettacolo.cultura.gov.it/",
+    "status": "non verificato",
+    "status_basis": "stato non confermato",
+    "themes": [
+      "cultura e spettacolo"
+    ],
+    "title": "Avviso Tax Credit Musica per opere commercializzate nell’anno 2026",
+    "type_reason": "Informazioni insufficienti per determinare la tipologia",
+    "url": "https://spettacolo.cultura.gov.it/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026/",
+    "verified": false
+  },
+  {
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "ALTA",
     "adequacy_level": 3,
@@ -4125,10 +5236,10 @@
     "deadline": "2027-02-11",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:34+00:00",
+    "detail_checked_at": "2026-12-16T01:33:23+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4335,10 +5446,10 @@
     "deadline": "2027-03-04",
     "deadline_source": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:52+00:00",
+    "detail_checked_at": "2026-12-16T01:33:24+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4565,10 +5676,10 @@
     "deadline": "2026-12-23",
     "deadline_source": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:53+00:00",
+    "detail_checked_at": "2026-12-16T01:33:25+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4775,10 +5886,10 @@
     "deadline": "2027-03-02",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:35+00:00",
+    "detail_checked_at": "2026-12-16T01:33:25+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4976,10 +6087,10 @@
     "deadline": "2027-02-18",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:35+00:00",
+    "detail_checked_at": "2026-12-16T01:33:26+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5178,10 +6289,10 @@
     "deadline": "2027-02-18",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:53+00:00",
+    "detail_checked_at": "2026-12-16T01:33:26+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5385,10 +6496,10 @@
     "deadline": "2026-12-20",
     "deadline_source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:54+00:00",
+    "detail_checked_at": "2026-12-16T01:33:27+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5597,10 +6708,10 @@
     "deadline": "2027-02-24",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:54+00:00",
+    "detail_checked_at": "2026-12-16T01:33:27+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5802,10 +6913,10 @@
     "deadline": "2027-01-31",
     "deadline_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-12T06:46:21+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-12T06:49:28+00:00",
+    "detail_checked_at": "2026-12-16T01:33:28+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali documentati.",
     "documents": [
@@ -5886,7 +6997,9 @@
     "project_affinity_max": 0,
     "project_affinity_review_needed": false,
     "project_affinity_version": 1,
-    "project_ideas": [],
+    "project_ideas": [
+      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
+    ],
     "project_potential": "valutazione al censimento",
     "public_id": 254,
     "public_id_aliases": [],
@@ -5901,7 +7014,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
@@ -5986,10 +7099,10 @@
     "deadline": "2027-03-01",
     "deadline_source": "https://www.oxfamitalia.org/copower/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:36+00:00",
+    "detail_checked_at": "2026-12-16T01:33:28+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6191,10 +7304,10 @@
     "deadline": "2027-02-11",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-14T23:19:54+00:00",
+    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-14T23:23:36+00:00",
+    "detail_checked_at": "2026-12-16T01:33:29+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6481,8 +7594,7 @@
     "project_affinity_version": 1,
     "project_ideas": [
       "Iniziative di avvicinamento alla lirica e ampliamento dei pubblici con partner culturali.",
-      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
-      "Progetti culturali con scuole, teatri, enti locali o altri partner"
+      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
     ],
     "project_potential": "valutazione al censimento",
     "public_id": 330,
@@ -6505,7 +7617,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (titolo); Possibilità progettuale in partenariato (contenuto della scheda).",
+    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (titolo).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
