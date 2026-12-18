@@ -6,6 +6,7 @@
     "https://bandi.comune.torino.it/avviso/avviso-lindividuazione-beneficiari-contributi-altri-benefici-economici-attivita-afferenti": 362,
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari": 278,
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027": 311,
+    "https://bandi.comune.torino.it/avviso/avviso-pubblico-to-be-rete-iniziative-ed-opportunita-lengagement-lempowerment-loccupabilita": 371,
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-torino-youth-climate-action-fund-lassegnazione-contributi-sostegno-della": 4,
     "https://bandi.comune.torino.it/avviso/circ-4-secondo-avviso-concessione-contributi-ordinari-2026": 5,
     "https://bandi.comune.torino.it/avviso/contributo-servizi-allassociazione-amici-museo-pietro-micca-dellassedio-torino-1706-odv-ets": 6,
@@ -26,6 +27,7 @@
     "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4885/evento%20di%20presentazione%20avviso%20pubblico%20circoscrizioni%20che%20spettacolo%20dal%20vivo...2027%21.pdf": 359,
     "https://bandi.comune.torino.it/sites/default/files/allegati/avvisi/2026/4885/slide%20di%20presentazione%20avviso%20mic_2027.pdf": 360,
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali": 14,
+    "https://bandi.regione.piemonte.it/avvisi-beni-regionali/approvazione-avviso-manifestazione-interesse-finalizzata-allattivazione-un-gruppo-unita-cinofile": 372,
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-individuazione-soggetti-idonei-alle-direzioni-ssr": 272,
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-manifestazione-interesse-provvista-bei-selezione-intermediari-bancari": 267,
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-pubblico-manifestazione-interesse-utile-allindividuazione-operatori-economici-invitare": 15,
@@ -270,9 +272,11 @@
     "https://spettacolo.cultura.gov.it/category/altri-ambiti-e-settori/bando-per-la-promozione-della-musica-jazz": 355,
     "https://spettacolo.cultura.gov.it/category/attivita/attivita-musica/contributi-musica": 166,
     "https://spettacolo.cultura.gov.it/category/contributi-extra-fus": 167,
+    "https://spettacolo.cultura.gov.it/category/contributi-fus": 373,
     "https://spettacolo.cultura.gov.it/category/contributi-fus/news-avvisi-contributi-fus": 168,
     "https://spettacolo.cultura.gov.it/contributi-extra-fus": 169,
     "https://spettacolo.cultura.gov.it/contributi-fnsv-fondo-nazionale-per-lo-spettacolo-dal-vivo": 170,
+    "https://spettacolo.cultura.gov.it/fnsv-2025-2027-anni-2026-2027-d-m-19-novembre-2026-n-470-criteri-e-modalita-straordinarie-di-erogazione-dei-contributi-del-teatro-sannazaro-di-napoli-con-stanziamenti-d": 374,
     "https://spettacolo.cultura.gov.it/fnsv-2026-circo-e-spettacolo-viaggiante-acquisto-di-nuove-attrazioni-impianti-macchinari-attrezzature-e-beni-strumentali-assegnazione-dei-contributi": 341,
     "https://spettacolo.cultura.gov.it/fnsv-triennio-2025-2027-anno-2026-assegnazione-contributi-ambito-teatro": 171,
     "https://spettacolo.cultura.gov.it/fnsv-triennio-2025-2027-anno-2026-assegnazione-contributi-danza": 172,
@@ -284,6 +288,7 @@
     "https://volontariatotorino.it/bandi/contributi-a-sostegno-di-iniziative-rilevanti-ai-fini-della-promozione-delleconomia-provinciale-anno-2027": 274,
     "https://volontariatotorino.it/bandi/dora-in-avanti-bando-per-lo-sviluppo-delle-comunita-a-torino-nord": 175,
     "https://volontariatotorino.it/bandi/educazione-alla-cittadinanza-globale-per-la-sostenibilita-e-la-solidarieta-internazionale-bando-2026": 176,
+    "https://volontariatotorino.it/bandi/erogazione-di-contributi-per-il-recupero-e-la-gestione-dei-beni-confiscati-alla-criminalita-organizzata": 375,
     "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo": 177,
     "https://volontariatotorino.it/progetti-servizio-civile": 178,
     "https://volontariatotorino.it/progetti-volto": 179,
@@ -371,6 +376,6 @@
     "https://www.fondazionecrt.it/vivomeglio-dalla-poesia-alleconomia-circolare-al-via-117-progetti-per-linclusione": 250,
     "https://www.regione.piemonte.it/web/bandi-per-enti-locali": 251
   },
-  "next_id": 371,
+  "next_id": 376,
   "version": 1
 }
