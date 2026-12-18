@@ -2,6 +2,7 @@
   "alerted_ids": [
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
+    "https://bandi.comune.torino.it/avviso/avviso-pubblico-to-be-rete-iniziative-ed-opportunita-lengagement-lempowerment-loccupabilita",
     "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-individuazione-soggetti-idonei-alle-direzioni-ssr",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026",
@@ -51,11 +52,12 @@
     "2026-11-24": 2,
     "2026-12-02": 10,
     "2026-12-04": 2,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-18": 2
   },
   "sent_months": {
     "2026-11": 20,
-    "2026-12": 14
+    "2026-12": 16
   },
   "statuses": {
     "https://bandi.comune.torino.it": "ALTRO",
@@ -63,6 +65,7 @@
     "https://bandi.comune.torino.it/avviso/approvazione-contributo-straordinario-euro-3000000-favore-della-federazione-italiana-rugby": "ALTRO",
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari": "APERTO",
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027": "APERTO",
+    "https://bandi.comune.torino.it/avviso/avviso-pubblico-to-be-rete-iniziative-ed-opportunita-lengagement-lempowerment-loccupabilita": "APERTO",
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-torino-youth-climate-action-fund-lassegnazione-contributi-sostegno-della": "ALTRO",
     "https://bandi.comune.torino.it/avviso/circ-4-secondo-avviso-concessione-contributi-ordinari-2026": "ALTRO",
     "https://bandi.comune.torino.it/avviso/contributo-servizi-allassociazione-amici-museo-pietro-micca-dellassedio-torino-1706-odv-ets": "ALTRO",
@@ -282,6 +285,7 @@
     "https://spettacolo.cultura.gov.it/category/altri-ambiti-e-settori/bando-per-la-promozione-della-musica-jazz": "ALTRO",
     "https://spettacolo.cultura.gov.it/category/attivita/attivita-musica/contributi-musica": "ALTRO",
     "https://spettacolo.cultura.gov.it/category/contributi-extra-fus": "ALTRO",
+    "https://spettacolo.cultura.gov.it/category/contributi-fus": "ALTRO",
     "https://spettacolo.cultura.gov.it/category/contributi-fus/news-avvisi-contributi-fus": "ALTRO",
     "https://spettacolo.cultura.gov.it/contributi-extra-fus": "ALTRO",
     "https://spettacolo.cultura.gov.it/contributi-fnsv-fondo-nazionale-per-lo-spettacolo-dal-vivo": "ALTRO",
