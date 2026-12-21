@@ -60,10 +60,10 @@
     "deadline": "2027-01-27",
     "deadline_source": "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "Pagina ufficiale e allegati disponibili consultati",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:35:33+00:00",
+    "detail_checked_at": "2026-12-21T13:29:07+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -101,8 +101,8 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://culture.ec.europa.eu/funding/calls/circulation-of-european-literary-works-5",
     "issuer": "Creative Europe",
-    "last_seen": "2026-12-18T11:35:33+00:00",
-    "link_checked_at": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
+    "link_checked_at": "2026-12-21T13:29:07+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
     "operational_adequacy_label": "BASSA",
@@ -253,7 +253,7 @@
     "deadline": "2027-03-02",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "Topic non restituito dalla ricerca ufficiale UE",
     "detail_checked": false,
     "detail_checked_at": "2026-11-18T11:46:53+00:00",
@@ -444,10 +444,10 @@
     "deadline": "2026-12-31",
     "deadline_source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:33+00:00",
+    "detail_checked_at": "2026-12-21T13:31:46+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -484,7 +484,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://volontariatotorino.it/bandi/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
     "link_checked_at": "2026-11-16T19:13:14+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -830,7 +830,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-18T11:35:33+00:00",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [],
     "assessment_document_discrepancies": [],
@@ -857,10 +857,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:40:29+00:00",
+    "detail_checked_at": "2026-12-21T13:32:11+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -3716,7 +3716,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-18T11:35:33+00:00",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [],
     "assessment_document_discrepancies": [],
@@ -3743,10 +3743,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:40:29+00:00",
+    "detail_checked_at": "2026-12-21T13:32:12+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -4818,7 +4818,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-18T11:35:33+00:00",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [],
     "assessment_document_discrepancies": [],
@@ -4845,10 +4845,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:48+00:00",
+    "detail_checked_at": "2026-12-21T13:32:12+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5012,7 +5012,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-18T11:35:33+00:00",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
     "assessment_confidence": "limitata",
     "assessment_document_diagnostics": [],
     "assessment_document_discrepancies": [],
@@ -5039,10 +5039,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:49+00:00",
+    "detail_checked_at": "2026-12-21T13:32:03+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -5095,7 +5095,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://spettacolo.cultura.gov.it/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026",
     "issuer": "Ministero della Cultura",
-    "last_seen": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
     "link_checked_at": "2026-12-16T01:30:07+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -5900,7 +5900,7 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "solo titolo",
-    "assessment_checked_at": "2026-12-18T11:35:33+00:00",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
     "assessment_confidence": "bassa",
     "assessment_document_diagnostics": null,
     "assessment_document_discrepancies": null,
@@ -5931,7 +5931,7 @@
     "deadline": "2026-12-21",
     "deadline_source": "https://volontariatotorino.it/bandi/erogazione-di-contributi-per-il-recupero-e-la-gestione-dei-beni-confiscati-alla-criminalita-organizzata/",
     "deadline_verified_at": "2026-12-18T11:39:28+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
     "detail_checked_at": "2026-12-18T11:39:28+00:00",
@@ -6063,10 +6063,10 @@
     "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
     "application_windows": [],
     "assessment_basis": "fonte ufficiale: destinatari",
-    "assessment_checked_at": "2026-12-18T11:35:33+00:00",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
     "assessment_confidence": "limitata",
-    "assessment_document_diagnostics": null,
-    "assessment_document_discrepancies": null,
+    "assessment_document_diagnostics": [],
+    "assessment_document_discrepancies": [],
     "assessment_document_issues": [],
     "assessment_evidence_count": 1,
     "assessment_evidence_source": null,
@@ -6090,10 +6090,10 @@
     "beneficiaries_source": null,
     "closure_confirmed": false,
     "deadline": null,
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:49+00:00",
+    "detail_checked_at": "2026-12-21T13:32:04+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6146,7 +6146,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://spettacolo.cultura.gov.it/fnsv-2025-2027-anni-2026-2027-d-m-19-novembre-2026-n-470-criteri-e-modalita-straordinarie-di-erogazione-dei-contributi-del-teatro-sannazaro-di-napoli-con-stanziamenti-d",
     "issuer": "Ministero della Cultura",
-    "last_seen": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
     "link_checked_at": "2026-12-18T11:35:33+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -6226,6 +6226,372 @@
     "verified": false
   },
   {
+    "adequacy_basis": "Valutazione preliminare con evidenze limitate",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. La documentazione non è sufficiente a confermare un'adeguatezza alta; Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "stato_candidatura_non_verificato",
+      "evidenza_mancante:programme_objectives_excerpt",
+      "evidenza_mancante:funded_activities_excerpt",
+      "evidenza_mancante:beneficiaries_excerpt",
+      "evidenza_mancante:requirements_excerpt",
+      "provenienza_requisiti_mancante",
+      "fonte_ente_erogatore_non_verificata"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "solo titolo",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
+    "assessment_confidence": "bassa",
+    "assessment_document_diagnostics": null,
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [],
+    "assessment_evidence_count": 0,
+    "assessment_evidence_source": null,
+    "assessment_field_sources": null,
+    "assessment_gaps": [
+      "Beneficiari ammessi non documentati.",
+      "Attività finanziabili non documentate.",
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "valutazione preliminare con evidenze insufficienti",
+    "assessment_missing_fields": [
+      "Finalità del programma",
+      "Attività finanziabili",
+      "Beneficiari ammessi",
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Valutazione provvisoria basata soltanto sul titolo; il testo ufficiale non è ancora disponibile nel catalogo.",
+    "assessment_review_status": "FONTE NON SUFFICIENTE",
+    "assessment_source": null,
+    "beneficiaries_excerpt": null,
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": "2027-01-29",
+    "deadline_source": "https://volontariatotorino.it/bandi/bando-2027-otto-per-mille-valdese/",
+    "deadline_verified_at": "2026-12-21T13:31:41+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-21T13:31:41+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://volontariatotorino.it/bandi/bando-2027-otto-per-mille-valdese/"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "Destinatari e requisiti non documentati",
+    "eligibility_condition_sources": [],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-21T13:29:07+00:00",
+    "funded_activities_excerpt": null,
+    "funding_status": "DA VERIFICARE",
+    "id": "https://volontariatotorino.it/bandi/bando-2027-otto-per-mille-valdese",
+    "issuer": "Vol.To",
+    "last_seen": "2026-12-21T13:29:07+00:00",
+    "link_checked_at": "2026-12-21T13:29:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "La documentazione non è sufficiente a confermare un'adeguatezza alta; Attività finanziabili o beneficiari non documentati in modo completo",
+    "opportunity_type": "call progettuale da verificare",
+    "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
+      "Workshop, masterclass e preparazione all'opera in collaborazione con teatri",
+      "Progetti culturali con scuole, teatri, enti locali o altri partner"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 379,
+    "public_id_aliases": [],
+    "relevance": 55,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://volontariatotorino.it/bandi/bando-2027-otto-per-mille-valdese/",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "bassa — analisi preliminare del titolo",
+    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (titolo); Coerenza con attività culturali e spettacolo dal vivo (titolo); Possibilità progettuale in partenariato (titolo).",
+    "score_explanation_basis": "solo titolo",
+    "source_id": "volto",
+    "source_open_confirmed": false,
+    "source_url": "https://volontariatotorino.it/bandi/",
+    "status": "non verificato",
+    "status_basis": "stato non confermato",
+    "themes": [
+      "cultura e spettacolo"
+    ],
+    "title": "Bando 2027 Otto per Mille Valdese Scadenza: 29 Gennaio 2027 Ente promotore: Chiesa Evangelica Valdese Territorio: Italia Ambito: Ambiente , Anziani , Cooperazione internazionale , Disabilità , Famiglie , Integrazione , P",
+    "type_reason": "Possibile iniziativa progettuale; condizioni economiche da verificare",
+    "url": "https://volontariatotorino.it/bandi/bando-2027-otto-per-mille-valdese/",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Massimo tematico: 35% — Promozione culturale. Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "stato_candidatura_non_verificato",
+      "evidenza_mancante:programme_objectives_excerpt",
+      "evidenza_mancante:funded_activities_excerpt",
+      "evidenza_mancante:requirements_excerpt"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": null,
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [],
+    "assessment_evidence_count": 1,
+    "assessment_evidence_source": "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande/",
+    "assessment_field_sources": null,
+    "assessment_gaps": [
+      "Attività finanziabili non documentate.",
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Finalità del programma",
+      "Attività finanziabili",
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Dalla documentazione consultata emergono: promozione e accesso alla cultura, comunità, inclusione e partecipazione. Temi presenti solo nel titolo: musica, teatro e spettacolo.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande/",
+    "beneficiaries_excerpt": "Possono presentare domanda di contributo gli istituti e luoghi della cultura statali presenti su tutto il territorio nazionale e i soggetti giuridici creati o partecipati dal Ministero della cultura che si occupano della conservazione e valorizzazione del patrimonio culturale, ad esclusione delle fondazioni lirico-sinfoniche. La domanda di contributo può essere presentata anche da un raggruppamento di soggetti ammissibili ai sensi del presente bando; al momento della presentazione della domanda il raggruppamento deve essere già costituto e deve avere data certa e durata almeno pari ai tempi di svolgimento del progetto previsti dal presente Avviso.",
+    "beneficiaries_source": "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande/",
+    "closure_confirmed": false,
+    "deadline": null,
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-21T13:32:01+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande/"
+      },
+      {
+        "label": "Bando Accessibilità",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-accessibilita/"
+      },
+      {
+        "label": "Bando DM 107/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-107-2021/"
+      },
+      {
+        "label": "Bando DM 236/2022",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-236-2022/"
+      },
+      {
+        "label": "Bando DM 354/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-354-2021/"
+      },
+      {
+        "label": "Bando DM 363/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-363-2021/"
+      },
+      {
+        "label": "Bando DM 369/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-369-2021/"
+      },
+      {
+        "label": "Bando DM 381/2021",
+        "url": "https://spettacolo.cultura.gov.it/tag/bando-dm-381-2021/"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande/"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-21T13:29:07+00:00",
+    "funded_activities_excerpt": null,
+    "funding_status": "DA VERIFICARE",
+    "id": "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande",
+    "issuer": "Ministero della Cultura",
+    "last_seen": "2026-12-21T13:29:07+00:00",
+    "link_checked_at": "2026-12-21T13:29:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "opportunity_type": "finanziamento potenziale",
+    "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 35
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [
+      "outreach"
+    ],
+    "project_affinity_max": 35,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Incontri e percorsi di divulgazione culturale per ampliare i pubblici",
+      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
+      "Workshop, masterclass e preparazione all'opera in collaborazione con teatri"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 378,
+    "public_id_aliases": [],
+    "relevance": 75,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande/",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Coerenza con accesso e promozione della cultura (titolo); Coerenza con partecipazione territoriale e inclusione (contenuto della scheda); Coerenza con attività culturali e spettacolo dal vivo (titolo).",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "mic",
+    "source_open_confirmed": false,
+    "source_url": "https://spettacolo.cultura.gov.it/",
+    "status": "non verificato",
+    "status_basis": "stato non confermato",
+    "themes": [
+      "cultura e spettacolo",
+      "accessibilità e partecipazione"
+    ],
+    "title": "Bando per la valorizzazione delle attività di SPETTACOLO DAL VIVO IN ISTITUTI E LUOGHI DELLA CULTURA / Anno 2027 – Avviso pubblico e apertura dei termini di presentazione delle domande",
+    "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
+    "url": "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande/",
+    "verified": false
+  },
+  {
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "ALTA",
     "adequacy_level": 3,
@@ -6289,10 +6655,10 @@
     "deadline": "2027-02-11",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:35+00:00",
+    "detail_checked_at": "2026-12-21T13:31:49+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6329,7 +6695,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -6499,10 +6865,10 @@
     "deadline": "2027-03-04",
     "deadline_source": "https://www.regione.campania.it/regione-informa/notizie/bando-sovvenzioni-azioni-sostegno-progetti-transnazionali-materia-formazione-giudiziaria-just-2027-jtra",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:43+00:00",
+    "detail_checked_at": "2026-12-21T13:31:56+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6729,10 +7095,10 @@
     "deadline": "2026-12-23",
     "deadline_source": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:43+00:00",
+    "detail_checked_at": "2026-12-21T13:31:56+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6939,10 +7305,10 @@
     "deadline": "2027-03-02",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/european-youth-together",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:35+00:00",
+    "detail_checked_at": "2026-12-21T13:31:49+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -6981,7 +7347,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka-3-european-youth-together-6/?utm_source=rss&utm_medium=rss&utm_campaign=ka-3-european-youth-together-6",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -7140,10 +7506,10 @@
     "deadline": "2027-02-18",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:36+00:00",
+    "detail_checked_at": "2026-12-21T13:31:56+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -7342,10 +7708,10 @@
     "deadline": "2027-02-18",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:44+00:00",
+    "detail_checked_at": "2026-12-21T13:31:57+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -7479,222 +7845,6 @@
     "adequacy_basis": "Revisione documentale individuale",
     "adequacy_label": "MEDIA",
     "adequacy_level": 2,
-    "adequacy_reason": "Massimo tematico: 65% — Corsi e formazione. Il premio riguarda autonomia economica ed educazione finanziaria delle donne, non formazione musicale generica. Le associazioni formalmente costituite possono essere ammesse anche senza RUNTS, ma devono presentare un progetto con impatto pertinente.",
-    "adequacy_verification_flags": [],
-    "admission_reasons": [
-      "stato_candidatura_non_verificato"
-    ],
-    "amount": null,
-    "amount_kind": null,
-    "amount_source": null,
-    "applicant_comparison_counts": {
-      "compatibile": 0,
-      "da_verificare": 2,
-      "potenzialmente_incompatibile": 0
-    },
-    "applicant_requirement_comparison": [
-      {
-        "category": "capacita_operativa",
-        "reason": "Confronto non conclusivo: requisito, profilo o documentazione insufficienti",
-        "requirement": "Progetto con impatto misurabile sull'autonomia economica delle donne.",
-        "source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-        "status": "da_verificare"
-      },
-      {
-        "category": "natura_giuridica",
-        "reason": "Forma giuridica dichiarata: associazione culturale non riconosciuta; verificare la categoria ammessa e gli eventuali registri",
-        "requirement": "Fondazioni non profit, ETS iscritti al RUNTS, cooperative sociali ammesse e associazioni formalmente costituite con codice fiscale anche non iscritte al RUNTS.",
-        "source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-        "status": "da_verificare"
-      }
-    ],
-    "application_eligibility_verified": false,
-    "application_next_actions": [
-      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
-    ],
-    "application_path": "non_attiva",
-    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
-    "application_windows": [],
-    "assessment_basis": "Revisione documentale della fonte indicata nella scheda",
-    "assessment_checked_at": "2026-12-02",
-    "assessment_confidence": "documentale — fonte consultata; ammissibilità da verificare",
-    "assessment_document_diagnostics": [],
-    "assessment_document_discrepancies": [],
-    "assessment_document_issues": [],
-    "assessment_evidence_count": 4,
-    "assessment_evidence_source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-    "assessment_field_sources": {
-      "beneficiaries_excerpt": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-      "funded_activities_excerpt": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-      "programme_objectives_excerpt": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-      "requirements_excerpt": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/"
-    },
-    "assessment_gaps": [
-      "Verificare documentazione contabile e progettuale; non presumere un progetto di educazione finanziaria."
-    ],
-    "assessment_label": "BASSA AFFINITÀ",
-    "assessment_method": "revisione individuale della fonte",
-    "assessment_missing_fields": [],
-    "assessment_opening_note": "Valutazione di pertinenza indipendente dallo stato di apertura ufficiale.",
-    "assessment_reason": "Il premio riguarda autonomia economica ed educazione finanziaria delle donne, non formazione musicale generica. Le associazioni formalmente costituite possono essere ammesse anche senza RUNTS, ma devono presentare un progetto con impatto pertinente.",
-    "assessment_review_status": "REVISIONE DOCUMENTALE",
-    "assessment_reviewed_at": "2026-12-02",
-    "assessment_source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-    "beneficiaries_excerpt": "Fondazioni non profit, ETS iscritti al RUNTS, cooperative sociali ammesse e associazioni formalmente costituite con codice fiscale anche non iscritte al RUNTS.",
-    "beneficiaries_source": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "catalog_fingerprint": "339d9a90b7af67ae4203df4e0d8a16c60192a633ce6e3e8a2e9086510b9de4f0",
-    "catalog_new_at": "2026-12-02T22:27:52+00:00",
-    "catalog_tracking_version": 3,
-    "closure_confirmed": false,
-    "deadline": "2026-12-20",
-    "deadline_source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-    "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
-    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
-    "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:44+00:00",
-    "detail_version": 9,
-    "documents": [
-      {
-        "label": "Pagina del bando",
-        "url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano"
-      },
-      {
-        "label": "Fonte ufficiale della verifica",
-        "url": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/"
-      }
-    ],
-    "eligibility": "da verificare",
-    "eligibility_checks": [
-      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
-      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
-    ],
-    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
-    "eligibility_condition_sources": [
-      "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/"
-    ],
-    "eligibility_condition_status": "informazioni_insufficienti",
-    "eligibility_specific_requirements": [
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto con impatto misurabile sull'autonomia economica delle donne.",
-        "field": "revisione_documentale",
-        "source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-        "status": "requisito_documentato_da_verificare"
-      },
-      {
-        "category": "natura_giuridica",
-        "excerpt": "Fondazioni non profit, ETS iscritti al RUNTS, cooperative sociali ammesse e associazioni formalmente costituite con codice fiscale anche non iscritte al RUNTS.",
-        "field": "beneficiaries_excerpt",
-        "source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-        "status": "requisito_documentato_da_verificare"
-      }
-    ],
-    "eligibility_specific_unchecked": 2,
-    "first_seen": "2026-11-25T16:05:13+00:00",
-    "funded_activities_excerpt": "Progetti su educazione finanziaria, occupazione, previdenza, autonomia economica e contrasto alla dipendenza economica.",
-    "funding_status": "DA VERIFICARE",
-    "id": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "issuer": "Vol.To",
-    "last_seen": "2026-11-30T17:26:39+00:00",
-    "link_checked_at": "2026-11-25T16:05:13+00:00",
-    "link_http_status": 200,
-    "link_status": "raggiungibile",
-    "opening_date": "2026-10-05",
-    "opening_evidence": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-    "operational_adequacy_label": "BASSA",
-    "operational_adequacy_reason": "Il premio riguarda autonomia economica ed educazione finanziaria delle donne, non formazione musicale generica. Le associazioni formalmente costituite possono essere ammesse anche senza RUNTS, ma devono presentare un progetto con impatto pertinente.",
-    "opportunity_type": "call progettuale da verificare",
-    "programme_objectives_excerpt": "Migliorare l'autonomia economica delle donne e sostenere l'alfabetizzazione finanziaria.",
-    "project_affinity": [
-      {
-        "basis": "Attività finanziabili — revisione individuale precedente da riesaminare",
-        "id": "education",
-        "idea": "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
-        "label": "Corsi e formazione",
-        "score": 65
-      },
-      {
-        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
-        "id": "magazine",
-        "idea": "",
-        "label": "Opera+ Magazine",
-        "score": 0
-      },
-      {
-        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
-        "id": "atlas",
-        "idea": "",
-        "label": "Opera+ Atlas",
-        "score": 0
-      },
-      {
-        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
-        "id": "outreach",
-        "idea": "",
-        "label": "Promozione culturale",
-        "score": 0
-      },
-      {
-        "basis": "Titolo (preliminare)",
-        "id": "organization",
-        "idea": "",
-        "label": "Sviluppo associativo",
-        "score": 15
-      }
-    ],
-    "project_affinity_best": [
-      "education"
-    ],
-    "project_affinity_max": 65,
-    "project_affinity_review_needed": true,
-    "project_affinity_version": 1,
-    "project_ideas": [
-      "Percorsi didattici e divulgativi sull'opera, anche in collaborazione con istituti e teatri.",
-      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
-      "Rafforzamento organizzativo e tecnologico dell’associazione"
-    ],
-    "project_potential": "valutazione al censimento",
-    "public_id": 305,
-    "public_id_aliases": [],
-    "relevance": 45,
-    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
-    "requirement_coverage_status": "confronti_documentati",
-    "requirement_evidence_count": 2,
-    "requirements_excerpt": "Un progetto per ente, in Italia o San Marino, con impatto diretto misurabile. Progetto in avvio, in corso o concluso nel 2026. Domanda entro 20 dicembre 2026 ore 23:59, statuto o atto costitutivo e ultimo bilancio approvato. Premio principale 5.000 euro e fino a quattro menzioni di 2.500 euro.",
-    "resolved_url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "reviewed_official_at": "2026-12-02",
-    "reviewed_official_basis": "official_active_application_window",
-    "reviewed_requirements": [
-      {
-        "category": "capacita_operativa",
-        "excerpt": "Progetto con impatto misurabile sull'autonomia economica delle donne.",
-        "source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/"
-      }
-    ],
-    "rolling_guidance": null,
-    "rolling_guidance_source": null,
-    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con sviluppo associativo (titolo).",
-    "score_explanation_basis": "titolo e contenuti della scheda consultata",
-    "source_id": "volto",
-    "source_open_confirmed": false,
-    "source_url": "https://volontariatotorino.it/bandi/",
-    "status": "non verificato",
-    "status_basis": "Apertura dichiarata da ente o portale istituzionale; verifica valida per periodo limitato",
-    "status_evidence": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
-    "themes": [
-      "formazione e giovani"
-    ],
-    "title": "Premio Edufin Index 2026/2027 | Donne che contano Promosso da Generali Italia e Fondazione Alleanza, il Premio sostiene enti non profit e ETS italiani con progetti concreti di educazione finanziaria e autonomia economica",
-    "type_reason": "Possibile iniziativa progettuale; condizioni economiche da verificare",
-    "url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/?utm_source=rss&utm_medium=rss&utm_campaign=premio-edufin-index-2026-2027-donne-che-contano",
-    "verified": false
-  },
-  {
-    "adequacy_basis": "Revisione documentale individuale",
-    "adequacy_label": "MEDIA",
-    "adequacy_level": 2,
     "adequacy_reason": "Massimo tematico: 65% — Sviluppo associativo. Il bando CERV-2026-CITIZENS-VALUES NON finanzia direttamente un progetto didattico culturale di un piccolo ente: seleziona intermediari per assegnare e gestire sovvenzioni a terzi, con budget progettuale di 2,5–6 milioni di euro ed esperienza documentata di almeno tre anni nella formazione/capacity building delle OSC e gestione di contributi. Opera+ è stata costituita il 23/04/2026 e dichiara nessuna attività precedente: non ha i requisiti dichiarati per candidarsi come intermediario singolo. Possibile futura partecipazione a bandi a cascata indetti dagli intermediari selezionati, non equivalenti alla presente call.",
     "adequacy_verification_flags": [],
     "admission_reasons": [
@@ -7761,10 +7911,10 @@
     "deadline": "2027-02-24",
     "deadline_source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-VALUES",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:45+00:00",
+    "detail_checked_at": "2026-12-21T13:31:58+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -7966,10 +8116,10 @@
     "deadline": "2027-01-31",
     "deadline_source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-16T01:30:07+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-16T01:33:28+00:00",
+    "detail_checked_at": "2026-12-21T13:31:58+00:00",
     "detail_version": 9,
     "direct_application_blocker": "Per il Fondo 2027 la fonte ministeriale richiede una manifestazione di rievocazione storica svolta con continuità da almeno cinque anni e una specifica categoria di richiedente. Opera+ non dispone di eventi quinquennali documentati.",
     "documents": [
@@ -8050,7 +8200,9 @@
     "project_affinity_max": 0,
     "project_affinity_review_needed": false,
     "project_affinity_version": 1,
-    "project_ideas": [],
+    "project_ideas": [
+      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi"
+    ],
     "project_potential": "valutazione al censimento",
     "public_id": 254,
     "public_id_aliases": [],
@@ -8065,7 +8217,7 @@
     "rolling_guidance": null,
     "rolling_guidance_source": null,
     "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
-    "score_explanation": "Non sono emerse corrispondenze tematiche esplicite nei contenuti analizzati; un punteggio basso non esclude opportunità progettuali.",
+    "score_explanation": "Coerenza con partecipazione territoriale e inclusione (contenuto della scheda).",
     "score_explanation_basis": "titolo e contenuti della scheda consultata",
     "source_id": "volto",
     "source_open_confirmed": false,
@@ -8150,10 +8302,10 @@
     "deadline": "2027-03-01",
     "deadline_source": "https://www.oxfamitalia.org/copower/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:36+00:00",
+    "detail_checked_at": "2026-12-21T13:31:51+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -8198,7 +8350,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase/?utm_source=rss&utm_medium=rss&utm_campaign=bando-copower-per-contrastare-la-violenza-di-genere-seconda-fase",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
     "link_checked_at": "2026-12-02T00:22:56+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -8355,10 +8507,10 @@
     "deadline": "2027-02-11",
     "deadline_source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:37+00:00",
+    "detail_checked_at": "2026-12-21T13:31:51+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -8395,7 +8547,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/ka1-mobilita-del-personale-nel-settore-dello-sport-3/?utm_source=rss&utm_medium=rss&utm_campaign=ka1-mobilita-del-personale-nel-settore-dello-sport-3",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -8550,10 +8702,10 @@
     "deadline": "2027-01-14",
     "deadline_source": "https://coebank.org/en/news-and-publications/news/ceb-launches-2027-award-for-social-cohesion/",
     "deadline_verified_at": "2026-12-02T00:00:00+00:00",
-    "detail_attempted_at": "2026-12-18T11:35:33+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
     "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
     "detail_checked": true,
-    "detail_checked_at": "2026-12-18T11:39:34+00:00",
+    "detail_checked_at": "2026-12-21T13:31:47+00:00",
     "detail_version": 9,
     "documents": [
       {
@@ -8590,7 +8742,7 @@
     "funding_status": "DA VERIFICARE",
     "id": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
     "issuer": "Vol.To",
-    "last_seen": "2026-12-18T11:35:33+00:00",
+    "last_seen": "2026-12-21T13:29:07+00:00",
     "link_checked_at": "2026-11-30T17:26:39+00:00",
     "link_http_status": 200,
     "link_status": "raggiungibile",
@@ -8681,6 +8833,350 @@
     "title": "Premio CEB per la coesione sociale – edizione 2027 Le candidature sono aperte a individui e organizzazioni dei 42 paesi membri della CEB che affrontano questioni sociali urgenti dando un contributo significativo alla coe",
     "type_reason": "Il titolo contiene indicatori di contributo o finanziamento; verifica necessaria",
     "url": "https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/?utm_source=rss&utm_medium=rss&utm_campaign=premio-ceb-per-la-coesione-sociale-edizione-2027",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Valutazione preliminare con evidenze limitate",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Massimo tematico: 15% — Corsi e formazione, Promozione culturale, Sviluppo associativo. La documentazione non è sufficiente a confermare un'adeguatezza alta; Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "stato_candidatura_non_verificato",
+      "evidenza_mancante:programme_objectives_excerpt",
+      "evidenza_mancante:funded_activities_excerpt",
+      "evidenza_mancante:beneficiaries_excerpt",
+      "evidenza_mancante:requirements_excerpt",
+      "provenienza_requisiti_mancante",
+      "fonte_ente_erogatore_non_verificata"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "solo titolo",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
+    "assessment_confidence": "bassa",
+    "assessment_document_diagnostics": null,
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [],
+    "assessment_evidence_count": 0,
+    "assessment_evidence_source": null,
+    "assessment_field_sources": null,
+    "assessment_gaps": [
+      "Beneficiari ammessi non documentati.",
+      "Attività finanziabili non documentate.",
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "ALTA AFFINITÀ",
+    "assessment_method": "valutazione preliminare con evidenze insufficienti",
+    "assessment_missing_fields": [
+      "Finalità del programma",
+      "Attività finanziabili",
+      "Beneficiari ammessi",
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Valutazione provvisoria basata soltanto sul titolo; il testo ufficiale non è ancora disponibile nel catalogo.",
+    "assessment_review_status": "FONTE NON SUFFICIENTE",
+    "assessment_source": null,
+    "beneficiaries_excerpt": null,
+    "beneficiaries_source": null,
+    "closure_confirmed": false,
+    "deadline": "2027-02-18",
+    "deadline_source": "https://infobandi.csvnet.it/progetti-di-volontariato-1-scadenza-5-2/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-volontariato-1-scadenza-5-2",
+    "deadline_verified_at": "2026-12-21T13:31:47+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-21T13:31:47+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://infobandi.csvnet.it/progetti-di-volontariato-1-scadenza-5-2/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-volontariato-1-scadenza-5-2"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "Destinatari e requisiti non documentati",
+    "eligibility_condition_sources": [],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-21T13:29:07+00:00",
+    "funded_activities_excerpt": null,
+    "funding_status": "DA VERIFICARE",
+    "id": "https://infobandi.csvnet.it/progetti-di-volontariato-1-scadenza-5-2/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-volontariato-1-scadenza-5-2",
+    "issuer": "Vol.To",
+    "last_seen": "2026-12-21T13:29:07+00:00",
+    "link_checked_at": "2026-12-21T13:29:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "La documentazione non è sufficiente a confermare un'adeguatezza alta; Attività finanziabili o beneficiari non documentati in modo completo",
+    "opportunity_type": "call progettuale da verificare",
+    "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 15
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 15
+      },
+      {
+        "basis": "Titolo (preliminare)",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 15
+      }
+    ],
+    "project_affinity_best": [
+      "education",
+      "outreach",
+      "organization"
+    ],
+    "project_affinity_max": 15,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
+      "Eventi di divulgazione, laboratori partecipativi e progetti culturali inclusivi",
+      "Rafforzamento organizzativo e tecnologico dell’associazione"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 377,
+    "public_id_aliases": [],
+    "relevance": 85,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://infobandi.csvnet.it/progetti-di-volontariato-1-scadenza-5-2/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-volontariato-1-scadenza-5-2",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "bassa — analisi preliminare del titolo",
+    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (titolo); Coerenza con partecipazione territoriale e inclusione (titolo); Coerenza con sviluppo associativo (titolo).",
+    "score_explanation_basis": "solo titolo",
+    "source_id": "volto",
+    "source_open_confirmed": false,
+    "source_url": "https://volontariatotorino.it/bandi/",
+    "status": "non verificato",
+    "status_basis": "stato non confermato",
+    "themes": [
+      "formazione e giovani",
+      "accessibilità e partecipazione",
+      "sviluppo associativo"
+    ],
+    "title": "Progetti di volontariato – 1^ scadenza I progetti di volontariato offrono ai giovani l'opportunità di prendere parte ad attività di solidarietà, aiutano ad affrontare i bisogni identificati all'interno delle comunità loc",
+    "type_reason": "Possibile iniziativa progettuale; condizioni economiche da verificare",
+    "url": "https://infobandi.csvnet.it/progetti-di-volontariato-1-scadenza-5-2/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-volontariato-1-scadenza-5-2",
+    "verified": false
+  },
+  {
+    "adequacy_basis": "Evidenze di fonte",
+    "adequacy_label": "BASSA",
+    "adequacy_level": 1,
+    "adequacy_reason": "Nessuna corrispondenza tematica nelle evidenze disponibili. Attività finanziabili o beneficiari non documentati in modo completo",
+    "adequacy_verification_flags": [],
+    "admission_reasons": [
+      "stato_candidatura_non_verificato",
+      "evidenza_mancante:programme_objectives_excerpt",
+      "evidenza_mancante:funded_activities_excerpt",
+      "evidenza_mancante:requirements_excerpt",
+      "fonte_ente_erogatore_non_verificata"
+    ],
+    "amount": null,
+    "amount_kind": null,
+    "amount_source": null,
+    "applicant_comparison_counts": {
+      "compatibile": 0,
+      "da_verificare": 0,
+      "potenzialmente_incompatibile": 0
+    },
+    "applicant_requirement_comparison": [],
+    "application_eligibility_verified": false,
+    "application_next_actions": [
+      "Verificare l'apertura effettiva sul sito ufficiale prima di qualsiasi candidatura"
+    ],
+    "application_path": "non_attiva",
+    "application_path_reason": "Opportunità non classificata APERTA: non avviare una candidatura sulla sola base della scheda",
+    "application_windows": [],
+    "assessment_basis": "fonte ufficiale: destinatari",
+    "assessment_checked_at": "2026-12-21T13:29:07+00:00",
+    "assessment_confidence": "limitata",
+    "assessment_document_diagnostics": null,
+    "assessment_document_discrepancies": null,
+    "assessment_document_issues": [],
+    "assessment_evidence_count": 1,
+    "assessment_evidence_source": null,
+    "assessment_field_sources": null,
+    "assessment_gaps": [
+      "Attività finanziabili non documentate.",
+      "Vincoli di candidatura non documentati."
+    ],
+    "assessment_label": "MEDIA AFFINITÀ",
+    "assessment_method": "estrazione automatica di evidenze",
+    "assessment_missing_fields": [
+      "Finalità del programma",
+      "Attività finanziabili",
+      "Vincoli e requisiti"
+    ],
+    "assessment_opening_note": "L'affinità non implica ammissibilità; senza evidenza ufficiale lo stato di apertura non è confermato.",
+    "assessment_reason": "Dalla documentazione consultata emergono: educazione, scuole e giovani.",
+    "assessment_review_status": "PARZIALE",
+    "assessment_source": "https://infobandi.csvnet.it/progetti-di-solidarieta-1-scadenza-7/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-solidarieta-1-scadenza-7",
+    "beneficiaries_excerpt": "DESTINATARI — Un gruppo di giovani tra i 18 e i 30 anni registrati al portale del Corpo europeo di solidarietà .",
+    "beneficiaries_source": "https://infobandi.csvnet.it/progetti-di-solidarieta-1-scadenza-7/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-solidarieta-1-scadenza-7",
+    "closure_confirmed": false,
+    "deadline": "2027-02-18",
+    "deadline_source": "https://infobandi.csvnet.it/progetti-di-solidarieta-1-scadenza-7/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-solidarieta-1-scadenza-7",
+    "deadline_verified_at": "2026-12-21T13:31:50+00:00",
+    "detail_attempted_at": "2026-12-21T13:29:07+00:00",
+    "detail_basis": "HTML della scheda; non include verifica di PDF o FAQ",
+    "detail_checked": true,
+    "detail_checked_at": "2026-12-21T13:31:50+00:00",
+    "detail_version": 9,
+    "documents": [
+      {
+        "label": "Pagina del bando",
+        "url": "https://infobandi.csvnet.it/progetti-di-solidarieta-1-scadenza-7/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-solidarieta-1-scadenza-7"
+      }
+    ],
+    "eligibility": "da verificare",
+    "eligibility_checks": [
+      "Verificare i beneficiari ammessi e la natura giuridica richiesta",
+      "Verificare eventuali cofinanziamenti, vincoli e scadenze nella documentazione ufficiale"
+    ],
+    "eligibility_condition_reason": "I documenti non consentono di determinare con certezza la categoria di partecipazione",
+    "eligibility_condition_sources": [
+      "https://infobandi.csvnet.it/progetti-di-solidarieta-1-scadenza-7/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-solidarieta-1-scadenza-7"
+    ],
+    "eligibility_condition_status": "informazioni_insufficienti",
+    "eligibility_specific_requirements": [],
+    "eligibility_specific_unchecked": 0,
+    "first_seen": "2026-12-21T13:29:07+00:00",
+    "funded_activities_excerpt": null,
+    "funding_status": "DA VERIFICARE",
+    "id": "https://infobandi.csvnet.it/progetti-di-solidarieta-1-scadenza-7/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-solidarieta-1-scadenza-7",
+    "issuer": "Vol.To",
+    "last_seen": "2026-12-21T13:29:07+00:00",
+    "link_checked_at": "2026-12-21T13:29:07+00:00",
+    "link_http_status": 200,
+    "link_status": "raggiungibile",
+    "operational_adequacy_label": "MEDIA",
+    "operational_adequacy_reason": "Attività finanziabili o beneficiari non documentati in modo completo",
+    "opportunity_type": "call progettuale da verificare",
+    "programme_objectives_excerpt": null,
+    "project_affinity": [
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "education",
+        "idea": "",
+        "label": "Corsi e formazione",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "magazine",
+        "idea": "",
+        "label": "Opera+ Magazine",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "atlas",
+        "idea": "",
+        "label": "Opera+ Atlas",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "outreach",
+        "idea": "",
+        "label": "Promozione culturale",
+        "score": 0
+      },
+      {
+        "basis": "Nessuna corrispondenza nelle evidenze disponibili",
+        "id": "organization",
+        "idea": "",
+        "label": "Sviluppo associativo",
+        "score": 0
+      }
+    ],
+    "project_affinity_best": [],
+    "project_affinity_max": 0,
+    "project_affinity_review_needed": false,
+    "project_affinity_version": 1,
+    "project_ideas": [
+      "Laboratori nelle scuole, percorsi formativi e progetti educativi con partner",
+      "Videolezioni, videopodcast e strumenti di accesso digitale alla cultura",
+      "Progetti culturali con scuole, teatri, enti locali o altri partner"
+    ],
+    "project_potential": "valutazione al censimento",
+    "public_id": 376,
+    "public_id_aliases": [],
+    "relevance": 40,
+    "relevance_basis": "corrispondenza tematica preliminare sul titolo",
+    "requirement_coverage_status": "senza_requisiti_confrontabili",
+    "requirement_evidence_count": 0,
+    "requirements_excerpt": null,
+    "resolved_url": "https://infobandi.csvnet.it/progetti-di-solidarieta-1-scadenza-7/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-solidarieta-1-scadenza-7",
+    "rolling_guidance": null,
+    "rolling_guidance_source": null,
+    "score_confidence": "indicativa — temi presenti anche nella scheda consultata; punteggio calcolato in fase di scoperta",
+    "score_explanation": "Coerenza con didattica e attività culturali nelle scuole (contenuto della scheda); Coerenza con contenuti culturali digitali (titolo); Possibilità progettuale in partenariato (contenuto della scheda).",
+    "score_explanation_basis": "titolo e contenuti della scheda consultata",
+    "source_id": "volto",
+    "source_open_confirmed": false,
+    "source_url": "https://volontariatotorino.it/bandi/",
+    "status": "non verificato",
+    "status_basis": "stato non confermato",
+    "themes": [
+      "innovazione e contenuti digitali"
+    ],
+    "title": "Progetti di solidarietà – 1^ scadenza I progetti di solidarietà mirano a sostenere lo sviluppo, il trasferimento e/o l'attuazione di pratiche innovative, nonché l'attuazione di iniziative congiunte, la promozione dell'ap",
+    "type_reason": "Possibile iniziativa progettuale; condizioni economiche da verificare",
+    "url": "https://infobandi.csvnet.it/progetti-di-solidarieta-1-scadenza-7/?utm_source=rss&utm_medium=rss&utm_campaign=progetti-di-solidarieta-1-scadenza-7",
     "verified": false
   }
 ]
