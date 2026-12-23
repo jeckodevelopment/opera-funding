@@ -5,6 +5,7 @@
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-to-be-rete-iniziative-ed-opportunita-lengagement-lempowerment-loccupabilita",
     "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-individuazione-soggetti-idonei-alle-direzioni-ssr",
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-concessione-contributi-al-rafforzamento-comunita-energetiche-rinnovabili-esistenti",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-efficienza-energetica-nelle-imprese-2026",
@@ -55,11 +56,12 @@
     "2026-12-04": 2,
     "2026-12-14": 2,
     "2026-12-18": 2,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-23": 2
   },
   "sent_months": {
     "2026-11": 20,
-    "2026-12": 18
+    "2026-12": 20
   },
   "statuses": {
     "https://bandi.comune.torino.it": "ALTRO",
@@ -102,6 +104,7 @@
     "https://bandi.regione.piemonte.it/concorsi-incarichi-stage/concorso-pubblico-assunzioni-tempo-indeterminato-area-istruttori-bando-n-227-istruttore-tecnico": "ALTRO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti": "ALTRO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/aiuti-allo-spettacolo-dal-vivo": "ALTRO",
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-concessione-contributi-al-rafforzamento-comunita-energetiche-rinnovabili-esistenti": "IN ARRIVO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-finanziamento-alle-associazioni-turistiche-pro-loco-piemonte-anno-2026": "ALTRO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-contributi-alle-oovv-protezione-civile-anno-2026": "ALTRO",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-educazione-alla-cittadinanza-globale-sostenibilita-solidarieta-internazionale-anno-2026": "ALTRO",
