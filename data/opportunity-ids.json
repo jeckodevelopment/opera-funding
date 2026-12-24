@@ -14,6 +14,7 @@
     "https://bandi.comune.torino.it/avviso/invito-presentare-progetti-iniziative-varie-anno-2027-circoscrizione-7": 8,
     "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-2027": 9,
     "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-3": 345,
+    "https://bandi.comune.torino.it/avviso/primo-avviso-contributi-ordinari-linee-guida-lanno-2027-circoscrizione-5": 388,
     "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari": 298,
     "https://bandi.comune.torino.it/avviso/quarto-avviso-pubblico-concessione-lerogazione-contributi-ordinari-altri-benefici-economici": 10,
     "https://bandi.comune.torino.it/avviso/terzo-avviso-pubblico-concessione-lerogazione-contributi-ordinari-altri-benefici-economici": 11,
@@ -58,6 +59,7 @@
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-efficienza-energetica-nelle-imprese-2026": 383,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/cinema-audiovisivo-multimedialita-avviso-pubblico-finanziamento-invito-alla-presentazione-progetti-0": 347,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-negli-interessi-sui-contratti-dai-consorzi-difesa-piemonte": 321,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-promozione-commercializzazione-dei-prodotti-turistici-regionali-art-21-lr-n-142016": 389,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-dei-santuari-animali": 333,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-gestione-associata-funzioni-fondamentali-comunali-anno-2026": 342,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-polizia-municipale-polizia-provinciale-polizia-citta-metropolitana-torino-gli": 366,
@@ -67,6 +69,7 @@
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributo-2026-promozione-valorizzazione-imprese-editoriali-librerie-indipendenti-piemonte": 353,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-insediamento-giovani-agricoltori-sre01-bando-2026": 307,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-produttivi-agricoli-competitivita-aziende-agricole-rivolto-agli": 20,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-produttivi-agricoli-competitivita-aziende-agricole-srd01-bando-2025": 390,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025": 338,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-pagamento-compensativo-zone-forestali-natura-2000-src02-bando-campagna-2026": 21,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-reti-antigrandine-srd06-intervento-121-bando-2026": 22,
@@ -388,6 +391,6 @@
     "https://www.fondazionecrt.it/vivomeglio-dalla-poesia-alleconomia-circolare-al-via-117-progetti-per-linclusione": 250,
     "https://www.regione.piemonte.it/web/bandi-per-enti-locali": 251
   },
-  "next_id": 388,
+  "next_id": 391,
   "version": 1
 }
