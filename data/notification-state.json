@@ -3,6 +3,7 @@
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-122026-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari-anno-2027",
     "https://bandi.comune.torino.it/avviso/avviso-pubblico-to-be-rete-iniziative-ed-opportunita-lengagement-lempowerment-loccupabilita",
+    "https://bandi.comune.torino.it/avviso/primo-avviso-contributi-ordinari-linee-guida-lanno-2027-circoscrizione-5",
     "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari",
     "https://bandi.regione.piemonte.it/avvisi-beni-regionali/avviso-individuazione-soggetti-idonei-alle-direzioni-ssr",
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-concessione-contributi-al-rafforzamento-comunita-energetiche-rinnovabili-esistenti",
@@ -57,11 +58,12 @@
     "2026-12-14": 2,
     "2026-12-18": 2,
     "2026-12-21": 2,
-    "2026-12-23": 2
+    "2026-12-23": 2,
+    "2026-12-24": 2
   },
   "sent_months": {
     "2026-11": 20,
-    "2026-12": 20
+    "2026-12": 22
   },
   "statuses": {
     "https://bandi.comune.torino.it": "ALTRO",
@@ -76,6 +78,7 @@
     "https://bandi.comune.torino.it/avviso/contributo-servizi-allassociazione-ana-associazione-nazionale-alpini-sezione-torino-0": "ALTRO",
     "https://bandi.comune.torino.it/avviso/invito-presentare-progetti-iniziative-varie-anno-2027-circoscrizione-7": "ALTRO",
     "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-2027": "ALTRO",
+    "https://bandi.comune.torino.it/avviso/primo-avviso-contributi-ordinari-linee-guida-lanno-2027-circoscrizione-5": "APERTO",
     "https://bandi.comune.torino.it/avviso/primo-avviso-pubblico-linee-guida-concessione-ed-erogazione-contributi-ordinari": "APERTO",
     "https://bandi.comune.torino.it/avviso/quarto-avviso-pubblico-concessione-lerogazione-contributi-ordinari-altri-benefici-economici": "ALTRO",
     "https://bandi.comune.torino.it/avviso/terzo-avviso-pubblico-concessione-lerogazione-contributi-ordinari-altri-benefici-economici": "ALTRO",
@@ -267,6 +270,7 @@
     "https://infobandi.csvnet.it/bando-educare-alla-lettura-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bando-educare-alla-lettura-2026": "ALTRO",
     "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/?utm_source=rss&utm_medium=rss&utm_campaign=bando-fabbrica-spazi-civici-per-la-gioventu": "ALTRO",
     "https://infobandi.csvnet.it/bando-lo-sport-e-vita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-lo-sport-e-vita": "ALTRO",
+    "https://infobandi.csvnet.it/bando-natura-di-prossimita/?utm_source=rss&utm_medium=rss&utm_campaign=bando-natura-di-prossimita": "ALTRO",
     "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bando-una-mano-a-chi-sostiene-2026": "APERTO",
     "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/?utm_source=rss&utm_medium=rss&utm_campaign=call-for-ideas-2026-di-fondazione-allianz-umanamente": "ALTRO",
     "https://infobandi.csvnet.it/erase-indifference-challenge-2026/?utm_source=rss&utm_medium=rss&utm_campaign=erase-indifference-challenge-2026": "ALTRO",
