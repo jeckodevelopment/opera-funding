@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T12:34:22+00:00",
+  "checked_at": "2026-12-25T19:28:26+00:00",
   "sources": [
     {
       "source_id": "sanpaolo",
@@ -7,15 +7,15 @@
       "source_url": "https://www.compagniadisanpaolo.it/it/cosa-facciamo/contributi/",
       "ok": true,
       "discovered": 9,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "crt",
       "source_name": "Fondazione CRT",
       "source_url": "https://www.fondazionecrt.it/progetti-e-bandi/",
       "ok": true,
-      "discovered": 3,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "discovered": 2,
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "piemonte",
@@ -23,7 +23,7 @@
       "source_url": "https://bandi.regione.piemonte.it/",
       "ok": true,
       "discovered": 13,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "torino",
@@ -31,23 +31,23 @@
       "source_url": "https://bandi.comune.torino.it/avvisi/contributi",
       "ok": true,
       "discovered": 16,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "culturatorino",
       "source_name": "Fondazione per la Cultura Torino",
       "source_url": "https://fpct.it/bandi-avvisi/",
       "ok": true,
-      "discovered": 20,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "discovered": 0,
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "volto",
       "source_name": "Vol.To",
       "source_url": "https://volontariatotorino.it/bandi/",
       "ok": true,
-      "discovered": 12,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "discovered": 0,
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "mic",
@@ -55,7 +55,7 @@
       "source_url": "https://spettacolo.cultura.gov.it/",
       "ok": true,
       "discovered": 20,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "erasmus",
@@ -63,7 +63,7 @@
       "source_url": "https://erasmus-plus.ec.europa.eu/funding",
       "ok": true,
       "discovered": 1,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "eufunding",
@@ -71,7 +71,7 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
       "ok": false,
       "discovered": 0,
-      "checked_at": "2026-12-25T12:34:22+00:00",
+      "checked_at": "2026-12-25T19:28:26+00:00",
       "error": "HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=30)"
     },
     {
@@ -80,7 +80,7 @@
       "source_url": "https://culture.ec.europa.eu/funding/calls",
       "ok": true,
       "discovered": 1,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "checked_at": "2026-12-25T19:28:26+00:00"
     },
     {
       "source_id": "creativeitalia",
@@ -88,7 +88,7 @@
       "source_url": "https://europacreativa.cultura.gov.it/",
       "ok": false,
       "discovered": 0,
-      "checked_at": "2026-12-25T12:34:22+00:00",
+      "checked_at": "2026-12-25T19:28:26+00:00",
       "coverage_mode": "official_alternative",
       "alternative_source_id": "eufunding",
       "alternative_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
@@ -101,7 +101,7 @@
       "source_url": "https://www.erasmusplus.it/programma/documenti-ufficiali/",
       "ok": true,
       "discovered": 21,
-      "checked_at": "2026-12-25T12:34:22+00:00"
+      "checked_at": "2026-12-25T19:28:26+00:00"
     }
   ],
   "coverage": {
@@ -1341,7 +1341,7 @@
     "new_published": 0,
     "published_ids": [],
     "in_review": 51,
-    "excluded_this_scan": 3,
+    "excluded_this_scan": 2,
     "excluded_cases": [
       {
         "public_id": 300,
@@ -1362,16 +1362,6 @@
         "evidence_url": "https://www.comune.torino.it/servizi/istanza-contributo",
         "reviewed_at": "2026-12-02",
         "id": "https://www.comune.torino.it/servizi/istanza-contributo"
-      },
-      {
-        "public_id": 141,
-        "source_id": "culturatorino",
-        "url": "https://fpct.it/index.php/bandi-e-avvisi/",
-        "category": "indice",
-        "reason": "Indice di bandi e avvisi, non singola procedura.",
-        "evidence_url": "https://fpct.it/bandi-avvisi/",
-        "reviewed_at": "2026-12-02",
-        "id": "https://fpct.it/index.php/bandi-e-avvisi"
       }
     ],
     "reviewed_exclusion_registry": [
@@ -1517,9 +1507,9 @@
     "registry_total": 45,
     "matching_catalog_records": 45,
     "by_disposition": {
-      "bando_storico_con_limiti_documentali": 15,
+      "bando_storico_con_limiti_documentali": 14,
       "nessuna_anomalia_corrente": 4,
-      "riesame_necessario": 2,
+      "riesame_necessario": 3,
       "riferimento_non_finanziamento": 24
     },
     "new_unreviewed_ids": [
@@ -1537,22 +1527,22 @@
       189
     ],
     "missing_registry_ids": [],
-    "known_raw_diagnostic_count": 77,
+    "known_raw_diagnostic_count": 79,
     "note": "45 casi nel registro storico; le anomalie attive sono distinte e gli allegati non letti non sono attestati come verificati."
   },
   "catalog_quality": {
     "document_issues": {
       "total_records": 51,
-      "total_diagnostics": 107,
+      "total_diagnostics": 109,
       "reasons": {
         "documento_troppo_grande": 1,
         "download_non_riuscito": 5,
         "nessuna_evidenza_estratta": 32,
-        "testi_diversi_da_verificare": 63,
+        "testi_diversi_da_verificare": 65,
         "testo_non_estratto": 6
       },
       "review_classes": {
-        "confrontare_documenti_e_priorita": 63,
+        "confrontare_documenti_e_priorita": 65,
         "rivedere_sezioni_del_documento": 26,
         "verifica_allegato_potenzialmente_accessorio": 6,
         "verifica_pdf_senza_testo": 6,
@@ -2007,6 +1997,18 @@
           "title": "Per saperne di più su CSR 2023-2027. Investimenti produttivi agricoli per la competitività delle aziende agricole rivolto agli allevatori di suini (SRD01) - Bando 2026",
           "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-produttivi-agricoli-competitivita-aziende-agricole-rivolto-agli",
           "issues": [
+            {
+              "reason": "testi_diversi_da_verificare",
+              "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201263%20del%2023.12.2026%20Scorrimento%20graduatoria%20SRD01%202026.pdf",
+              "field": "requirements_excerpt",
+              "review_class": "confrontare_documenti_e_priorita"
+            },
+            {
+              "reason": "testi_diversi_da_verificare",
+              "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%201263%20del%2023.12.2026%20Scorrimento%20graduatoria%20SRD01%202026.pdf",
+              "field": "programme_objectives_excerpt",
+              "review_class": "confrontare_documenti_e_priorita"
+            },
             {
               "reason": "testi_diversi_da_verificare",
               "source": "https://bandi.regione.piemonte.it/system/files/DD%20n.%20677%20del%2007.07.2026%20Approvazione%20graduatoria%20provvisoria_0.pdf",
@@ -2731,7 +2733,7 @@
     "note": "Anomalie reali e lacune documentali: il report non inventa scadenze o requisiti e non certifica ammissibilità."
   },
   "funder_monitoring": {
-    "checked_at": "2026-12-25T12:34:22+00:00",
+    "checked_at": "2026-12-25T19:28:26+00:00",
     "funders": [
       {
         "id": "sanpaolo",
@@ -3319,7 +3321,7 @@
         "submission": "da verificare",
         "monitoring": "direct",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3331,7 +3333,7 @@
         "submission": "da verificare",
         "monitoring": "direct",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3344,7 +3346,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3357,7 +3359,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3370,7 +3372,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3383,7 +3385,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3396,7 +3398,7 @@
         "submission": "bando",
         "monitoring": "existing-source",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3409,7 +3411,7 @@
         "monitoring": "direct",
         "eligibility_note": "Bandi comunali, eleggibilità legata a sede o attività ad Alba",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 5
       },
@@ -3422,7 +3424,7 @@
         "monitoring": "direct",
         "eligibility_note": "Contributi territoriali: verificare operatività a Bra e finestra annuale",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3435,7 +3437,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare l'edizione e la ricaduta sul territorio",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 11
       },
@@ -3448,7 +3450,7 @@
         "monitoring": "direct",
         "eligibility_note": "Avviso 2026; non presumerne la riapertura negli anni successivi",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 5
       },
@@ -3461,7 +3463,7 @@
         "monitoring": "direct",
         "eligibility_note": "Richiesta spesso condizionata a albo e attività comunali",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3487,7 +3489,7 @@
         "monitoring": "direct",
         "eligibility_note": "Alcuni bandi sono riservati ai Comuni: non presumere ammissibilità associazioni",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 9
       },
@@ -3513,7 +3515,7 @@
         "monitoring": "direct",
         "eligibility_note": "Finestre e bandi da verificare per edizione",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 17
       },
@@ -3526,7 +3528,7 @@
         "monitoring": "direct",
         "eligibility_note": "Alcuni programmi rivolti a ricercatori o scuole: eleggibilità da verificare",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 2
       },
@@ -3669,7 +3671,7 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare nuove edizioni; bando eventi secondo semestre 2026 risulta scaduto",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3695,8 +3697,8 @@
         "monitoring": "direct",
         "eligibility_note": "La candidatura non è automaticamente un bando; verificare singoli avvisi e possibilità per associazioni culturali",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
-        "changed": false,
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
+        "changed": true,
         "candidate_count": 0
       },
       {
@@ -3708,8 +3710,8 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare avvisi e partecipazione, senza presumere contributi economici",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
-        "changed": false,
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
+        "changed": true,
         "candidate_count": 0
       },
       {
@@ -3721,7 +3723,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare appartenenza alla rete, natura del progetto e regole dell'edizione; non equiparare la pagina premi a call aperta",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3733,8 +3735,8 @@
         "submission": "da verificare",
         "monitoring": "direct",
         "eligibility_note": "Rete e programmi di collaborazione, non contributo automatico a una associazione",
-        "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "monitoring_status": "error",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3747,7 +3749,7 @@
         "monitoring": "direct",
         "eligibility_note": "Richiede partenariati fra festival di diversi Paesi; verificare ruolo del capofila e ammissibilità dell'opera",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 1
       },
@@ -3760,9 +3762,9 @@
         "monitoring": "direct",
         "eligibility_note": "Ogni bando ha criteri e tematiche propri; non presumere apertura o accessibilità",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
-        "changed": false,
-        "candidate_count": 9
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
+        "changed": true,
+        "candidate_count": 0
       },
       {
         "id": "creative-europe-culture",
@@ -3774,7 +3776,7 @@
         "monitoring": "existing-source",
         "eligibility_note": "Verificare requisiti di partenariato e inclusione della musica/opera nella specifica call",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": null
       },
@@ -3787,7 +3789,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare natura della testata, giornalismo specialistico e requisiti di ciascuna call; Magazine non automaticamente ammissibile.",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3813,7 +3815,7 @@
         "monitoring": "direct",
         "eligibility_note": "Verificare destinatari, progetto e partenariati; la digitalizzazione ordinaria non basta.",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 7
       },
@@ -3826,7 +3828,7 @@
         "monitoring": "direct",
         "eligibility_note": "Programma trasversale, consultare singole call ufficiali e requisiti; non equiparare pagina a bando aperto.",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 4
       },
@@ -3839,7 +3841,7 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare opportunità per dati culturali, interoperabilità e patrimonio; verifica partenariati e accesso.",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3852,7 +3854,7 @@
         "monitoring": "direct",
         "eligibility_note": "Progetti di ricerca e innovazione: possibile ruolo di partner, non finanziamento ordinario.",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3867,7 +3869,7 @@
         "benefit_type": "in-kind",
         "ingest_calls": false,
         "monitoring_status": "error",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3882,7 +3884,7 @@
         "benefit_type": "in-kind",
         "ingest_calls": false,
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3897,7 +3899,7 @@
         "benefit_type": "in-kind",
         "ingest_calls": false,
         "monitoring_status": "error",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3910,7 +3912,7 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare nuove edizioni; requisiti editoriali e occupazionali specifici, non presumere ammissibilità del Magazine.",
         "monitoring_status": "error",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       },
@@ -3923,7 +3925,7 @@
         "monitoring": "direct",
         "eligibility_note": "Monitorare singole call e requisiti di consorzio o impresa; non presumere apertura o idoneità.",
         "monitoring_status": "ok",
-        "last_checked_at": "2026-12-25T12:34:22+00:00",
+        "last_checked_at": "2026-12-25T19:28:26+00:00",
         "changed": false,
         "candidate_count": 0
       }
@@ -3946,7 +3948,7 @@
       "program_id": "alba-cultura",
       "new": 0,
       "existing": 0,
-      "rejected": 8
+      "rejected": 7
     },
     {
       "program_id": "bra-associazioni",
@@ -3963,8 +3965,8 @@
     {
       "program_id": "rivoli-associazioni",
       "new": 0,
-      "existing": 1,
-      "rejected": 7
+      "existing": 2,
+      "rejected": 5
     },
     {
       "program_id": "moncalieri-eventi",
@@ -3975,8 +3977,8 @@
     {
       "program_id": "cmtorino-giovani",
       "new": 0,
-      "existing": 6,
-      "rejected": 2
+      "existing": 7,
+      "rejected": 1
     },
     {
       "program_id": "tim-bandi",
@@ -4030,7 +4032,7 @@
       "program_id": "ecf-open-calls",
       "new": 0,
       "existing": 0,
-      "rejected": 8
+      "rejected": 0
     },
     {
       "program_id": "journalismfund-grants",
