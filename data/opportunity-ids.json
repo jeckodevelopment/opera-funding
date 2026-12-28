@@ -73,6 +73,7 @@
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-produttivi-agricoli-competitivita-aziende-agricole-srd01-bando-2025": 390,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025": 338,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-pagamento-compensativo-zone-forestali-natura-2000-src02-bando-campagna-2026": 21,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-partecipazione-regimi-qualita-srg03-bando-2023": 396,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-partecipazione-regimi-qualita-srg03-bando-2024": 392,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-partecipazione-regimi-qualita-srg03-bando-2025": 393,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-partecipazione-regimi-qualita-srg03-bando-2027": 394,
@@ -218,6 +219,7 @@
     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-devvgim": 116,
     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-filmove": 117,
     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-filmsales": 118,
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-innovbusmod": 397,
     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-tvonline": 119,
     "https://erasmus-plus.ec.europa.eu/funding-opportunities/european-literacy-coalition-consortium-fpa-sga": 120,
     "https://erasmus-plus.ec.europa.eu/opportunities": 121,
@@ -396,6 +398,6 @@
     "https://www.fondazionecrt.it/vivomeglio-dalla-poesia-alleconomia-circolare-al-via-117-progetti-per-linclusione": 250,
     "https://www.regione.piemonte.it/web/bandi-per-enti-locali": 251
   },
-  "next_id": 396,
+  "next_id": 398,
   "version": 1
 }
