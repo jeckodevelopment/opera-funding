@@ -11,6 +11,7 @@
     "https://bandi.comune.torino.it/avviso/circ-4-secondo-avviso-concessione-contributi-ordinari-2026": 5,
     "https://bandi.comune.torino.it/avviso/contributo-servizi-allassociazione-amici-museo-pietro-micca-dellassedio-torino-1706-odv-ets": 6,
     "https://bandi.comune.torino.it/avviso/contributo-servizi-allassociazione-ana-associazione-nazionale-alpini-sezione-torino-0": 7,
+    "https://bandi.comune.torino.it/avviso/incubatori-linclusione-bando-pubblico-percorsi-imprenditorialita-rivolti-giovani": 391,
     "https://bandi.comune.torino.it/avviso/invito-presentare-progetti-iniziative-varie-anno-2027-circoscrizione-7": 8,
     "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-2027": 9,
     "https://bandi.comune.torino.it/avviso/linee-guida-concessione-lerogazione-contributi-ordinari-altri-benefici-economici-lanno-3": 345,
@@ -72,6 +73,10 @@
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-produttivi-agricoli-competitivita-aziende-agricole-srd01-bando-2025": 390,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-investimenti-trasformazione-commercializzazione-dei-prodotti-agricoli-srd13-bando-2025": 338,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-pagamento-compensativo-zone-forestali-natura-2000-src02-bando-campagna-2026": 21,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-partecipazione-regimi-qualita-srg03-bando-2024": 392,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-partecipazione-regimi-qualita-srg03-bando-2025": 393,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-partecipazione-regimi-qualita-srg03-bando-2027": 394,
+    "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-promozione-dei-prodotti-qualita-srg10-bando-12026": 395,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-reti-antigrandine-srd06-intervento-121-bando-2026": 22,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/ecomusei-bando-2026": 318,
     "https://bandi.regione.piemonte.it/contributi-finanziamenti/formazione-individuale-continua-permanente-2023-2027-avviso-aggiornato": 256,
@@ -391,6 +396,6 @@
     "https://www.fondazionecrt.it/vivomeglio-dalla-poesia-alleconomia-circolare-al-via-117-progetti-per-linclusione": 250,
     "https://www.regione.piemonte.it/web/bandi-per-enti-locali": 251
   },
-  "next_id": 391,
+  "next_id": 396,
   "version": 1
 }
